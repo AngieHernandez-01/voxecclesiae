@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editor de Entradas — Vox Ecclesiae</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" style="text-decoration: none">
+          <span class="brand-cross" aria-hidden="true">✠</span>
+          <div>
+            <span class="brand-title">Vox Ecclesiae</span>
+            <span class="brand-subtitle">Editor visual de entradas JSON</span>
+          </div>
+        </a>
+
+        <div class="header-actions">
+          <a class="pill-link" href="./index.html">← Volver al buscador</a>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar modo claro u oscuro">
+            <span id="theme-icon" aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section class="reader-card">
+        <header class="reader-header">
+          <div class="badge-row">
+            <span class="badge">Herramienta local</span>
+            <span class="badge neutral">Validación en vivo</span>
+          </div>
+          <h2>Crear nueva oración, cántico o novena</h2>
+          <p class="reader-subtitle">
+            Llena los campos en los 3 idiomas (separa párrafos o estrofas con una línea en blanco) y descarga el
+            archivo <code>.json</code> listo para guardar en <code>data/</code>.
+          </p>
+        </header>
+
+        <form id="editor-form" class="editor-form" novalidate>
+          <div class="editor-grid">
+            <label class="field">
+              <span>Tipo de entrada *</span>
+              <select id="f-tipo">
+                <option value="oracion">Oración (data/oraciones/)</option>
+                <option value="cantico">Cántico (data/canticos/)</option>
+                <option value="novena">Novena de 9 días (data/novenas/)</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>ID del archivo (kebab-case) *</span>
+              <div class="id-row">
+                <input id="f-id" type="text" placeholder="ej. regina-caeli" required />
+                <button id="gen-id-btn" class="icon-btn small" type="button" title="Generar ID desde título en latín">
+                  Auto
+                </button>
+              </div>
+            </label>
+
+            <label class="field">
+              <span>Categorías (separadas por coma) *</span>
+              <input id="f-categorias" type="text" placeholder="ej. mariana, pascua, liturgica" value="basicas" />
+            </label>
+
+            <label class="field">
+              <span>Nivel de verificación *</span>
+              <select id="f-verificacion">
+                <option value="oficial-liturgico">✓ Oficial · Litúrgico</option>
+                <option value="aprobado-imprimatur">✓ Aprobado · Imprimatur</option>
+                <option value="traduccion-tradicional">Latín oficial · Trad. clásica</option>
+                <option value="borrador-por-revisar">Borrador · Por revisar</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Licencia *</span>
+              <select id="f-licencia">
+                <option value="dominio-publico">Dominio Público</option>
+                <option value="cc0">CC0 (Dominio Público)</option>
+                <option value="cc-by">Creative Commons BY</option>
+                <option value="cc-by-sa">Creative Commons BY-SA</option>
+                <option value="uso-pastoral-no-comercial">Uso pastoral no comercial</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Santo o advocación (opcional)</span>
+              <input id="f-santo" type="text" placeholder="ej. Santísima Virgen María" />
+            </label>
+
+            <label class="field full">
+              <span>Fuente oficial *</span>
+              <input
+                id="f-fuente"
+                type="text"
+                placeholder="ej. Compendio del Catecismo de la Iglesia Católica (Apéndice A)"
+              />
+            </label>
+
+            <label class="field">
+              <span>Imprimatur (opcional)</span>
+              <input id="f-imprimatur" type="text" placeholder="ej. Arzobispado de..., año" />
+            </label>
+
+            <label class="field">
+              <span>URL partitura GregoBase / CPDL (opcional)</span>
+              <input id="f-partitura" type="url" placeholder="https://gregobase.selapa.net/chant.php?id=..." />
+            </label>
+
+            <label class="field full">
+              <span>Notas sobre derechos o traducción (opcional)</span>
+              <input id="f-notas" type="text" placeholder="ej. Traducción clásica de dominio público..." />
+            </label>
+          </div>
+
+          <!-- Bloque Oración / Cántico -->
+          <div id="text-editor-section" class="editor-section">
+            <div class="section-header-row">
+              <h3>Textos paralelos (separa cada párrafo o estrofa con una línea vacía)</h3>
+              <span id="alignment-pill" class="badge neutral">Sin texto aún</span>
+            </div>
+
+            <div class="lang-cols">
+              <div class="lang-box">
+                <h4>Latín (la)</h4>
+                <input id="t-la-titulo" type="text" placeholder="Título en latín (ej. Regina Caeli)" />
+                <textarea id="t-la-texto" rows="8" placeholder="Párrafo 1...&#10;&#10;Párrafo 2..."></textarea>
+              </div>
+
+              <div class="lang-box">
+                <h4>Español LatAm (es-419)</h4>
+                <input id="t-es-titulo" type="text" placeholder="Título en español (ej. Reina del Cielo)" />
+                <textarea id="t-es-texto" rows="8" placeholder="Párrafo 1...&#10;&#10;Párrafo 2..."></textarea>
+              </div>
+
+              <div class="lang-box">
+                <h4>English (en)</h4>
+                <input id="t-en-titulo" type="text" placeholder="Title in English (ej. Queen of Heaven)" />
+                <textarea id="t-en-texto" rows="8" placeholder="Paragraph 1...&#10;&#10;Paragraph 2..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloque Novena -->
+          <div id="novena-editor-section" class="editor-section hidden">
+            <h3>Novena fija de 9 días</h3>
+            <div class="lang-cols">
+              <div class="lang-box">
+                <h4>Latín (la)</h4>
+                <input id="n-la-titulo" type="text" placeholder="Título novena en latín" />
+                <textarea id="n-la-ini" rows="3" placeholder="Oración inicial (todos los días)..."></textarea>
+                <textarea id="n-la-fin" rows="3" placeholder="Oración final (todos los días)..."></textarea>
+              </div>
+              <div class="lang-box">
+                <h4>Español LatAm (es-419)</h4>
+                <input id="n-es-titulo" type="text" placeholder="Título novena en español" />
+                <textarea id="n-es-ini" rows="3" placeholder="Oración inicial (todos los días)..."></textarea>
+                <textarea id="n-es-fin" rows="3" placeholder="Oración final (todos los días)..."></textarea>
+              </div>
+              <div class="lang-box">
+                <h4>English (en)</h4>
+                <input id="n-en-titulo" type="text" placeholder="Novena title in English" />
+                <textarea id="n-en-ini" rows="3" placeholder="Opening prayer (daily)..."></textarea>
+                <textarea id="n-en-fin" rows="3" placeholder="Closing prayer (daily)..."></textarea>
+              </div>
+            </div>
+
+            <div id="novena-days-editor" class="novena-days-editor"></div>
+          </div>
+
+          <!-- Resultado y descarga -->
+          <div class="editor-output">
+            <div class="section-header-row">
+              <div>
+                <h3>Archivo JSON generado</h3>
+                <p id="target-path-hint" class="footer-sub">Ruta destino: <code>data/oraciones/nueva-entrada.json</code></p>
+              </div>
+              <div class="footer-actions">
+                <button id="copy-json-btn" class="action-btn secondary" type="button">Copiar JSON</button>
+                <button id="download-json-btn" class="action-btn" type="button">Descargar .json</button>
+              </div>
+            </div>
+
+            <div id="validation-box" class="validation-box"></div>
+            <pre id="json-preview" class="json-preview"></pre>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script type="module" src="./editor.js"></script>
+  </body>
+</html>

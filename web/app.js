@@ -29,6 +29,8 @@ const VERIFICATION_LABELS = {
 const state = {
   catalog: [],
   activeType: "todos",
+  activeVerification: "todas",
+  activeCategory: "todas",
   search: "",
   currentEntry: null,
   colMode: 3,
@@ -41,6 +43,9 @@ const el = {
   catalogView: document.getElementById("catalog-view"),
   detailView: document.getElementById("detail-view"),
   searchInput: document.getElementById("search-input"),
+  verificationFilter: document.getElementById("verification-filter"),
+  categoryFilter: document.getElementById("category-filter"),
+  clearFiltersBtn: document.getElementById("clear-filters-btn"),
   cardsGrid: document.getElementById("cards-grid"),
   resultsMeta: document.getElementById("results-meta"),
   emptyState: document.getElementById("empty-state"),
@@ -104,10 +109,36 @@ function updateCounts() {
   );
 }
 
+function populateCategories() {
+  const cats = Array.from(new Set(state.catalog.flatMap((i) => i.categorias))).sort();
+  el.categoryFilter.innerHTML = '<option value="todas">Todas las categorías</option>';
+  for (const cat of cats) {
+    const opt = document.createElement("option");
+    opt.value = cat;
+    opt.textContent = cat;
+    el.categoryFilter.appendChild(opt);
+  }
+}
+
+function hasActiveFilters() {
+  return (
+    state.activeType !== "todos" ||
+    state.activeVerification !== "todas" ||
+    state.activeCategory !== "todas" ||
+    state.search.trim().length > 0
+  );
+}
+
 function renderCatalog() {
   const q = normalize(state.search.trim());
   const filtered = state.catalog.filter((item) => {
     if (state.activeType !== "todos" && item.tipo !== state.activeType) return false;
+    if (state.activeVerification !== "todas" && item.nivel_verificacion !== state.activeVerification) {
+      return false;
+    }
+    if (state.activeCategory !== "todas" && !item.categorias.includes(state.activeCategory)) {
+      return false;
+    }
     if (!q) return true;
     const haystack = normalize(
       [
@@ -121,6 +152,7 @@ function renderCatalog() {
     return haystack.includes(q);
   });
 
+  el.clearFiltersBtn.classList.toggle("hidden", !hasActiveFilters());
   el.resultsMeta.textContent = `Mostrando ${filtered.length} de ${state.catalog.length} registros`;
   el.cardsGrid.innerHTML = "";
   el.emptyState.classList.toggle("hidden", filtered.length > 0);
@@ -176,11 +208,21 @@ function escapeHtml(text) {
     .replaceAll(">", "&gt;");
 }
 
-async function openEntry(catalogItem) {
+async function openEntry(catalogItem, updateHash = true, day = 1) {
   const res = await fetch(`.${catalogItem.endpoint}`);
   const entry = await res.json();
   state.currentEntry = { ...entry, _endpoint: catalogItem.endpoint };
-  state.activeDay = 1;
+  state.activeDay = Math.min(9, Math.max(1, day));
+
+  if (updateHash) {
+    const hash =
+      entry.tipo === "novena"
+        ? `#${entry.tipo}/${entry.id}/dia-${state.activeDay}`
+        : `#${entry.tipo}/${entry.id}`;
+    if (window.location.hash !== hash) {
+      history.pushState(null, "", hash);
+    }
+  }
 
   el.catalogView.classList.add("hidden");
   el.detailView.classList.remove("hidden");
@@ -188,10 +230,29 @@ async function openEntry(catalogItem) {
   renderDetail();
 }
 
-function showCatalog() {
+function showCatalog(updateHash = true) {
   el.detailView.classList.add("hidden");
   el.catalogView.classList.remove("hidden");
   state.currentEntry = null;
+  if (updateHash && window.location.hash) {
+    history.pushState(null, "", window.location.pathname);
+  }
+}
+
+function syncFromHash() {
+  const raw = window.location.hash.replace(/^#/, "");
+  if (!raw) {
+    showCatalog(false);
+    return;
+  }
+  const [tipo, id, daySeg] = raw.split("/");
+  const match = state.catalog.find((i) => i.id === id && (!tipo || i.tipo === tipo));
+  if (!match) {
+    showCatalog(false);
+    return;
+  }
+  const day = daySeg?.startsWith("dia-") ? Number(daySeg.slice(4)) || 1 : 1;
+  openEntry(match, false, day);
 }
 
 function getActiveLangs() {
@@ -318,6 +379,10 @@ function renderDetail() {
       btn.textContent = `Día ${d}`;
       btn.addEventListener("click", () => {
         state.activeDay = d;
+        const hash = `#novena/${entry.id}/dia-${d}`;
+        if (window.location.hash !== hash) {
+          history.replaceState(null, "", hash);
+        }
         renderDetail();
       });
       el.novenaDaysBar.appendChild(btn);
@@ -410,6 +475,32 @@ el.searchInput.addEventListener("input", (e) => {
   renderCatalog();
 });
 
+el.verificationFilter.addEventListener("change", (e) => {
+  state.activeVerification = e.target.value;
+  renderCatalog();
+});
+
+el.categoryFilter.addEventListener("change", (e) => {
+  state.activeCategory = e.target.value;
+  renderCatalog();
+});
+
+el.clearFiltersBtn.addEventListener("click", () => {
+  state.activeType = "todos";
+  state.activeVerification = "todas";
+  state.activeCategory = "todas";
+  state.search = "";
+  el.searchInput.value = "";
+  el.verificationFilter.value = "todas";
+  el.categoryFilter.value = "todas";
+  document.querySelectorAll(".filter-pill").forEach((b) => {
+    b.classList.toggle("active", b.dataset.type === "todos");
+  });
+  renderCatalog();
+});
+
+window.addEventListener("hashchange", syncFromHash);
+
 document.querySelectorAll(".filter-pill").forEach((btn) => {
   btn.addEventListener("click", () => {
     document.querySelectorAll(".filter-pill").forEach((b) => b.classList.remove("active"));
@@ -460,7 +551,9 @@ async function init() {
   const data = await res.json();
   state.catalog = data.items || [];
   updateCounts();
+  populateCategories();
   renderCatalog();
+  syncFromHash();
 }
 
 init();

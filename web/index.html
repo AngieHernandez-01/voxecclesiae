@@ -24,6 +24,7 @@
         </button>
 
         <div class="header-actions">
+          <a class="pill-link" href="./editor.html">+ Crear entrada</a>
           <a class="pill-link" href="./api/v1/catalogo.json" target="_blank" rel="noopener">API JSON</a>
           <a class="pill-link" href="./vox-ecclesiae.db" download>SQLite</a>
           <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro">
@@ -58,6 +59,28 @@
             <button class="filter-pill" data-type="oracion" type="button">Oraciones <span class="count" id="count-oracion">0</span></button>
             <button class="filter-pill" data-type="cantico" type="button">Cánticos <span class="count" id="count-cantico">0</span></button>
             <button class="filter-pill" data-type="novena" type="button">Novenas <span class="count" id="count-novena">0</span></button>
+          </div>
+
+          <div class="advanced-filters">
+            <label class="select-wrap">
+              <span>Verificación</span>
+              <select id="verification-filter">
+                <option value="todas">Todas</option>
+                <option value="oficial-liturgico">✓ Oficial · Litúrgico</option>
+                <option value="aprobado-imprimatur">✓ Aprobado · Imprimatur</option>
+                <option value="traduccion-tradicional">Latín oficial · Trad. clásica</option>
+                <option value="borrador-por-revisar">Borrador · Por revisar</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span>Categoría</span>
+              <select id="category-filter">
+                <option value="todas">Todas las categorías</option>
+              </select>
+            </label>
+
+            <button id="clear-filters-btn" class="clear-btn hidden" type="button">Limpiar filtros</button>
           </div>
         </div>
 
