@@ -19,6 +19,13 @@ const LICENSE_LABELS = {
   "uso-pastoral-no-comercial": "Uso pastoral no comercial",
 };
 
+const VERIFICATION_LABELS = {
+  "oficial-liturgico": "✓ Oficial · Litúrgico",
+  "aprobado-imprimatur": "✓ Aprobado · Imprimatur",
+  "traduccion-tradicional": "Latín oficial · Trad. clásica",
+  "borrador-por-revisar": "Borrador · Por revisar",
+};
+
 const state = {
   catalog: [],
   activeType: "todos",
@@ -47,6 +54,9 @@ const el = {
   detailSubtitle: document.getElementById("detail-subtitle"),
   novenaDaysBar: document.getElementById("novena-days-bar"),
   comparatorBody: document.getElementById("comparator-body"),
+  detailVerification: document.getElementById("detail-verification"),
+  detailImprimaturWrap: document.getElementById("detail-imprimatur-wrap"),
+  detailImprimatur: document.getElementById("detail-imprimatur"),
   detailSource: document.getElementById("detail-source"),
   detailLicense: document.getElementById("detail-license"),
   detailNotesWrap: document.getElementById("detail-notes-wrap"),
@@ -129,7 +139,14 @@ function renderCatalog() {
     typeBadge.textContent = TYPE_LABELS[item.tipo] || item.tipo;
     badges.appendChild(typeBadge);
 
-    for (const cat of item.categorias.slice(0, 2)) {
+    if (item.nivel_verificacion) {
+      const v = document.createElement("span");
+      v.className = `badge verif-${item.nivel_verificacion}`;
+      v.textContent = VERIFICATION_LABELS[item.nivel_verificacion] || item.nivel_verificacion;
+      badges.appendChild(v);
+    }
+
+    for (const cat of item.categorias.slice(0, 1)) {
       const c = document.createElement("span");
       c.className = "badge neutral";
       c.textContent = cat;
@@ -265,6 +282,13 @@ function renderDetail() {
   typeBadge.className = "badge";
   typeBadge.textContent = TYPE_LABELS[entry.tipo] || entry.tipo;
   el.detailBadges.appendChild(typeBadge);
+  if (entry.derechos.nivel_verificacion) {
+    const vb = document.createElement("span");
+    vb.className = `badge verif-${entry.derechos.nivel_verificacion}`;
+    vb.textContent =
+      VERIFICATION_LABELS[entry.derechos.nivel_verificacion] || entry.derechos.nivel_verificacion;
+    el.detailBadges.appendChild(vb);
+  }
   for (const cat of entry.categorias) {
     const b = document.createElement("span");
     b.className = "badge neutral";
@@ -326,6 +350,14 @@ function renderDetail() {
   }
 
   // Derechos y recursos
+  el.detailVerification.textContent =
+    VERIFICATION_LABELS[entry.derechos.nivel_verificacion] || entry.derechos.nivel_verificacion;
+  if (entry.derechos.imprimatur) {
+    el.detailImprimaturWrap.classList.remove("hidden");
+    el.detailImprimatur.textContent = entry.derechos.imprimatur;
+  } else {
+    el.detailImprimaturWrap.classList.add("hidden");
+  }
   el.detailSource.textContent = entry.derechos.fuente;
   el.detailLicense.textContent = LICENSE_LABELS[entry.derechos.licencia] || entry.derechos.licencia;
   if (entry.derechos.notas) {

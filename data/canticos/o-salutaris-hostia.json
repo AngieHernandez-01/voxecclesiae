@@ -9,8 +9,9 @@
   },
   "derechos": {
     "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
     "fuente": "Verbum Supernum Prodiens (Santo Tomás de Aquino, s. XIII) — Liber Usualis",
-    "notas": "Últimas dos estrofas del himno Verbum Supernum Prodiens, cantadas en la Exposición del Santísimo."
+    "notas": "Latín oficial de la Iglesia. Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción tradicional católica al español."
   },
   "recursos": {
     "partitura_url": "https://gregobase.selapa.net/chant.php?id=2277"

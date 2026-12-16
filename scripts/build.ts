@@ -64,6 +64,7 @@ for (const entry of entries) {
     idiomas: Object.keys(entry.traducciones),
     titulos,
     licencia: entry.derechos.licencia,
+    nivel_verificacion: entry.derechos.nivel_verificacion,
     fuente: entry.derechos.fuente,
     metadatos_liturgicos: entry.metadatos_liturgicos,
     endpoint,
@@ -125,6 +126,8 @@ db.exec(`
     id TEXT PRIMARY KEY,
     tipo TEXT NOT NULL,
     licencia TEXT NOT NULL,
+    nivel_verificacion TEXT NOT NULL,
+    imprimatur TEXT,
     fuente TEXT NOT NULL,
     notas_derechos TEXT,
     categorias_json TEXT NOT NULL,
@@ -144,12 +147,13 @@ db.exec(`
   );
 
   CREATE INDEX idx_entries_tipo ON entries(tipo);
+  CREATE INDEX idx_entries_verificacion ON entries(nivel_verificacion);
   CREATE INDEX idx_translations_idioma ON translations(idioma);
 `);
 
 const insertEntry = db.prepare(`
-  INSERT INTO entries (id, tipo, licencia, fuente, notas_derechos, categorias_json, metadatos_json, recursos_json)
-  VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+  INSERT INTO entries (id, tipo, licencia, nivel_verificacion, imprimatur, fuente, notas_derechos, categorias_json, metadatos_json, recursos_json)
+  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
 `);
 
 const insertTranslation = db.prepare(`
@@ -162,6 +166,8 @@ for (const entry of entries) {
     entry.id,
     entry.tipo,
     entry.derechos.licencia,
+    entry.derechos.nivel_verificacion,
+    entry.derechos.imprimatur ?? null,
     entry.derechos.fuente,
     entry.derechos.notas ?? null,
     JSON.stringify(entry.categorias),

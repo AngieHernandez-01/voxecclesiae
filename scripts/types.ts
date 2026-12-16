@@ -24,6 +24,12 @@ export type LicenseType =
   | "cc-by-sa"
   | "uso-pastoral-no-comercial";
 
+export type VerificationLevel =
+  | "oficial-liturgico"
+  | "aprobado-imprimatur"
+  | "traduccion-tradicional"
+  | "borrador-por-revisar";
+
 export interface LiturgicalMetadata {
   tiempos?: LiturgicalSeason[];
   fecha_fiesta?: string;
@@ -33,6 +39,8 @@ export interface LiturgicalMetadata {
 
 export interface RightsInfo {
   licencia: LicenseType;
+  nivel_verificacion: VerificationLevel;
+  imprimatur?: string;
   fuente: string;
   notas?: string;
 }
@@ -94,6 +102,7 @@ export interface CatalogItem {
   idiomas: string[];
   titulos: Record<string, string>;
   licencia: LicenseType;
+  nivel_verificacion: VerificationLevel;
   fuente: string;
   metadatos_liturgicos?: LiturgicalMetadata;
   endpoint: string;

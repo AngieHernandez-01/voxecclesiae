@@ -9,8 +9,9 @@
   },
   "derechos": {
     "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
     "fuente": "Himno de Santo Tomás de Aquino (s. XIII) — Liber Usualis / Enchiridion Indulgentiarum",
-    "notas": "Himno eucarístico tradicional de adoración."
+    "notas": "Latín oficial de la Iglesia. Traducción poética inglesa del P. Gerard Manley Hopkins, S.J. (dominio público) y traducción tradicional católica al español."
   },
   "recursos": {
     "partitura_url": "https://gregobase.selapa.net/chant.php?id=2274"

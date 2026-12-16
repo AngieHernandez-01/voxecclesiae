@@ -68,7 +68,7 @@
     },
     "derechos": {
       "type": "object",
-      "required": ["licencia", "fuente"],
+      "required": ["licencia", "nivel_verificacion", "fuente"],
       "additionalProperties": false,
       "properties": {
         "licencia": {
@@ -80,6 +80,20 @@
             "cc-by-sa",
             "uso-pastoral-no-comercial"
           ]
+        },
+        "nivel_verificacion": {
+          "type": "string",
+          "enum": [
+            "oficial-liturgico",
+            "aprobado-imprimatur",
+            "traduccion-tradicional",
+            "borrador-por-revisar"
+          ],
+          "description": "Nivel de verificación eclesial del texto."
+        },
+        "imprimatur": {
+          "type": "string",
+          "description": "Referencia de Imprimatur / Nihil Obstat si aplica."
         },
         "fuente": {
           "type": "string",

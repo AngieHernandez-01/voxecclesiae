@@ -10,8 +10,9 @@
   },
   "derechos": {
     "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
     "fuente": "Himno atribuido a Rabano Mauro (s. IX) — Liber Usualis / Enchiridion Indulgentiarum",
-    "notas": "Himno solemne al Espíritu Santo cantado en Pentecostés, ordenaciones y comienzos de año."
+    "notas": "Latín oficial de la Iglesia. Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción tradicional católica al español."
   },
   "recursos": {
     "partitura_url": "https://gregobase.selapa.net/chant.php?id=2955"

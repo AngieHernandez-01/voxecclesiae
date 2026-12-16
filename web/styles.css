@@ -311,6 +311,36 @@ body {
   font-weight: 500;
 }
 
+.badge.verif-oficial-liturgico,
+.badge.verif-aprobado-imprimatur {
+  background: rgba(34, 139, 87, 0.14);
+  color: #1f7a4c;
+  text-transform: none;
+}
+
+.badge.verif-traduccion-tradicional {
+  background: rgba(166, 124, 55, 0.16);
+  color: var(--gold);
+  text-transform: none;
+}
+
+.badge.verif-borrador-por-revisar {
+  background: rgba(196, 122, 26, 0.16);
+  color: #b86a11;
+  text-transform: none;
+}
+
+[data-theme="dark"] .badge.verif-oficial-liturgico,
+[data-theme="dark"] .badge.verif-aprobado-imprimatur {
+  background: rgba(74, 222, 128, 0.14);
+  color: #6ee7a8;
+}
+
+[data-theme="dark"] .badge.verif-borrador-por-revisar {
+  background: rgba(251, 191, 36, 0.16);
+  color: #fbbf24;
+}
+
 .card-title {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.18rem;

@@ -10,8 +10,9 @@
   },
   "derechos": {
     "licencia": "dominio-publico",
-    "fuente": "Tradición litúrgica católica (Novena de Pentecostés — 7 dones del Espíritu Santo)",
-    "notas": "La primera novena de la historia cristiana, rezada tradicionalmente entre la Ascensión y Pentecostés."
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Oración inicial y colecta final oficiales (Misal Romano / Enchiridion Indulgentiarum); días 1–9 en borrador devocional basado en los 7 dones",
+    "notas": "Las oraciones inicial y final son textos litúrgicos oficiales. Los textos breves de los días 1 al 9 están marcados como borrador hasta cotejarse palabra por palabra con una edición histórica impresa con Imprimatur."
   },
   "traducciones": {
     "la": {

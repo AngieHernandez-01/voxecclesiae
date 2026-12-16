@@ -1,4 +1,11 @@
-import type { EntryType, LicenseType, LiturgicalSeason, MassMoment, VoxEntry } from "./types.ts";
+import type {
+  EntryType,
+  LicenseType,
+  LiturgicalSeason,
+  MassMoment,
+  VerificationLevel,
+  VoxEntry,
+} from "./types.ts";
 
 const REQUIRED_LANGS = ["la", "es-419", "en"] as const;
 const VALID_TYPES = new Set<EntryType>(["oracion", "cantico", "novena"]);
@@ -8,6 +15,12 @@ const VALID_LICENSES = new Set<LicenseType>([
   "cc-by",
   "cc-by-sa",
   "uso-pastoral-no-comercial",
+]);
+const VALID_VERIFICATIONS = new Set<VerificationLevel>([
+  "oficial-liturgico",
+  "aprobado-imprimatur",
+  "traduccion-tradicional",
+  "borrador-por-revisar",
 ]);
 const VALID_SEASONS = new Set<LiturgicalSeason>([
   "adviento",
@@ -75,6 +88,14 @@ export function validateEntry(
     const d = obj.derechos as Record<string, unknown>;
     if (typeof d.licencia !== "string" || !VALID_LICENSES.has(d.licencia as LicenseType)) {
       errors.push("El campo 'derechos.licencia' no es válido.");
+    }
+    if (
+      typeof d.nivel_verificacion !== "string" ||
+      !VALID_VERIFICATIONS.has(d.nivel_verificacion as VerificationLevel)
+    ) {
+      errors.push(
+        "El campo 'derechos.nivel_verificacion' es obligatorio ('oficial-liturgico', 'aprobado-imprimatur', 'traduccion-tradicional' o 'borrador-por-revisar').",
+      );
     }
     if (!isNonEmptyString(d.fuente) || d.fuente.trim().length < 3) {
       errors.push("El campo 'derechos.fuente' es obligatorio (mínimo 3 caracteres).");

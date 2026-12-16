@@ -1,4 +1,4 @@
-const CACHE_NAME = "vox-ecclesiae-v1";
+const CACHE_NAME = "vox-ecclesiae-v2";
 const PRECACHE = ["./", "./index.html", "./styles.css", "./app.js", "./api/v1/catalogo.json"];
 
 self.addEventListener("install", (event) => {
