@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vox Ecclesiae — Oraciones, Cánticos y Novenas en Latín, Español e Inglés</title>
+    <meta
+      name="description"
+      content="Archivo católico abierto, gratuito y trilingüe de oraciones, cánticos tradicionales y novenas fijas en Latín, Español e Inglés."
+    />
+    <meta name="theme-color" content="#6b1d2f" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <button id="brand-home" class="brand" type="button" aria-label="Volver al inicio">
+          <span class="brand-cross" aria-hidden="true">✠</span>
+          <div>
+            <span class="brand-title">Vox Ecclesiae</span>
+            <span class="brand-subtitle">Latín · Español · English</span>
+          </div>
+        </button>
+
+        <div class="header-actions">
+          <a class="pill-link" href="./api/v1/catalogo.json" target="_blank" rel="noopener">API JSON</a>
+          <a class="pill-link" href="./vox-ecclesiae.db" download>SQLite</a>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro">
+            <span id="theme-icon" aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <!-- Vista Catálogo / Buscador -->
+      <section id="catalog-view" aria-label="Catálogo y buscador">
+        <div class="hero">
+          <h1>Un solo lugar para orar y aprender</h1>
+          <p>
+            Archivo católico abierto y sin fines de lucro con oraciones, cánticos tradicionales y novenas fijas
+            alineadas en <strong>Latín</strong>, <strong>Español</strong> e <strong>Inglés</strong>.
+          </p>
+
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Buscar por título, palabra, santo o categoría (ej. Ave Maria, Tantum Ergo, Espíritu Santo)..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="filter-row" role="tablist" aria-label="Filtrar por tipo">
+            <button class="filter-pill active" data-type="todos" type="button">Todos <span class="count" id="count-todos">0</span></button>
+            <button class="filter-pill" data-type="oracion" type="button">Oraciones <span class="count" id="count-oracion">0</span></button>
+            <button class="filter-pill" data-type="cantico" type="button">Cánticos <span class="count" id="count-cantico">0</span></button>
+            <button class="filter-pill" data-type="novena" type="button">Novenas <span class="count" id="count-novena">0</span></button>
+          </div>
+        </div>
+
+        <div id="results-meta" class="results-meta"></div>
+        <div id="cards-grid" class="cards-grid"></div>
+        <div id="empty-state" class="empty-state hidden">
+          No se encontraron resultados para tu búsqueda. Prueba con otra palabra o cambia el filtro.
+        </div>
+      </section>
+
+      <!-- Vista Detalle / Comparador Trilingüe -->
+      <section id="detail-view" class="hidden" aria-label="Visor y comparador trilingüe">
+        <div class="detail-topbar">
+          <button id="back-btn" class="back-btn" type="button">← Volver al catálogo</button>
+
+          <div class="viewer-controls">
+            <div class="segmented" role="group" aria-label="Modo de columnas">
+              <button class="seg-btn" data-mode="1" type="button">1 idioma</button>
+              <button class="seg-btn" data-mode="2" type="button">2 idiomas</button>
+              <button class="seg-btn active" data-mode="3" type="button">3 idiomas</button>
+            </div>
+
+            <div class="font-controls" role="group" aria-label="Tamaño de letra">
+              <button id="font-dec" class="icon-btn small" type="button" title="Reducir texto">A−</button>
+              <button id="font-inc" class="icon-btn small" type="button" title="Aumentar texto">A+</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="lang-picker" class="lang-picker hidden"></div>
+
+        <article class="reader-card">
+          <header class="reader-header">
+            <div class="reader-badges" id="detail-badges"></div>
+            <h2 id="detail-title"></h2>
+            <p id="detail-subtitle" class="reader-subtitle"></p>
+          </header>
+
+          <div id="novena-days-bar" class="novena-days hidden" aria-label="Días de la novena"></div>
+
+          <div id="comparator-body" class="comparator-body"></div>
+
+          <footer class="reader-footer">
+            <div class="rights-box">
+              <div><strong>Fuente:</strong> <span id="detail-source"></span></div>
+              <div><strong>Derechos:</strong> <span id="detail-license"></span></div>
+              <div id="detail-notes-wrap" class="hidden"><strong>Nota:</strong> <span id="detail-notes"></span></div>
+            </div>
+
+            <div class="footer-actions">
+              <button id="copy-btn" class="action-btn" type="button">Copiar texto</button>
+              <a id="partitura-link" class="action-btn hidden" href="#" target="_blank" rel="noopener">Ver partitura (GregoBase)</a>
+              <a id="json-link" class="action-btn secondary" href="#" target="_blank" rel="noopener">Ver JSON API</a>
+            </div>
+          </footer>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          <strong>Vox Ecclesiae</strong> — Iniciativa laica católica, abierta y sin fines de lucro.
+          Datos verificados con fuente y licencia explícita.
+        </p>
+        <p class="footer-sub">API estática v1 · Base SQLite portable · Funciona sin conexión (PWA)</p>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

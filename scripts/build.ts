@@ -1,4 +1,4 @@
-import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { FOLDERS, loadAndValidateAll } from "./loader.ts";
@@ -194,6 +194,15 @@ for (const entry of entries) {
 
 db.close();
 
+// Copiar interfaz web (PWA) si existe
+const webDir = resolve(rootDir, "web");
+if (existsSync(webDir)) {
+  cpSync(webDir, distDir, { recursive: true });
+}
+
 console.log(`Build completado en dist/:`);
 console.log(`- API estática: dist/api/v1/ (${entries.length} endpoints + catalogo.json + all.json)`);
 console.log(`- Base SQLite:  dist/vox-ecclesiae.db`);
+if (existsSync(webDir)) {
+  console.log(`- Web / PWA:    dist/index.html`);
+}

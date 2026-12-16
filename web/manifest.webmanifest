@@ -1,0 +1,9 @@
+{
+  "name": "Vox Ecclesiae",
+  "short_name": "Vox Ecclesiae",
+  "description": "Oraciones, cánticos tradicionales y novenas católicas en Latín, Español e Inglés.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#6b1d2f"
+}

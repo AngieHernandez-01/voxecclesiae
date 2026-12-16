@@ -10,7 +10,8 @@
   "scripts": {
     "validate": "node --experimental-strip-types scripts/validate.ts",
     "build": "node --experimental-strip-types scripts/build.ts",
-    "check": "npm run validate && npm run build"
+    "check": "npm run validate && npm run build",
+    "preview": "node --experimental-strip-types scripts/serve.ts"
   },
   "keywords": [
     "catholic",
