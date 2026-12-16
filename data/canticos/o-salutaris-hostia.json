@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "o-salutaris-hostia",
+  "tipo": "cantico",
+  "categorias": ["eucaristica", "adoracion", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "momento_misa": ["adoracion", "comunion"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Verbum Supernum Prodiens (Santo Tomás de Aquino, s. XIII) — Liber Usualis",
+    "notas": "Últimas dos estrofas del himno Verbum Supernum Prodiens, cantadas en la Exposición del Santísimo."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=2277"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "O Salutaris Hostia",
+      "subtitulo": "Himno para la Exposición del Santísimo",
+      "texto": [
+        "O salutáris Hóstia,\nquae caeli pandis óstium:\nbella premunt hostília,\nda robur, fer auxílium.",
+        "Uni trinóque Dómino\nsit sempitérna glória,\nqui vitam sine término\nnobis donet in pátria. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Oh Hostia Salvadora",
+      "subtitulo": "Himno para la Exposición del Santísimo",
+      "texto": [
+        "Oh Hostia salvadora,\nque abres la puerta del cielo:\nnos oprimen las luchas enemigas;\ndanos fuerza, tráenos auxilio.",
+        "Al Señor uno y trino\nsea dada gloria sempiterna;\nque Él nos conceda vida sin fin\nen la patria celestial. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "O Saving Victim",
+      "subtitulo": "Hymn for Exposition of the Blessed Sacrament",
+      "texto": [
+        "O saving Victim, opening wide\nthe gate of heaven to man below:\nour foes press on from every side;\nthine aid supply, thy strength bestow.",
+        "To thy great name be endless praise,\nimmortal Godhead, One in Three;\nO grant us endless length of days\nin our true native land with thee. Amen."
+      ]
+    }
+  }
+}

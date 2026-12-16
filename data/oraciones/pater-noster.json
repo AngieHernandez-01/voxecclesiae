@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "pater-noster",
+  "tipo": "oracion",
+  "categorias": ["basicas", "rosario", "liturgica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A: Oraciones comunes)",
+    "notas": "Oración dominical tradicional (Mt 6, 9-13)."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Pater Noster",
+      "texto": [
+        "Pater noster, qui es in caelis, sanctificétur nomen tuum.",
+        "Advéniat regnum tuum. Fiat volúntas tua, sicut in caelo et in terra.",
+        "Panem nostrum quotidiánum da nobis hódie,",
+        "et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris.",
+        "Et ne nos indúcas in tentatiónem, sed líbera nos a malo. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Padrenuestro",
+      "texto": [
+        "Padre nuestro, que estás en el cielo, santificado sea tu Nombre;",
+        "venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo.",
+        "Danos hoy nuestro pan de cada día;",
+        "perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden;",
+        "no nos dejes caer en la tentación, y líbranos del mal. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Our Father",
+      "texto": [
+        "Our Father, who art in heaven, hallowed be thy name;",
+        "thy kingdom come, thy will be done on earth as it is in heaven.",
+        "Give us this day our daily bread,",
+        "and forgive us our trespasses, as we forgive those who trespass against us;",
+        "and lead us not into temptation, but deliver us from evil. Amen."
+      ]
+    }
+  }
+}

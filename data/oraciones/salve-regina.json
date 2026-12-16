@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "salve-regina",
+  "tipo": "oracion",
+  "categorias": ["basicas", "mariana", "rosario", "liturgica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "santo_o_advocacion": "Santísima Virgen María"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A: Oraciones comunes)",
+    "notas": "Antífona mariana tradicional del siglo XI."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1174"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Salve Regina",
+      "texto": [
+        "Salve, Regína, Mater misericórdiae, vita, dulcédo, et spes nostra, salve.",
+        "Ad te clamámus, éxsules fílii Hevae. Ad te suspirámus, geméntes et flentes in hac lacrimárum valle.",
+        "Eia, ergo, advocáta nostra, illos tuos misericórdes óculos ad nos convérte.",
+        "Et Iesum, benedíctum fructum ventris tui, nobis post hoc exsílium osténde.",
+        "O clemens, O pia, O dulcis Virgo María."
+      ]
+    },
+    "es-419": {
+      "titulo": "La Salve",
+      "texto": [
+        "Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve.",
+        "A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando, en este valle de lágrimas.",
+        "Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos;",
+        "y después de este destierro, muéstranos a Jesús, fruto bendito de tu vientre.",
+        "¡Oh clemente, oh piadosa, oh dulce Virgen María!"
+      ]
+    },
+    "en": {
+      "titulo": "Hail, Holy Queen",
+      "texto": [
+        "Hail, holy Queen, Mother of mercy, our life, our sweetness, and our hope.",
+        "To thee do we cry, poor banished children of Eve. To thee do we send up our sighs, mourning and weeping in this valley of tears.",
+        "Turn then, most gracious advocate, thine eyes of mercy toward us;",
+        "and after this our exile, show unto us the blessed fruit of thy womb, Jesus.",
+        "O clement, O loving, O sweet Virgin Mary."
+      ]
+    }
+  }
+}

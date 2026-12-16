@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "signum-crucis",
+  "tipo": "oracion",
+  "categorias": ["basicas", "trinitaria", "rosario"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A: Oraciones comunes)",
+    "notas": "Fórmula tradicional inmemorial de la Iglesia Católica."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Signum Crucis",
+      "texto": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Señal de la Cruz",
+      "texto": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Sign of the Cross",
+      "texto": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen."
+      ]
+    }
+  }
+}

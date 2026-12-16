@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vox-ecclesiae.org/schema/entry.schema.json",
+  "title": "Vox Ecclesiae Entry",
+  "description": "Esquema canónico para oraciones, cánticos tradicionales y novenas fijas en Latín (la), Español Latinoamérica (es-419) e Inglés (en), con soporte para variantes regionales.",
+  "type": "object",
+  "required": ["id", "tipo", "categorias", "derechos", "traducciones"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Identificador único en kebab-case; debe coincidir con el nombre del archivo."
+    },
+    "tipo": {
+      "type": "string",
+      "enum": ["oracion", "cantico", "novena"]
+    },
+    "categorias": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
+    },
+    "metadatos_liturgicos": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tiempos": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "adviento",
+              "navidad",
+              "cuaresma",
+              "semana-santa",
+              "pascua",
+              "ordinario",
+              "todo-el-ano"
+            ]
+          }
+        },
+        "fecha_fiesta": {
+          "type": "string",
+          "pattern": "^((0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])|movil)$",
+          "description": "Fecha fija MM-DD (ej. 12-12) o 'movil' para fiestas móviles."
+        },
+        "santo_o_advocacion": {
+          "type": "string"
+        },
+        "momento_misa": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": ["entrada", "ofertorio", "comunion", "salida", "adoracion", "general"]
+          }
+        }
+      }
+    },
+    "derechos": {
+      "type": "object",
+      "required": ["licencia", "fuente"],
+      "additionalProperties": false,
+      "properties": {
+        "licencia": {
+          "type": "string",
+          "enum": [
+            "dominio-publico",
+            "cc0",
+            "cc-by",
+            "cc-by-sa",
+            "uso-pastoral-no-comercial"
+          ]
+        },
+        "fuente": {
+          "type": "string",
+          "minLength": 3
+        },
+        "notas": {
+          "type": "string"
+        }
+      }
+    },
+    "recursos": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "partitura_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "audio_url": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "traducciones": {
+      "type": "object",
+      "required": ["la", "es-419", "en"],
+      "patternProperties": {
+        "^[a-z]{2}(-[A-Z0-9]{2,4})?$": {
+          "oneOf": [
+            { "$ref": "#/$defs/textoTraduccion" },
+            { "$ref": "#/$defs/novenaTraduccion" }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "textoTraduccion": {
+      "type": "object",
+      "required": ["titulo", "texto"],
+      "additionalProperties": false,
+      "properties": {
+        "titulo": { "type": "string", "minLength": 1 },
+        "subtitulo": { "type": "string" },
+        "texto": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "fuente_traduccion": { "type": "string" }
+      }
+    },
+    "novenaDia": {
+      "type": "object",
+      "required": ["dia", "titulo", "oracion"],
+      "additionalProperties": false,
+      "properties": {
+        "dia": { "type": "integer", "minimum": 1, "maximum": 9 },
+        "titulo": { "type": "string", "minLength": 1 },
+        "meditacion": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "oracion": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "novenaTraduccion": {
+      "type": "object",
+      "required": ["titulo", "oracion_inicial", "dias", "oracion_final"],
+      "additionalProperties": false,
+      "properties": {
+        "titulo": { "type": "string", "minLength": 1 },
+        "subtitulo": { "type": "string" },
+        "oracion_inicial": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "dias": {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "items": { "$ref": "#/$defs/novenaDia" }
+        },
+        "oracion_final": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "fuente_traduccion": { "type": "string" }
+      }
+    }
+  }
+}

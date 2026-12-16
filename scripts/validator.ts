@@ -1,0 +1,196 @@
+import type { EntryType, LicenseType, LiturgicalSeason, MassMoment, VoxEntry } from "./types.ts";
+
+const REQUIRED_LANGS = ["la", "es-419", "en"] as const;
+const VALID_TYPES = new Set<EntryType>(["oracion", "cantico", "novena"]);
+const VALID_LICENSES = new Set<LicenseType>([
+  "dominio-publico",
+  "cc0",
+  "cc-by",
+  "cc-by-sa",
+  "uso-pastoral-no-comercial",
+]);
+const VALID_SEASONS = new Set<LiturgicalSeason>([
+  "adviento",
+  "navidad",
+  "cuaresma",
+  "semana-santa",
+  "pascua",
+  "ordinario",
+  "todo-el-ano",
+]);
+const VALID_MOMENTS = new Set<MassMoment>([
+  "entrada",
+  "ofertorio",
+  "comunion",
+  "salida",
+  "adoracion",
+  "general",
+]);
+
+const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const LANG_RE = /^[a-z]{2}(-[A-Z0-9]{2,4})?$/;
+const FEAST_RE = /^((0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])|movil)$/;
+
+function isNonEmptyString(val: unknown): val is string {
+  return typeof val === "string" && val.trim().length > 0;
+}
+
+function isStringArray(val: unknown, minLen = 1): val is string[] {
+  return Array.isArray(val) && val.length >= minLen && val.every(isNonEmptyString);
+}
+
+export function validateEntry(
+  raw: unknown,
+  expectedId: string,
+  expectedType: EntryType,
+): { valid: boolean; errors: string[]; entry?: VoxEntry } {
+  const errors: string[] = [];
+
+  if (typeof raw !== "object" || raw === null || Array.isArray(raw)) {
+    return { valid: false, errors: ["El archivo JSON debe contener un objeto raíz."] };
+  }
+
+  const obj = raw as Record<string, unknown>;
+
+  if (!isNonEmptyString(obj.id) || !ID_RE.test(obj.id)) {
+    errors.push("El campo 'id' debe estar en formato kebab-case (ej. 'ave-maria').");
+  } else if (obj.id !== expectedId) {
+    errors.push(`El campo 'id' ('${obj.id}') debe coincidir con el nombre del archivo ('${expectedId}').`);
+  }
+
+  if (typeof obj.tipo !== "string" || !VALID_TYPES.has(obj.tipo as EntryType)) {
+    errors.push("El campo 'tipo' debe ser 'oracion', 'cantico' o 'novena'.");
+  } else if (obj.tipo !== expectedType) {
+    errors.push(`El campo 'tipo' ('${obj.tipo}') no coincide con la carpeta ('${expectedType}').`);
+  }
+
+  if (!isStringArray(obj.categorias, 1)) {
+    errors.push("El campo 'categorias' debe ser un arreglo con al menos una categoría.");
+  }
+
+  // Derechos
+  if (typeof obj.derechos !== "object" || obj.derechos === null) {
+    errors.push("El objeto 'derechos' es obligatorio.");
+  } else {
+    const d = obj.derechos as Record<string, unknown>;
+    if (typeof d.licencia !== "string" || !VALID_LICENSES.has(d.licencia as LicenseType)) {
+      errors.push("El campo 'derechos.licencia' no es válido.");
+    }
+    if (!isNonEmptyString(d.fuente) || d.fuente.trim().length < 3) {
+      errors.push("El campo 'derechos.fuente' es obligatorio (mínimo 3 caracteres).");
+    }
+  }
+
+  // Metadatos litúrgicos (opcionales)
+  if (obj.metadatos_liturgicos !== undefined) {
+    if (typeof obj.metadatos_liturgicos !== "object" || obj.metadatos_liturgicos === null) {
+      errors.push("'metadatos_liturgicos' debe ser un objeto.");
+    } else {
+      const m = obj.metadatos_liturgicos as Record<string, unknown>;
+      if (m.tiempos !== undefined) {
+        if (!Array.isArray(m.tiempos) || !m.tiempos.every((s) => VALID_SEASONS.has(s as LiturgicalSeason))) {
+          errors.push("'metadatos_liturgicos.tiempos' contiene valores no válidos.");
+        }
+      }
+      if (m.fecha_fiesta !== undefined && (typeof m.fecha_fiesta !== "string" || !FEAST_RE.test(m.fecha_fiesta))) {
+        errors.push("'metadatos_liturgicos.fecha_fiesta' debe ser 'MM-DD' o 'movil'.");
+      }
+      if (m.momento_misa !== undefined) {
+        if (!Array.isArray(m.momento_misa) || !m.momento_misa.every((x) => VALID_MOMENTS.has(x as MassMoment))) {
+          errors.push("'metadatos_liturgicos.momento_misa' contiene valores no válidos.");
+        }
+      }
+    }
+  }
+
+  // Traducciones
+  if (typeof obj.traducciones !== "object" || obj.traducciones === null || Array.isArray(obj.traducciones)) {
+    errors.push("El objeto 'traducciones' es obligatorio.");
+  } else {
+    const trads = obj.traducciones as Record<string, unknown>;
+    const langKeys = Object.keys(trads);
+
+    for (const reqLang of REQUIRED_LANGS) {
+      if (!(reqLang in trads)) {
+        errors.push(`Falta la traducción obligatoria '${reqLang}'.`);
+      }
+    }
+
+    for (const lang of langKeys) {
+      if (!LANG_RE.test(lang)) {
+        errors.push(`Código de idioma BCP 47 inválido: '${lang}'.`);
+      }
+    }
+
+    if (expectedType === "oracion" || expectedType === "cantico") {
+      const lengths: Record<string, number> = {};
+      for (const lang of langKeys) {
+        const t = trads[lang] as Record<string, unknown>;
+        if (typeof t !== "object" || t === null) {
+          errors.push(`La traducción '${lang}' debe ser un objeto.`);
+          continue;
+        }
+        if (!isNonEmptyString(t.titulo)) {
+          errors.push(`Falta 'traducciones.${lang}.titulo'.`);
+        }
+        if (!isStringArray(t.texto, 1)) {
+          errors.push(`'traducciones.${lang}.texto' debe ser un arreglo con al menos un párrafo/estrofa.`);
+        } else {
+          lengths[lang] = t.texto.length;
+        }
+      }
+
+      // Verificar alineación paralela entre idiomas
+      const uniqueLengths = new Set(Object.values(lengths));
+      if (uniqueLengths.size > 1) {
+        const detail = Object.entries(lengths)
+          .map(([k, v]) => `${k}=${v}`)
+          .join(", ");
+        errors.push(`Los párrafos/estrofas deben estar alineados entre todos los idiomas (${detail}).`);
+      }
+    } else if (expectedType === "novena") {
+      for (const lang of langKeys) {
+        const t = trads[lang] as Record<string, unknown>;
+        if (typeof t !== "object" || t === null) {
+          errors.push(`La traducción '${lang}' debe ser un objeto.`);
+          continue;
+        }
+        if (!isNonEmptyString(t.titulo)) {
+          errors.push(`Falta 'traducciones.${lang}.titulo'.`);
+        }
+        if (!isStringArray(t.oracion_inicial, 1)) {
+          errors.push(`Falta 'traducciones.${lang}.oracion_inicial'.`);
+        }
+        if (!isStringArray(t.oracion_final, 1)) {
+          errors.push(`Falta 'traducciones.${lang}.oracion_final'.`);
+        }
+        if (!Array.isArray(t.dias) || t.dias.length !== 9) {
+          errors.push(`'traducciones.${lang}.dias' debe contener exactamente 9 días.`);
+        } else {
+          t.dias.forEach((d: unknown, idx: number) => {
+            const day = d as Record<string, unknown>;
+            if (typeof day !== "object" || day === null) {
+              errors.push(`'traducciones.${lang}.dias[${idx}]' debe ser un objeto.`);
+              return;
+            }
+            if (day.dia !== idx + 1) {
+              errors.push(`'traducciones.${lang}.dias[${idx}].dia' debe ser ${idx + 1}.`);
+            }
+            if (!isNonEmptyString(day.titulo)) {
+              errors.push(`Falta el título del día ${idx + 1} en '${lang}'.`);
+            }
+            if (!isStringArray(day.oracion, 1)) {
+              errors.push(`Falta la oración del día ${idx + 1} en '${lang}'.`);
+            }
+          });
+        }
+      }
+    }
+  }
+
+  return {
+    valid: errors.length === 0,
+    errors,
+    entry: errors.length === 0 ? (obj as unknown as VoxEntry) : undefined,
+  };
+}

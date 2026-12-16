@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "angelus",
+  "tipo": "oracion",
+  "categorias": ["mariana", "devocion-diaria", "encarnacion"],
+  "metadatos_liturgicos": {
+    "tiempos": ["adviento", "navidad", "cuaresma", "ordinario"],
+    "santo_o_advocacion": "Santísima Virgen María"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A: Oraciones comunes)",
+    "notas": "Oración tradicional rezada a las 6:00, 12:00 y 18:00 fuera del tiempo pascual."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Angelus",
+      "texto": [
+        "V. Ángelus Dómini nuntiávit Maríae.\nR. Et concépit de Spíritu Sancto. (Ave, María...)",
+        "V. Ecce ancílla Dómini.\nR. Fiat mihi secúndum verbum tuum. (Ave, María...)",
+        "V. Et Verbum caro factum est.\nR. Et habitávit in nobis. (Ave, María...)",
+        "V. Ora pro nobis, sancta Dei Génetrix.\nR. Ut digni efficiámur promissiónibus Christi.",
+        "Orémus. Grátiam tuam, quaésumus, Dómine, méntibus nostris infúnde; ut qui, Ángelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus, per passiónem eius et crucem ad resurrectiónis glóriam perducámur. Per eúndem Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "El Ángelus",
+      "texto": [
+        "V. El Ángel del Señor anunció a María.\nR. Y concibió por obra del Espíritu Santo. (Avemaría...)",
+        "V. He aquí la esclava del Señor.\nR. Hágase en mí según tu palabra. (Avemaría...)",
+        "V. Y el Verbo se hizo carne.\nR. Y habitó entre nosotros. (Avemaría...)",
+        "V. Ruega por nosotros, Santa Madre de Dios.\nR. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo.",
+        "Oremos. Te suplicamos, Señor, que derrames tu gracia en nuestras almas, para que los que, por el anuncio del Ángel, hemos conocido la encarnación de tu Hijo Jesucristo, por su pasión y su cruz seamos llevados a la gloria de su resurrección. Por el mismo Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "The Angelus",
+      "texto": [
+        "V. The Angel of the Lord declared unto Mary.\nR. And she conceived of the Holy Spirit. (Hail Mary...)",
+        "V. Behold the handmaid of the Lord.\nR. Be it done unto me according to thy word. (Hail Mary...)",
+        "V. And the Word was made flesh.\nR. And dwelt among us. (Hail Mary...)",
+        "V. Pray for us, O holy Mother of God.\nR. That we may be made worthy of the promises of Christ.",
+        "Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts; that we, to whom the incarnation of Christ, thy Son, was made known by the message of an angel, may by his passion and cross be brought to the glory of his resurrection, through the same Christ our Lord. Amen."
+      ]
+    }
+  }
+}

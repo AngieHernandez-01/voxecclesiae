@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "veni-creator-spiritus",
+  "tipo": "cantico",
+  "categorias": ["espiritu-santo", "pentecostes", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["pascua", "todo-el-ano"],
+    "fecha_fiesta": "movil",
+    "momento_misa": ["entrada", "general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Himno atribuido a Rabano Mauro (s. IX) — Liber Usualis / Enchiridion Indulgentiarum",
+    "notas": "Himno solemne al Espíritu Santo cantado en Pentecostés, ordenaciones y comienzos de año."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=2955"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Veni, Creator Spiritus",
+      "subtitulo": "Himno al Espíritu Santo",
+      "texto": [
+        "Veni, Creátor Spíritus,\nmentes tuórum vísita,\nimple supérna grátia,\nquae tu creásti péctora.",
+        "Qui díceris Paráclitus,\naltíssimi donum Dei,\nfons vivus, ignis, cáritas,\net spiritális únctio.",
+        "Tu septifórmis múnere,\ndígitus patérnae déxterae,\ntu rite promíssum Patris,\nsermóne ditans gúttura.",
+        "Accénde lumen sénsibus,\ninfúnde amórem córdibus,\ninfírma nostri córporis\nvirtúte firmans pérpeti.",
+        "Hostem repéllas lóngius,\npacémque dones prótinus;\nductóre sic te práevio\nvitémus omne nóxium.",
+        "Per te sciámus da Patrem,\nnoscámus atque Fílium,\nteque utriúsque Spíritum\ncredámus omni témpore.",
+        "Deo Patri sit glória,\net Fílio, qui a mórtuis\nsurréxit, ac Paráclito,\nin saeculórum saécula. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Ven, Espíritu Creador",
+      "subtitulo": "Himno al Espíritu Santo",
+      "texto": [
+        "Ven, Espíritu Creador,\nvisita las almas de tus fieles,\nllena de la divina gracia\nlos corazones que tú mismo creaste.",
+        "Tú eres nuestro Consolador,\ndon de Dios Altísimo,\nfuente viva, fuego, caridad\ny espiritual unción.",
+        "Tú derramas sobre nosotros los siete dones;\ntú, el dedo de la diestra del Padre;\ntú, fiel promesa del Padre,\nque inspiras nuestras palabras.",
+        "Ilumina nuestros sentidos,\ninfunde tu amor en nuestros corazones,\ny con tu perpetuo auxilio,\nfortalece la debilidad de nuestro cuerpo.",
+        "Aleja de nosotros al enemigo,\ndanos pronto la paz,\nsé nuestro director y nuestro guía,\npara que evitemos todo mal.",
+        "Por ti conozcamos al Padre,\ny también al Hijo;\ny creamos en todo tiempo\nen ti, Espíritu de ambos.",
+        "Gloria a Dios Padre,\ny al Hijo que resucitó de entre los muertos,\ny al Espíritu Consolador,\npor los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Come, Holy Ghost, Creator Blest",
+      "subtitulo": "Hymn to the Holy Spirit",
+      "texto": [
+        "Come, Holy Ghost, Creator blest,\nand in our hearts take up thy rest;\ncome with thy grace and heavenly aid\nto fill the hearts which thou hast made.",
+        "O Comforter, to thee we cry,\nO heavenly gift of God most high,\nO fount of life and fire of love,\nand sweet anointing from above.",
+        "Thou in thy sevenfold gifts are known;\nthou, finger of God's hand we own;\nthou, promise of the Father, thou\nwho dost the tongue with power imbue.",
+        "Kindle our sense from above,\nand make our hearts o'erflow with love;\nwith patience firm and virtue high\nthe weakness of our flesh supply.",
+        "Far from us drive the foe we dread,\nand grant us thy peace instead;\nso shall we not, with thee for guide,\nturn from the path of life aside.",
+        "Oh, may thy grace on us bestow\nthe Father and the Son to know;\nand thee, through endless times confessed,\nof both the eternal Spirit blest.",
+        "Now to the Father and the Son,\nwho rose from death, be glory done,\nwith thee, O Holy Comforter,\nhenceforth by all forevermore. Amen."
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "anima-christi",
+  "tipo": "oracion",
+  "categorias": ["eucaristica", "accion-de-gracias", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A: Oraciones comunes)",
+    "notas": "Oración eucarística medieval (siglo XIV), muy difundida por San Ignacio de Loyola."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Anima Christi",
+      "texto": [
+        "Ánima Christi, sanctífica me.\nCorpus Christi, salva me.\nSanguis Christi, inébria me.\nAqua láteris Christi, lava me.",
+        "Pássio Christi, confórta me.\nO bone Iesu, exáudi me.\nIntra tua vúlnera abscónde me.",
+        "Ne permíttas me separári a te.\nAb hoste malígno defénde me.\nIn hora mortis meae voca me.",
+        "Et iube me veníre ad te,\nut cum Sanctis tuis laudem te\nin saécula saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Alma de Cristo",
+      "texto": [
+        "Alma de Cristo, santifícame.\nCuerpo de Cristo, sálvame.\nSangre de Cristo, embriágame.\nAgua del costado de Cristo, lávame.",
+        "Pasión de Cristo, confórtame.\n¡Oh buen Jesús!, óyeme.\nDentro de tus llagas, escóndeme.",
+        "No permitas que me aparte de ti.\nDel maligno enemigo, defiéndeme.\nEn la hora de mi muerte, llámame.",
+        "Y mándame ir a ti,\npara que con tus santos te alabe\npor los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Soul of Christ",
+      "texto": [
+        "Soul of Christ, sanctify me.\nBody of Christ, save me.\nBlood of Christ, inebriate me.\nWater from the side of Christ, wash me.",
+        "Passion of Christ, strengthen me.\nO good Jesus, hear me.\nWithin thy wounds hide me.",
+        "Suffer me not to be separated from thee.\nFrom the malicious enemy defend me.\nIn the hour of my death call me.",
+        "And bid me come unto thee,\nthat with thy saints I may praise thee\nforever and ever. Amen."
+      ]
+    }
+  }
+}

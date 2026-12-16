@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "tantum-ergo",
+  "tipo": "cantico",
+  "categorias": ["eucaristica", "adoracion", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano", "semana-santa"],
+    "momento_misa": ["adoracion", "comunion"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Pange Lingua Gloriosi (Santo Tomás de Aquino, s. XIII) — Liber Usualis",
+    "notas": "Últimas dos estrofas del himno Pange Lingua, cantadas tradicionalmente en la Bendición con el Santísimo Sacramento."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1261"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Tantum Ergo",
+      "subtitulo": "Himno Eucarístico (Santo Tomás de Aquino)",
+      "texto": [
+        "Tantum ergo Sacraméntum\nvenerémur cérnui:\net antíquum documéntum\nnovo cedat rítui:\npraestet fides suppleméntum\nsénsuum deféctui.",
+        "Genitóri, Genitóque\nlaus et iubilátio,\nsalus, honor, virtus quoque\nsit et benedíctio:\nprocedénti ab utróque\ncompar sit laudátio. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Tantum Ergo (A tan grande Sacramento)",
+      "subtitulo": "Himno Eucarístico (Santo Tomás de Aquino)",
+      "texto": [
+        "Veneremos, pues, inclinados\ntan grande Sacramento;\ny la antigua figura\nceda el paso al nuevo rito;\nla fe supla la incapacidad\nde los sentidos.",
+        "Al Padre y al Hijo\nsean dados alabanza y júbilo,\nsalud, honor, poder\ny bendición;\nuna gloria igual sea dada\nal que de uno y otro procede. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Tantum Ergo (Down in Adoration Falling)",
+      "subtitulo": "Eucharistic Hymn (St. Thomas Aquinas)",
+      "texto": [
+        "Down in adoration falling,\nLo! the sacred Host we hail,\nLo! o'er ancient forms departing\nnewer rites of grace prevail;\nfaith for all defects supplying,\nwhere the feeble senses fail.",
+        "To the everlasting Father,\nand the Son who reigns on high,\nwith the Holy Spirit proceeding\nforth from each eternally,\nbe salvation, honor, blessing,\nmight, and endless majesty. Amen."
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "vox-ecclesiae",
+  "version": "0.1.0",
+  "description": "Base de datos abierta, estructurada y trilingüe (Latín, Español, Inglés) de oraciones, cánticos tradicionales y novenas católicas.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "validate": "node --experimental-strip-types scripts/validate.ts",
+    "build": "node --experimental-strip-types scripts/build.ts",
+    "check": "npm run validate && npm run build"
+  },
+  "keywords": [
+    "catholic",
+    "prayers",
+    "hymns",
+    "novenas",
+    "latin",
+    "spanish",
+    "english",
+    "open-data",
+    "api"
+  ]
+}

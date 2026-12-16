@@ -1,0 +1,246 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-espiritu-santo",
+  "tipo": "novena",
+  "categorias": ["espiritu-santo", "pentecostes", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["pascua"],
+    "fecha_fiesta": "movil",
+    "santo_o_advocacion": "Espíritu Santo (Pentecostés)"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Tradición litúrgica católica (Novena de Pentecostés — 7 dones del Espíritu Santo)",
+    "notas": "La primera novena de la historia cristiana, rezada tradicionalmente entre la Ascensión y Pentecostés."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Spiritum Sanctum",
+      "subtitulo": "Praeparatio ad sollemnitatem Pentecostes",
+      "oracion_inicial": [
+        "Veni, Sancte Spíritus, reple tuórum corda fidélium, et tui amóris in eis ignem accénde.",
+        "V. Emítte Spíritum tuum et creabúntur.\nR. Et renovábis fáciem terrae."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Donum Sapientiae",
+          "oracion": [
+            "Veni, Spíritus Sapiéntiae, doce cor meum diligére caeléstia et recte iudicáre de rebus mundi."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Donum Intellectus",
+          "oracion": [
+            "Veni, Spíritus Intelléctus, illúmina mentem meam ut mystéria fidei clárius comprehéndam."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Donum Consilii",
+          "oracion": [
+            "Veni, Spíritus Consílii, dírige gressus meos ut semper éligam quod Deo magis placet."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Donum Fortitudinis",
+          "oracion": [
+            "Veni, Spíritus Fortitúdinis, robóra ánimam meam in tentatiónibus et adversitátibus vitae."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Donum Scientiae",
+          "oracion": [
+            "Veni, Spíritus Sciéntiae, fac me cognóscere vanitátem rerum terrenárum et bonitátem Creatóris."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Donum Pietatis",
+          "oracion": [
+            "Veni, Spíritus Pietátis, infúnde in cor meum amórem filiálem erga Deum Patrem et caritátem erga frátres."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Donum Timoris Domini",
+          "oracion": [
+            "Veni, Spíritus Timóris Dómini, custódi me a peccáto et reveréntiam sanctam in me consérva."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Fructus Spiritus Sancti",
+          "oracion": [
+            "Veni, Sancte Spíritus, fac ut vita mea áfferat fructus caritátis, gáudii, pacis et patiéntiae."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Consecratio et Renovatio",
+          "oracion": [
+            "Veni, Sancte Spíritus, renova cor meum et Ecclésiam tuam sicut in die Pentecóstes. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Deus, qui corda fidélium Sancti Spíritus illustratióne docuísti, da nobis in eódem Spíritu recta sápere, et de eius semper consolatióne gaudére. Per Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena al Espíritu Santo",
+      "subtitulo": "Preparación para la solemnidad de Pentecostés",
+      "oracion_inicial": [
+        "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor.",
+        "V. Envía tu Espíritu y serán creados.\nR. Y renovarás la faz de la tierra."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Don de Sabiduría",
+          "oracion": [
+            "Ven, Espíritu de Sabiduría, enseña a mi corazón a amar las cosas del cielo y a juzgar rectamente las realidades del mundo."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Don de Entendimiento",
+          "oracion": [
+            "Ven, Espíritu de Entendimiento, ilumina mi mente para que comprenda con mayor claridad los misterios de la fe."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Don de Consejo",
+          "oracion": [
+            "Ven, Espíritu de Consejo, guía mis pasos para que elija siempre lo que más agrada a Dios."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Don de Fortaleza",
+          "oracion": [
+            "Ven, Espíritu de Fortaleza, sostén mi alma en las tentaciones y adversidades de la vida."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Don de Ciencia",
+          "oracion": [
+            "Ven, Espíritu de Ciencia, ayúdame a reconocer la fugacidad de lo terreno y la bondad del Creador en toda obra suya."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Don de Piedad",
+          "oracion": [
+            "Ven, Espíritu de Piedad, derrama en mi corazón un amor filial hacia Dios Padre y una sincera caridad hacia mis hermanos."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Don de Temor de Dios",
+          "oracion": [
+            "Ven, Espíritu de Temor de Dios, guárdame del pecado y conserva en mí un santo respeto y reverencia ante el Señor."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Los Frutos del Espíritu",
+          "oracion": [
+            "Ven, Espíritu Santo, haz que mi vida produzca frutos abundantes de amor, alegría, paz y paciencia."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Consagración y Renovación",
+          "oracion": [
+            "Ven, Espíritu Santo, renueva mi corazón y toda tu Iglesia como en el día de Pentecostés. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Oh Dios, que instruiste los corazones de tus fieles con la luz del Espíritu Santo, concédenos que, animados y guiados por este mismo Espíritu, aprendamos a obrar rectamente y gocemos siempre de su divino consuelo. Por Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to the Holy Spirit",
+      "subtitulo": "Preparation for the Solemnity of Pentecost",
+      "oracion_inicial": [
+        "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love.",
+        "V. Send forth your Spirit and they shall be created.\nR. And you shall renew the face of the earth."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Gift of Wisdom",
+          "oracion": [
+            "Come, Spirit of Wisdom, teach my heart to love heavenly things and to judge rightly the affairs of the world."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Gift of Understanding",
+          "oracion": [
+            "Come, Spirit of Understanding, enlighten my mind that I may comprehend more clearly the mysteries of faith."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Gift of Counsel",
+          "oracion": [
+            "Come, Spirit of Counsel, guide my steps so that I may always choose what is most pleasing to God."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Gift of Fortitude",
+          "oracion": [
+            "Come, Spirit of Fortitude, strengthen my soul in the temptations and trials of life."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Gift of Knowledge",
+          "oracion": [
+            "Come, Spirit of Knowledge, help me discern the passing nature of earthly things and the goodness of the Creator."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Gift of Piety",
+          "oracion": [
+            "Come, Spirit of Piety, pour into my heart filial love toward God the Father and charity toward my brothers and sisters."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Gift of Fear of the Lord",
+          "oracion": [
+            "Come, Spirit of Fear of the Lord, guard me from sin and preserve within me a holy reverence for God."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Fruits of the Holy Spirit",
+          "oracion": [
+            "Come, Holy Spirit, make my life bear abundant fruits of charity, joy, peace, and patience."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Consecration and Renewal",
+          "oracion": [
+            "Come, Holy Spirit, renew my heart and your entire Church as on the day of Pentecost. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. O God, who by the light of the Holy Spirit did instruct the hearts of the faithful, grant that by the same Holy Spirit we may be truly wise and ever enjoy his consolations. Through Christ our Lord. Amen."
+      ]
+    }
+  }
+}

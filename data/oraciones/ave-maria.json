@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "ave-maria",
+  "tipo": "oracion",
+  "categorias": ["basicas", "mariana", "rosario"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "santo_o_advocacion": "Santísima Virgen María"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A: Oraciones comunes)",
+    "notas": "Oración mariana tradicional basada en Lc 1, 28 y Lc 1, 42."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Ave Maria",
+      "texto": [
+        "Ave, María, grátia plena, Dóminus tecum.",
+        "Benedícta tu in muliéribus, et benedíctus fructus ventris tui, Iesus.",
+        "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostrae. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Avemaría",
+      "texto": [
+        "Dios te salve, María, llena eres de gracia, el Señor es contigo.",
+        "Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.",
+        "Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Hail Mary",
+      "texto": [
+        "Hail, Mary, full of grace, the Lord is with thee.",
+        "Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus.",
+        "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+      ]
+    }
+  }
+}

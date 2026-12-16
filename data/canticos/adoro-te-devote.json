@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "adoro-te-devote",
+  "tipo": "cantico",
+  "categorias": ["eucaristica", "adoracion", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "momento_misa": ["adoracion", "comunion"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "fuente": "Himno de Santo Tomás de Aquino (s. XIII) — Liber Usualis / Enchiridion Indulgentiarum",
+    "notas": "Himno eucarístico tradicional de adoración."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=2274"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Adoro Te Devote",
+      "subtitulo": "Himno Eucarístico (Santo Tomás de Aquino)",
+      "texto": [
+        "Adóro te devóte, latens Déitas,\nquae sub his figúris vere látitas:\ntibi se cor meum totum súbicit,\nquia te contémplans totum déficit.",
+        "Visus, tactus, gustus in te fállitur,\nsed audítu solo tuto créditur:\ncredo quidquid dixit Dei Fílius:\nnil hoc verbo veritátis vérius.",
+        "In cruce latébat sola Déitas,\nat hic latet simul et humánitas:\nambo tamen credens atque cónfitens,\npeto quod petívit latro páenitens.",
+        "Plagas, sicut Thomas, non intúeor,\nDeum tamen meum te confíteor:\nfac me tibi semper magis crédere,\nin te spem habére, te dilígere.",
+        "O memoriále mortis Dómini,\npanis vivus, vitam praestans hómini,\npraesta meae menti de te vívere,\net te illi semper dulce sápere.",
+        "Pie pellicáne, Iesu Dómine,\nme immúndum munda tuo sánguine:\ncuius una stilla salvum fácere\ntotum mundum quit ab omni scélere.",
+        "Iesu, quem velátum nunc aspício,\noro fiat illud quod tam sítio:\nut te reveláta cernens fácie,\nvisu sim beátus tuae glóriae. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Te adoro con devoción",
+      "subtitulo": "Himno Eucarístico (Santo Tomás de Aquino)",
+      "texto": [
+        "Te adoro con devoción, Dios escondido,\noculto verdaderamente bajo estas apariencias.\nA ti se somete mi corazón por completo,\ny se rinde totalmente al contemplarte.",
+        "Al juzgar de ti, se equivocan la vista, el tacto, el gusto;\npero basta el oído para creer con firmeza;\ncreo todo lo que ha dicho el Hijo de Dios:\nnada es más verdadero que esta palabra de verdad.",
+        "En la cruz se escondía solo la divinidad,\npero aquí se esconde también la humanidad;\nsin embargo, creo y confieso ambas cosas,\ny pido lo que pidió aquel ladrón arrepentido.",
+        "No veo las llagas como las vio Tomás,\npero confieso que eres mi Dios:\nhaz que yo crea más y más en ti,\nque en ti espere y que te ame.",
+        "¡Oh memorial de la muerte del Señor!\nPan vivo que das vida al hombre:\nconcede a mi alma que de ti viva\ny que siempre saboree tu dulzura.",
+        "Señor Jesús, bondadoso pelícano,\nlímpiame a mí, inmundo, con tu sangre,\nde la que una sola gota puede liberar\nde todos los crímenes al mundo entero.",
+        "Jesús, a quien ahora veo oculto,\nte ruego que se cumpla lo que tanto ansío:\nque al mirar tu rostro cara a cara,\nsea feliz viendo tu gloria. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Devoutly I Adore Thee",
+      "subtitulo": "Eucharistic Hymn (St. Thomas Aquinas)",
+      "texto": [
+        "Godhead here in hiding, whom I do adore,\nmasked by these bare shadows, shape and nothing more,\nsee, Lord, at thy service low lies here a heart\nlost, all lost in wonder at the God thou art.",
+        "Seeing, touching, tasting are in thee deceived;\nhow says trusty hearing? That shall be believed;\nwhat God's Son has told me, take for truth I do;\ntruth himself speaks truly or there's nothing true.",
+        "On the cross thy godhead made no sign to men;\nhere thy very manhood steals from human ken:\nboth are my confession, both are my belief,\nand I pray the prayer of the dying thief.",
+        "I am not like Thomas, wounds I cannot see,\nbut can plainly call thee Lord and God as he:\nthis faith each day deeper be my holding of,\ndaily make me harder hope and dearer love.",
+        "O thou our reminder of Christ crucified,\nliving Bread, the life of us for whom he died,\nlend this life to me then: feed and feast my mind,\nthere be thou the sweetness man was meant to find.",
+        "Like what tender tales tell of the Pelican,\nbathe me, Jesus Lord, in what thy bosom ran:\nblood whereof a single drop has power to win\nall the world forgiveness of its world of sin.",
+        "Jesus, whom I look at shrouded here below,\nI beseech thee send me what I thirst for so,\nsome day to gaze on thee face to face in light\nand be blest forever with thy glory's sight. Amen."
+      ]
+    }
+  }
+}
