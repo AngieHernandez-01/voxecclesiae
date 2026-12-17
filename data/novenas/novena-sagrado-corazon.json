@@ -1,0 +1,250 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-sagrado-corazon",
+  "tipo": "novena",
+  "categorias": ["sagrado-corazon", "reparacion", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "movil",
+    "santo_o_advocacion": "Sacratísimo Corazón de Jesús"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional al Sagrado Corazón de Jesús (invocación tradicional y colecta de la Solemnidad)",
+    "notas": "Incluye la jaculatoria tradicional indulgenciada ('Cor Iesu sacratissimum, miserere nobis'). Los 9 días siguen el esquema tradicional de consagración y reparación, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Sacratissimum Cor Iesu",
+      "subtitulo": "Praeparatio ad sollemnitatem Sacratissimi Cordis Iesu",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Cor Iesu sacratíssimum, miserére nobis. Iesu mitis et húmilis corde, fac cor nostrum secúndum cor tuum."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Caritas Infinita",
+          "oracion": [
+            "Cor Iesu, fornax ardens caritátis, accénde in nobis amórem sincerum erga Deum et erga frátres."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Mansuetudo et Humilitas",
+          "oracion": [
+            "Cor Iesu, mite et húmile, sana supérbiam nostram et doce nos iugum tuum suáve portáre."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Misericordia erga Peccatores",
+          "oracion": [
+            "Cor Iesu, propitiátio pro peccátis nostris, da nobis veram contritiónem et fidúciam in misericórdia tua."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Amor in Eucharistia",
+          "oracion": [
+            "Cor Iesu, in Sanctíssimo Sacraménto praesens, auge in nobis desiderium communiónis et adoratiónis."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Patientia in Tribulatione",
+          "oracion": [
+            "Cor Iesu, pátiens et multae misericórdiae, confórta nos in dolóribus et doce nos crucem amplecti."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Oboedientia usque ad Mortem",
+          "oracion": [
+            "Cor Iesu, factum oboédiens usque ad mortem, fac ut voluntátem Patris semper cum gáudio impleámus."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Fons Vitae et Sanctitatis",
+          "oracion": [
+            "Cor Iesu, fons totíus consolatiónis, lávans nos aqua et sánguine láteris tui, sanctífica ánimas nostras."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Pax et Reconciliatio",
+          "oracion": [
+            "Cor Iesu, pax et reconciliátio nostra, dona pacem famíliis nostris, Ecclésiae et toti mundo."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Consecratio Cordi Iesu",
+          "oracion": [
+            "Cor Iesu sacratíssimum, in te sperámus; tibi nos consecrámus ut regnes in córdibus nostris in aetérnum. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. Iesu mitis et húmilis corde.\nR. Fac cor nostrum secúndum cor tuum.",
+        "Orémus. Deus, qui in Corde Fílii tui, nostris vulneráto peccátis, infinítos dilectiónis thesáuros misericórditer largíri dignáris, concéde ut, illi devótum pietátis nostrae praestántes obséquium, dignae quoque satisfactiónis exhibeámus offícium. Per eúndem Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena al Sagrado Corazón de Jesús",
+      "subtitulo": "Preparación para la solemnidad del Sagrado Corazón de Jesús",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Sagrado Corazón de Jesús, ten misericordia de nosotros. Jesús, manso y humilde de corazón, haz nuestro corazón semejante al tuyo."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Amor Infinito",
+          "oracion": [
+            "Corazón de Jesús, horno ardiente de caridad, enciende en nosotros un amor sincero hacia Dios y hacia nuestros hermanos."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Mansedumbre y Humildad",
+          "oracion": [
+            "Corazón de Jesús, manso y humilde, sana nuestra soberbia y enséñanos a llevar tu yugo suave."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Misericordia con los Pecadores",
+          "oracion": [
+            "Corazón de Jesús, propiciación por nuestros pecados, danos verdadero arrepentimiento y confianza en tu misericordia."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Amor en la Eucaristía",
+          "oracion": [
+            "Corazón de Jesús, presente en el Santísimo Sacramento, aumenta en nosotros el deseo de la comunión y la adoración."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Paciencia en la Tribulación",
+          "oracion": [
+            "Corazón de Jesús, paciente y lleno de misericordia, confórtanos en el dolor y enséñanos a abrazar la cruz."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Obediencia hasta la Muerte",
+          "oracion": [
+            "Corazón de Jesús, obediente hasta la muerte, concédenos cumplir siempre con alegría la voluntad del Padre."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Fuente de Vida y Santidad",
+          "oracion": [
+            "Corazón de Jesús, fuente de todo consuelo, purifícanos con el agua y la sangre de tu costado y santifica nuestras almas."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Paz y Reconciliación",
+          "oracion": [
+            "Corazón de Jesús, paz y reconciliación nuestra, concede la paz a nuestras familias, a la Iglesia y al mundo entero."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Consagración al Sagrado Corazón",
+          "oracion": [
+            "Sagrado Corazón de Jesús, en ti confiamos; nos consagramos a ti para que reines en nuestros corazones para siempre. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. Jesús, manso y humilde de corazón.\nR. Haz nuestro corazón semejante al tuyo.",
+        "Oremos. Oh Dios, que en el Corazón de tu Hijo, herido por nuestros pecados, te dignas prodigarnos los infinitos tesoros de tu amor, concédenos que, al rendirle el homenaje de nuestra piedad, le ofrezcamos también una digna reparación. Por el mismo Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to the Most Sacred Heart of Jesus",
+      "subtitulo": "Preparation for the Solemnity of the Most Sacred Heart of Jesus",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Most Sacred Heart of Jesus, have mercy on us. Jesus, meek and humble of heart, make our hearts like unto thine."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Infinite Charity",
+          "oracion": [
+            "Heart of Jesus, burning furnace of charity, kindle in us a sincere love for God and for our brothers and sisters."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Meekness and Humility",
+          "oracion": [
+            "Heart of Jesus, meek and humble, heal our pride and teach us to bear your gentle yoke."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Mercy for Sinners",
+          "oracion": [
+            "Heart of Jesus, propitiation for our sins, grant us true contrition and trust in your mercy."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Love in the Eucharist",
+          "oracion": [
+            "Heart of Jesus, present in the Most Blessed Sacrament, deepen in us the desire for Holy Communion and adoration."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Patience in Trial",
+          "oracion": [
+            "Heart of Jesus, patient and most merciful, comfort us in sorrow and teach us to embrace the cross."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Obedience unto Death",
+          "oracion": [
+            "Heart of Jesus, obedient unto death, grant that we may always fulfill the Father's will with joy."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Source of Life and Holiness",
+          "oracion": [
+            "Heart of Jesus, fountain of all consolation, wash us in the water and blood of your side and sanctify our souls."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Peace and Reconciliation",
+          "oracion": [
+            "Heart of Jesus, our peace and reconciliation, grant peace to our families, to the Church, and to the whole world."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Consecration to the Sacred Heart",
+          "oracion": [
+            "Most Sacred Heart of Jesus, we place our trust in you; we consecrate ourselves to you that you may reign in our hearts forever. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. Jesus, meek and humble of heart.\nR. Make our hearts like unto thine.",
+        "Let us pray. O God, who in the Heart of your Son, wounded by our sins, mercifully bestow upon us the infinite treasures of your love, grant that as we pay him the homage of our devotion, we may also offer him worthy reparation. Through the same Christ our Lord. Amen."
+      ]
+    }
+  }
+}

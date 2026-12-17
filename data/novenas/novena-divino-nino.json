@@ -1,0 +1,250 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-divino-nino",
+  "tipo": "novena",
+  "categorias": ["divino-nino", "navidad", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["navidad", "adviento", "todo-el-ano"],
+    "fecha_fiesta": "12-25",
+    "santo_o_advocacion": "Divino Niño Jesús"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional católica a la Santa Infancia de Jesús (Divino Niño Jesús)",
+    "notas": "Novena devocional en torno a los misterios de la infancia de Jesús (Encarnación, Belén, Nazaret). Marcada como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Divinum Puerum Iesum",
+      "subtitulo": "Devotio ad Sanctam Infantiam Iesu",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Divíne Puer Iesu, qui pro salúte nostra parvúlus factus es, réspice nos cum misericórdia et cor nostrum humilitáte tua reple."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Mysterium Incarnationis",
+          "oracion": [
+            "Divíne Puer Iesu, Verbum caro factum, doce nos adóráre amórem imménsum quo de caelo propter nos descendísti."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Visitatio ad Elisabeth",
+          "oracion": [
+            "Divíne Puer Iesu, qui in útero Maríae gáudium attulísti, fac nos portatóres pacis et caritátis erga proxímos."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Iter ad Bethleem",
+          "oracion": [
+            "Divíne Puer Iesu, qui cum María et Ioseph in paupertáte ambulásti, accénde in nobis spiritum hospitalitátis et fidei."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Nativitas in Praesepio",
+          "oracion": [
+            "Divíne Puer Iesu, in praesépio recúmbens, purífica corda nostra ut digna habitátio tua fiant."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Adoratio Pastorum",
+          "oracion": [
+            "Divíne Puer Iesu, qui humílibus pastóribus te manifestásti, da nobis simplicitátem cordis ut te semper agnoscámus."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Sanctissimum Nomen Iesu",
+          "oracion": [
+            "Divíne Puer Iesu, cuius nomen est salus mundi, fac ut nomen tuum sit nobis refúgium in omni necessitáte."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Adoratio Magorum",
+          "oracion": [
+            "Divíne Puer Iesu, lux géntium, dírige vitam nostram stella grátiae tuae ut tibi fidem, spem et caritátem offerámus."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Praesentatio in Templo",
+          "oracion": [
+            "Divíne Puer Iesu, Patri aetérno obláte, doce nos vitam nostram tibi in sacrifícium laudis quotídie offérre."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Vita Abscondita in Nazareth",
+          "oracion": [
+            "Divíne Puer Iesu, qui sapiéntia et grátia proficiébas, bénedic famílias nostras et custódi nos in amóre tuo. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Divíne Puer Iesu, per mérita sanctae Infántiae tuae, exáudi preces nostras et da nobis pacem tuam.",
+        "Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in saécula saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena al Divino Niño Jesús",
+      "subtitulo": "Devoción a la Santa Infancia de Jesús",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Divino Niño Jesús, que por nuestra salvación te hiciste pequeño, míranos con misericordia y llena nuestro corazón con tu humildad."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — El Misterio de la Encarnación",
+          "oracion": [
+            "Divino Niño Jesús, Verbo hecho carne, enséñanos a adorar el amor inmenso con que bajaste del cielo por nosotros."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — La Visitación a Santa Isabel",
+          "oracion": [
+            "Divino Niño Jesús, que desde el seno de María llevaste alegría, haznos portadores de paz y caridad hacia el prójimo."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — El Camino hacia Belén",
+          "oracion": [
+            "Divino Niño Jesús, que caminaste con María y José en pobreza, enciende en nosotros el espíritu de acogida y de fe."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — El Nacimiento en el Pesebre",
+          "oracion": [
+            "Divino Niño Jesús, recostado en el pesebre, purifica nuestro corazón para que sea una morada digna de ti."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — La Adoración de los Pastores",
+          "oracion": [
+            "Divino Niño Jesús, que te manifestaste a los humildes pastores, danos sencillez de corazón para reconocerte siempre."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — El Santísimo Nombre de Jesús",
+          "oracion": [
+            "Divino Niño Jesús, cuyo nombre es salvación del mundo, haz que tu nombre sea nuestro refugio en toda necesidad."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — La Adoración de los Magos",
+          "oracion": [
+            "Divino Niño Jesús, luz de las naciones, guía nuestra vida con la estrella de tu gracia para ofrecerte fe, esperanza y amor."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — La Presentación en el Templo",
+          "oracion": [
+            "Divino Niño Jesús, ofrecido al Padre eterno, enséñanos a ofrecerte cada día nuestra vida como sacrificio de alabanza."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — La Vida Oculta en Nazaret",
+          "oracion": [
+            "Divino Niño Jesús, que crecías en sabiduría y gracia, bendice a nuestras familias y guárdanos en tu amor. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Divino Niño Jesús, por los méritos de tu santa Infancia, escucha nuestras súplicas y concédenos tu paz.",
+        "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to the Divine Child Jesus",
+      "subtitulo": "Devotion to the Holy Infancy of Jesus",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Divine Child Jesus, who became little for our salvation, look upon us with mercy and fill our hearts with your humility."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — The Mystery of the Incarnation",
+          "oracion": [
+            "Divine Child Jesus, Word made flesh, teach us to adore the boundless love that brought you down from heaven for us."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — The Visitation to Elizabeth",
+          "oracion": [
+            "Divine Child Jesus, who brought joy from within Mary's womb, make us bearers of peace and charity to our neighbors."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — The Journey to Bethlehem",
+          "oracion": [
+            "Divine Child Jesus, who journeyed with Mary and Joseph in poverty, kindle in us a spirit of hospitality and faith."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — The Birth in the Manger",
+          "oracion": [
+            "Divine Child Jesus, lying in the manger, purify our hearts so that they may become a worthy dwelling for you."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — The Adoration of the Shepherds",
+          "oracion": [
+            "Divine Child Jesus, who revealed yourself to humble shepherds, grant us simplicity of heart to recognize you always."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — The Most Holy Name of Jesus",
+          "oracion": [
+            "Divine Child Jesus, whose name is the salvation of the world, let your holy name be our refuge in every need."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — The Adoration of the Magi",
+          "oracion": [
+            "Divine Child Jesus, light of the nations, guide our lives by the star of your grace so we may offer you faith, hope, and love."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — The Presentation in the Temple",
+          "oracion": [
+            "Divine Child Jesus, offered to the eternal Father, teach us to offer our lives each day to you as a sacrifice of praise."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — The Hidden Life in Nazareth",
+          "oracion": [
+            "Divine Child Jesus, who grew in wisdom and grace, bless our families and keep us always in your love. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Divine Child Jesus, by the merits of your holy Infancy, hear our prayers and grant us your peace.",
+        "Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen."
+      ]
+    }
+  }
+}

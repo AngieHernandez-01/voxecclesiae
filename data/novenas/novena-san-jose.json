@@ -1,0 +1,250 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-san-jose",
+  "tipo": "novena",
+  "categorias": ["san-jose", "sagrada-familia", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["cuaresma", "todo-el-ano"],
+    "fecha_fiesta": "03-19",
+    "santo_o_advocacion": "San José, Esposo de la Santísima Virgen María"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional católica (Solemnidad de San José, 19 de marzo) y oración tradicional 'Ad te, beate Ioseph' / Colecta tradicional",
+    "notas": "Incluye invocaciones tradicionales de la Iglesia y la colecta litúrgica de San José. Los días 1–9 siguen el esquema clásico de virtudes y misterios de San José, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Sanctum Ioseph",
+      "subtitulo": "Praeparatio ad sollemnitatem Sancti Ioseph (19 Martii)",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Ad te, beáte Ioseph, in tribulatióne nostra confúgimus, atque, imploráto Sponsae tuae sanctíssimae auxílio, patrocínium quoque tuum fidénter expóscimus."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Prudentia et Fides",
+          "oracion": [
+            "Sancte Ioseph, vir iuste et prudens, impetra nobis fidem firmam ut in dubiis vitae voluntátem Dei semper agnoscámus."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Paupertas Bethleem",
+          "oracion": [
+            "Sancte Ioseph, custos Iesu in praesépio nati, doce nos paupertátem spíritus et patiéntiam in angústiis amáre."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Oboedientia Legi Dei",
+          "oracion": [
+            "Sancte Ioseph, exémplar oboediéntiae, fac ut praecepta Dómini corde pronto et húmili observémus."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Inventio Iesu in Templo",
+          "oracion": [
+            "Sancte Ioseph, qui Iesum cum María quaesivísti, adiuva nos ut Christum numquam per peccátum amittámus."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Labor Quotidianus in Nazareth",
+          "oracion": [
+            "Sancte Ioseph, exémplar opíficum, benedic labóri nostro ut omnia ad maiórem Dei glóriam perficiámus."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Custodia in Fuga in Aegyptum",
+          "oracion": [
+            "Sancte Ioseph, defensor Sacrae Famíliae, prótege famílias nostras ab ómnibus perículis ánimae et córporis."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Fortitudo et Silentium",
+          "oracion": [
+            "Sancte Ioseph, vir siléntii et fortitúdinis, susténta nos in tentatiónibus et doce nos in Deo solo confídere."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Patronus Ecclesiae Universalis",
+          "oracion": [
+            "Sancte Ioseph, Patróne Ecclésiae universális, tuére Summum Pontíficem, epíscopos, sacerdótes et cunctum pópulum christiánum."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Bona Mors",
+          "oracion": [
+            "Sancte Ioseph, patróne moriéntium, assiste nobis in hora mortis nostrae, ut in pácis grátia cum Iesu et María migrémus."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Deus, qui in ineffábili providéntia beátum Ioseph sanctíssimae Genetrícis tuae Sponsum elígere dignátus es, praesta, quaésumus, ut quem protectórem venerámur in terris, intercessórem habére mereámur in caelis. Per Christum Dóminum nostrum. Amen.",
+        "Iesus, Ioseph et María, vobis cor et ánimam meam dono."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a San José",
+      "subtitulo": "Preparación para la solemnidad de San José (19 de marzo)",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "A ti, bienaventurado San José, acudimos en nuestra tribulación, y después de implorar el auxilio de tu santísima Esposa, solicitamos también confiadamente tu patrocinio."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Prudencia y Fe",
+          "oracion": [
+            "San José, varón justo y prudente, alcánzanos una fe firme para reconocer siempre la voluntad de Dios en las pruebas de la vida."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Pobreza y Paciencia en Belén",
+          "oracion": [
+            "San José, custodio de Jesús nacido en el pesebre, enséñanos a amar la pobreza de espíritu y a vivir con paciencia las dificultades."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Obediencia a la Ley de Dios",
+          "oracion": [
+            "San José, modelo de obediencia, ayúdanos a cumplir los mandamientos del Señor con corazón pronto y humilde."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Hallazgo de Jesús en el Templo",
+          "oracion": [
+            "San José, que junto con María buscaste a Jesús con amor, ayúdanos a no perder jamás a Cristo por el pecado."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Trabajo Cotidiano en Nazaret",
+          "oracion": [
+            "San José, modelo de los trabajadores, bendice nuestro trabajo diario para que todo lo hagamos para mayor gloria de Dios."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Protección en la Huida a Egipto",
+          "oracion": [
+            "San José, defensor de la Sagrada Familia, protege a nuestras familias de todos los peligros del alma y del cuerpo."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Fortaleza y Silencio",
+          "oracion": [
+            "San José, hombre de silencio y fortaleza, sostén nuestra alma en las tentaciones y enséñanos a confiar solo en Dios."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Patrono de la Iglesia Universal",
+          "oracion": [
+            "San José, Patrono de la Iglesia universal, protege al Papa, a los obispos, a los sacerdotes y a todo el pueblo cristiano."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Gracia de una Buena Muerte",
+          "oracion": [
+            "San José, patrono de la buena muerte, asísteme en la hora final para partir en gracia de Dios junto a Jesús y María."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Oh Dios, que con inefable providencia elegiste a san José como esposo de la santísima Madre de tu Hijo, concédenos que merezcamos tener como intercesor en el cielo al que veneramos como protector en la tierra. Por Jesucristo nuestro Señor. Amén.",
+        "Jesús, José y María, les doy el corazón y el alma mía."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Saint Joseph",
+      "subtitulo": "Preparation for the Solemnity of Saint Joseph (March 19)",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "To you, O blessed Joseph, do we come in our tribulation, and having implored the help of your most holy Spouse, we confidently invoke your patronage also."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Prudence and Faith",
+          "oracion": [
+            "Saint Joseph, just and prudent man, obtain for us a steadfast faith so that we may always discern God's will in life's trials."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Poverty and Patience in Bethlehem",
+          "oracion": [
+            "Saint Joseph, guardian of Jesus born in the manger, teach us to love poverty of spirit and bear hardship with patience."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Obedience to God's Law",
+          "oracion": [
+            "Saint Joseph, model of obedience, help us observe the commandments of the Lord with a ready and humble heart."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Finding Jesus in the Temple",
+          "oracion": [
+            "Saint Joseph, who sought Jesus together with Mary, help us never to lose Christ through sin."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Daily Work in Nazareth",
+          "oracion": [
+            "Saint Joseph, model of workers, bless our daily labor so that we may accomplish all things for the greater glory of God."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Protection in the Flight to Egypt",
+          "oracion": [
+            "Saint Joseph, defender of the Holy Family, protect our families from every danger of body and soul."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Fortitude and Silence",
+          "oracion": [
+            "Saint Joseph, man of silence and strength, sustain us in temptation and teach us to trust in God alone."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Patron of the Universal Church",
+          "oracion": [
+            "Saint Joseph, Patron of the Universal Church, guard the Pope, bishops, priests, and all the Christian faithful."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Grace of a Happy Death",
+          "oracion": [
+            "Saint Joseph, patron of the dying, assist us at the hour of our death that we may depart in God's grace with Jesus and Mary."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. O God, who in your ineffable providence were pleased to choose blessed Joseph to be the spouse of your most holy Mother, grant that we may be worthy to have him for our intercessor in heaven whom we venerate as our protector on earth. Through Christ our Lord. Amen.",
+        "Jesus, Joseph, and Mary, I give you my heart and my soul."
+      ]
+    }
+  }
+}

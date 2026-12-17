@@ -1,0 +1,250 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-inmaculada-concepcion",
+  "tipo": "novena",
+  "categorias": ["mariana", "inmaculada", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["adviento"],
+    "fecha_fiesta": "12-08",
+    "santo_o_advocacion": "Inmaculada Concepción de la Santísima Virgen María"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición litúrgica y devocional de la Solemnidad de la Inmaculada Concepción (8 de diciembre) — Colecta del Misal Romano",
+    "notas": "Incluye el versículo tradicional ('Tota pulchra es, Maria') y la colecta litúrgica oficial de la Solemnidad del 8 de diciembre. Los 9 días siguen el esquema clásico de preparación, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena in honorem Immaculatae Conceptionis",
+      "subtitulo": "Praeparatio ad sollemnitatem diei 8 Decembris",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Tota pulchra es, María, et mácula originális non est in te."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Praedestinatio Mariae",
+          "oracion": [
+            "Virgo Immaculáta, ab aetérno a Deo electa, doce nos dignitátem vocatiónis nostrae christiánae custodíre."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Gratia Plena",
+          "oracion": [
+            "María, grátia plena, impetra nobis ut semper in grátia sanctificánte vivámus et peccátum fugiámus."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Puritas Cordis",
+          "oracion": [
+            "Virgo puríssima, munda corda nostra et sensus nostros ut Deum in simplicitáte spíritus videámus."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Humilitas Ancillae Domini",
+          "oracion": [
+            "Ancílla Dómini humíllima, frange supérbiam nostram et doce nos cum laetítia servíre Deo et frátribus."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Fides et Fiat",
+          "oracion": [
+            "Beáta quae credidísti, corróbora fidem nostram ut in ómnibus dicámus: Fiat mihi secúndum verbum tuum."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Mater Salvatoris",
+          "oracion": [
+            "Sancta Dei Génetrix, duc nos ad Fílium tuum Iesum, qui est via, véritas et vita nostra."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Refugium Peccatorum",
+          "oracion": [
+            "Refúgium peccatórum, obtíne nobis spiritum paeniténtiae et sinceram conversiónem ad Dóminum."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Auxilium Christianorum",
+          "oracion": [
+            "Auxílium Christianórum, défende Ecclésiam et famílias nostras in omni certámine spiritáli."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Laus et Consecratio",
+          "oracion": [
+            "O Virgo Immaculáta, suscípe consecratiónem nostram et pérduc nos ad gáudium regni caelórum. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. In conceptióne tua, Virgo, immaculáta fuísti.\nR. Ora pro nobis Patrem, cuius Fílium peperísti.",
+        "Orémus. Deus, qui per immaculátam Vírginis Conceptiónem dignum Fílio tuo habitáculum praeparásti, quaésumus, ut qui ex morte eiúsdem Fílii tui praevisa eam ab omni labe praeservásti, nos quoque mundos eius intercessióne ad te perveníre concédas. Per eúndem Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a la Inmaculada Concepción",
+      "subtitulo": "Preparación para la solemnidad del 8 de diciembre",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Toda hermosa eres, María, y no hay en ti mancha original."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Predestinación de María",
+          "oracion": [
+            "Virgen Inmaculada, elegida por Dios desde la eternidad, enséñanos a custodiar la dignidad de nuestra vocación cristiana."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Llena de Gracia",
+          "oracion": [
+            "María, llena de gracia, alcánzanos vivir siempre en gracia de Dios y apartarnos de todo pecado."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Pureza de Corazón",
+          "oracion": [
+            "Virgen purísima, limpia nuestro corazón y nuestros sentidos para contemplar a Dios con sencillez de espíritu."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Humildad de la Esclava del Señor",
+          "oracion": [
+            "Humildísima esclava del Señor, vence nuestra soberbia y enséñanos a servir con alegría a Dios y a los hermanos."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Fe y el 'Hágase'",
+          "oracion": [
+            "Dichosa tú que has creído, fortalece nuestra fe para decir siempre: Hágase en mí según tu palabra."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Madre del Salvador",
+          "oracion": [
+            "Santa Madre de Dios, condúcenos siempre hacia tu Hijo Jesús, que es nuestro camino, verdad y vida."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Refugio de los Pecadores",
+          "oracion": [
+            "Refugio de los pecadores, alcánzanos espíritu de penitencia y una sincera conversión hacia el Señor."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Auxilio de los Cristianos",
+          "oracion": [
+            "Auxilio de los cristianos, defiende a la Iglesia y a nuestras familias en todo combate espiritual."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Alabanza y Consagración",
+          "oracion": [
+            "Oh Virgen Inmaculada, recibe nuestra consagración y guíanos hasta la alegría del reino de los cielos. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. En tu concepción, Virgen, fuiste inmaculada.\nR. Ruega por nosotros al Padre, cuyo Hijo diste a luz.",
+        "Oremos. Oh Dios, que por la Inmaculada Concepción de la Virgen preparaste una morada digna para tu Hijo y, en previsión de la muerte de tu Hijo, la preservaste de todo pecado, concédenos que, por su intercesión, lleguemos también nosotros limpios a tu presencia. Por el mismo Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to the Immaculate Conception",
+      "subtitulo": "Preparation for the Solemnity of December 8",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "You are all fair, O Mary, and the original stain is not in you."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Predestination of Mary",
+          "oracion": [
+            "Immaculate Virgin, chosen by God from all eternity, teach us to guard the dignity of our Christian calling."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Full of Grace",
+          "oracion": [
+            "Mary, full of grace, obtain for us the grace to live always in sanctifying grace and flee from every sin."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Purity of Heart",
+          "oracion": [
+            "Most pure Virgin, cleanse our hearts and senses so that we may see God in simplicity of spirit."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Humility of the Handmaid of the Lord",
+          "oracion": [
+            "Most humble handmaid of the Lord, break our pride and teach us to serve God and our neighbors with joy."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Faith and the Fiat",
+          "oracion": [
+            "Blessed are you who believed, strengthen our faith that in all things we may say: Be it done unto me according to your word."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Mother of the Savior",
+          "oracion": [
+            "Holy Mother of God, lead us always to your Son Jesus, who is our way, our truth, and our life."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Refuge of Sinners",
+          "oracion": [
+            "Refuge of sinners, obtain for us a spirit of penance and sincere conversion to the Lord."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Help of Christians",
+          "oracion": [
+            "Help of Christians, defend the Church and our families in every spiritual struggle."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Praise and Consecration",
+          "oracion": [
+            "O Immaculate Virgin, accept our consecration and guide us to the joy of the kingdom of heaven. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. In your conception, O Virgin, you were immaculate.\nR. Pray for us to the Father, whose Son you brought forth.",
+        "Let us pray. O God, who by the Immaculate Conception of the Blessed Virgin prepared a worthy dwelling for your Son, grant, we pray, that as you preserved her from every stain by virtue of the Death of your Son, which you foresaw, so through her intercession we too may be cleansed and admitted to your presence. Through the same Christ our Lord. Amen."
+      ]
+    }
+  }
+}

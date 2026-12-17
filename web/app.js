@@ -59,6 +59,14 @@ const CATEGORY_LABELS = {
   angelical: "Angelical",
   difuntos: "Difuntos",
   pascua: "Pascua",
+  "san-jose": "San José",
+  "sagrada-familia": "Sagrada Familia",
+  "medalla-milagrosa": "Medalla Milagrosa",
+  "divino-nino": "Divino Niño",
+  navidad: "Navidad",
+  "sagrado-corazon": "Sagrado Corazón",
+  reparacion: "Reparación",
+  inmaculada: "Inmaculada",
 };
 
 function formatCategory(slug) {
