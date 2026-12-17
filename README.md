@@ -15,9 +15,10 @@
 ## Características principales
 
 * **Trilingüe desde el origen:** Cada registro incluye **Latín (`la`)**, **Español de Latinoamérica (`es-419`)** e **Inglés (`en`)**, con soporte en el esquema para variantes regionales oficiales (como `es-ES`, `en-GB`, etc.).
-* **Alineación paralela:** Los párrafos y estrofas están alineados entre idiomas para permitir lectores y comparadores en paralelo.
-* **Derechos y fuentes transparentes:** Cada entrada declara explícitamente su fuente oficial y su estado de derechos (priorizando dominio público y licencias abiertas).
-* **100 % portable y sin amarre (*zero lock-in*):** Los datos viven en archivos JSON validados mediante JSON Schema. Con un solo comando se genera una **API estática REST (`/api/v1/`)** y una base de datos **SQLite (`vox-ecclesiae.db`)** lista para descargar o importar en cualquier aplicación.
+* **Alineación paralela:** Los párrafos y estrofas están alineados entre idiomas para permitir lectores y comparadores en paralelo (1, 2 o 3 columnas).
+* **Verificación, derechos y fuentes transparentes:** Cada entrada declara explícitamente su `nivel_verificacion` (`oficial-liturgico`, `aprobado-imprimatur`, `traduccion-tradicional`, `borrador-por-revisar`), su fuente oficial y su licencia (priorizando dominio público y licencias abiertas).
+* **Buscador y Comparador Web (PWA):** Biblioteca de solo lectura con búsqueda tolerante a tildes, filtros desplegables (tema, verificación, tiempo litúrgico, orden), favoritos locales, progreso guardado en novenas, modo claro/oscuro, vista limpia para imprimir/PDF y funcionamiento sin conexión.
+* **100 % portable y sin amarre (*zero lock-in*):** Los datos viven en archivos JSON validados mediante JSON Schema. Con un solo comando se genera la web estática, una **API estática REST (`/api/v1/`)** y una base de datos **SQLite (`vox-ecclesiae.db`)**.
 * **Cero dependencias externas en el núcleo:** Solo requiere Node.js 22+.
 
 ---
@@ -58,11 +59,14 @@ Requiere **Node.js 22+**:
 # Validar todos los archivos JSON y su alineación entre idiomas
 npm run validate
 
-# Generar la API estática (dist/api/v1/) y la base SQLite (dist/vox-ecclesiae.db)
+# Generar la API estática (dist/api/v1/), SQLite (dist/vox-ecclesiae.db) y la web (dist/index.html)
 npm run build
 
 # Ejecutar validación + compilación
 npm run check
+
+# Abrir la web localmente en http://localhost:4321
+npm run preview
 ```
 
 ---
