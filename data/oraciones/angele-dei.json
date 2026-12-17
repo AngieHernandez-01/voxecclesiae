@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "angele-dei",
+  "tipo": "oracion",
+  "categorias": ["basicas", "angelical", "devocion-diaria"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "fecha_fiesta": "10-02",
+    "santo_o_advocacion": "Santos Ángeles Custodios"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "oficial-liturgico",
+    "fuente": "Enchiridion Indulgentiarum — Oración tradicional al Ángel de la Guarda",
+    "notas": "Oración tradicional de la Iglesia recogida en el Enchiridion Indulgentiarum."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Angele Dei",
+      "texto": [
+        "Ángele Dei, qui custos es mei,",
+        "me, tibi commíssum pietáte supérna,",
+        "hódie illúmina, custódi, rege et gubérna. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Ángel de Dios (Ángel de la Guarda)",
+      "texto": [
+        "Ángel de Dios, que eres mi custodio,",
+        "pues la bondad divina me ha encomendado a ti,",
+        "ilumíname, guárdame, rígeme y gobiérname en este día. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Angel of God (Guardian Angel Prayer)",
+      "texto": [
+        "Angel of God, my guardian dear,",
+        "to whom God's love commits me here,",
+        "ever this day be at my side, to light and guard, to rule and guide. Amen."
+      ]
+    }
+  }
+}

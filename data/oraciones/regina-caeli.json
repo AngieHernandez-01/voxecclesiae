@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "regina-caeli",
+  "tipo": "oracion",
+  "categorias": ["mariana", "pascua", "devocion-diaria"],
+  "metadatos_liturgicos": {
+    "tiempos": ["pascua"],
+    "santo_o_advocacion": "Santísima Virgen María"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "oficial-liturgico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A: Oraciones comunes)",
+    "notas": "Antífona mariana tradicional del Tiempo Pascual (siglo XII); sustituye al Ángelus desde Pascua hasta Pentecostés."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1089"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Regina Caeli",
+      "texto": [
+        "Regína caeli, laetáre, allelúia.\nQuia quem meruísti portáre, allelúia.\nResurréxit, sicut dixit, allelúia.\nOra pro nobis Deum, allelúia.",
+        "V. Gaude et laetáre, Virgo María, allelúia.\nR. Quia surréxit Dóminus vere, allelúia.",
+        "Orémus. Deus, qui per resurrectiónem Fílii tui Dómini nostri Iesu Christi mundum laetificáre dignátus es, praesta, quaésumus, ut per eius Genetrícem Vírginem Maríam perpétuae capiámus gáudia vitae. Per eúndem Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Reina del Cielo (Regina Caeli)",
+      "texto": [
+        "Reina del cielo, alégrate, aleluya.\nPorque el Señor, a quien has merecido llevar, aleluya.\nHa resucitado, según su palabra, aleluya.\nRuega al Señor por nosotros, aleluya.",
+        "V. Goza y alégrate, Virgen María, aleluya.\nR. Porque en verdad ha resucitado el Señor, aleluya.",
+        "Oremos. Oh Dios, que por la resurrección de tu Hijo, nuestro Señor Jesucristo, te has dignado dar la alegría al mundo, concédenos que por su Madre, la Virgen María, alcancemos el gozo de la vida eterna. Por el mismo Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Queen of Heaven (Regina Caeli)",
+      "texto": [
+        "Queen of heaven, rejoice, alleluia.\nFor he whom you did merit to bear, alleluia.\nHas risen, as he said, alleluia.\nPray for us to God, alleluia.",
+        "V. Rejoice and be glad, O Virgin Mary, alleluia.\nR. For the Lord has truly risen, alleluia.",
+        "Let us pray. O God, who gave joy to the world through the resurrection of your Son, our Lord Jesus Christ, grant we beseech you, that through the intercession of the Virgin Mary, his Mother, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen."
+      ]
+    }
+  }
+}

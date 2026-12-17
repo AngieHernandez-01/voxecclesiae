@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "sub-tuum-praesidium",
+  "tipo": "oracion",
+  "categorias": ["mariana", "clasica", "basicas"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "santo_o_advocacion": "Santísima Virgen María"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "oficial-liturgico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A: Oraciones comunes)",
+    "notas": "Oración mariana más antigua que se conserva (papiro egipcio del siglo III)."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1083"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Sub Tuum Praesidium",
+      "texto": [
+        "Sub tuum praesídium confúgimus, sancta Dei Génetrix;",
+        "nostras deprecatiónes ne despícias in necessitátibus,",
+        "sed a perículis cunctis líbera nos semper, Virgo gloriósa et benedícta."
+      ]
+    },
+    "es-419": {
+      "titulo": "Bajo tu amparo",
+      "texto": [
+        "Bajo tu amparo nos acogemos, Santa Madre de Dios;",
+        "no deseches las súplicas que te dirigimos en nuestras necesidades,",
+        "antes bien, líbranos siempre de todo peligro, ¡oh Virgen gloriosa y bendita!"
+      ]
+    },
+    "en": {
+      "titulo": "We Fly to Thy Patronage",
+      "texto": [
+        "We fly to thy patronage, O holy Mother of God;",
+        "despise not our petitions in our necessities,",
+        "but deliver us always from all dangers, O glorious and blessed Virgin."
+      ]
+    }
+  }
+}

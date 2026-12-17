@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "benedictio-mensae",
+  "tipo": "oracion",
+  "categorias": ["basicas", "accion-de-gracias", "devocion-diaria"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "oficial-liturgico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A) / Rituale Romanum",
+    "notas": "Oración tradicional para bendecir los alimentos antes de comer."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Benedictio ante mensam",
+      "texto": [
+        "Bénedic, Dómine, nos et haec tua dona quae de tua largitáte sumus sumptúri. Per Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Bendición de la mesa",
+      "texto": [
+        "Bendícenos, Señor, y bendice estos alimentos que por tu generosidad vamos a recibir. Por Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Grace Before Meals",
+      "texto": [
+        "Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty, through Christ our Lord. Amen."
+      ]
+    }
+  }
+}

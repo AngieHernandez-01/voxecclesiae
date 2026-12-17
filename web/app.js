@@ -56,6 +56,9 @@ const CATEGORY_LABELS = {
   "devocion-diaria": "Devoción diaria",
   encarnacion: "Encarnación",
   clasica: "Clásica",
+  angelical: "Angelical",
+  difuntos: "Difuntos",
+  pascua: "Pascua",
 };
 
 function formatCategory(slug) {

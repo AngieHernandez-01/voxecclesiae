@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "requiem-aeternam",
+  "tipo": "oracion",
+  "categorias": ["difuntos", "liturgica", "basicas"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "fecha_fiesta": "11-02",
+    "santo_o_advocacion": "Fieles Difuntos"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "oficial-liturgico",
+    "fuente": "Compendio del Catecismo de la Iglesia Católica (Apéndice A) / Enchiridion Indulgentiarum",
+    "notas": "Invocación litúrgica tradicional por los fieles difuntos."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Requiem Aeternam",
+      "texto": [
+        "V. Réquiem aetérnam dona eis, Dómine.\nR. Et lux perpétua lúceat eis.",
+        "V. Requiéscant in pace.\nR. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Por los fieles difuntos (Descanso eterno)",
+      "texto": [
+        "V. Dales, Señor, el descanso eterno.\nR. Y brille para ellos la luz perpetua.",
+        "V. Descansen en paz.\nR. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Eternal Rest (For the Faithful Departed)",
+      "texto": [
+        "V. Eternal rest grant unto them, O Lord.\nR. And let perpetual light shine upon them.",
+        "V. May they rest in peace.\nR. Amen."
+      ]
+    }
+  }
+}
