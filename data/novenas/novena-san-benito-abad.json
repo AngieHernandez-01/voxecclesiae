@@ -1,0 +1,247 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-san-benito-abad",
+  "tipo": "novena",
+  "categorias": ["santos", "proteccion", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "07-11",
+    "santo_o_advocacion": "San Benito Abad"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición benedictina a San Benito Abad (11 de julio) — Lema 'Ora et Labora' e inscripción de la Medalla de San Benito",
+    "notas": "Incluye la inscripción tradicional de la Cruz de San Benito ('Crux Sacra Sit Mihi Lux') y la colecta de la fiesta del 11 de julio. Los 9 días siguen los pilares de la Regla de San Benito, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Sanctum Benedictum Abbatem",
+      "subtitulo": "Praeparatio ad festum diei 11 Iulii",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Crux Sacra sit mihi lux, non draco sit mihi dux. Pax."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Quaerere Deum",
+          "oracion": [
+            "Sancte Benedícte, magister vitae spiritális, doce nos Deum supra ómnia corde sincéro quaérere."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Spiritus Orationis",
+          "oracion": [
+            "Sancte Benedícte, qui Opus Dei ómnibus praeposuísti, infúnde in nobis amórem liturgíae et oratiónis."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Ora et Labora",
+          "oracion": [
+            "Sancte Benedícte, pater labóris sanctificáti, fac ut orátio et labor noster unum sint ad glóriam Dei."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Humilitas et Oboedientia",
+          "oracion": [
+            "Sancte Benedícte, doctor humilitátis, impetra nobis cor docíle et parátum ad voluntátem Dómini."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Silentium et Auscultatio",
+          "oracion": [
+            "Sancte Benedícte, qui dixísti: Auscúlta, o fili, doce nos verbum Dei in siléntio meditári."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Hospitalitas erga Omnes",
+          "oracion": [
+            "Sancte Benedícte, qui hospites tamquam Christum suscipiéndos docuísti, diláta cor nostrum in caritáte."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Protectio a Malo",
+          "oracion": [
+            "Sancte Benedícte, per signum Sanctae Crucis, défende nos et domos nostras ab ómnibus insídiis malígni."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Pax Benedictina",
+          "oracion": [
+            "Sancte Benedícte, nuntie pacis, impetra pacem Christi córdibus nostris, famíliis et Ecclésiae."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Nihil Amori Christi Praeponere",
+          "oracion": [
+            "Sancte Benedícte, fac ut nihil umquam amóri Christi praeponámus et ad vitam aetérnam perveniámus. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Deus, qui beatíssimum Benedíctum abbátem praeclárum in schola tui servítii magistrum effecísti, concéde ut, nihil amóri tuo praeponéntes, in vía mandatórum tuórum dilatáto corde currámus. Per Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a San Benito Abad",
+      "subtitulo": "Preparación para la fiesta del 11 de julio",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "La Santa Cruz sea mi luz; no sea el dragón mi guía. Paz."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Buscar a Dios",
+          "oracion": [
+            "San Benito, maestro de vida espiritual, enséñanos a buscar a Dios sobre todas las cosas con corazón sincero."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Espíritu de Oración",
+          "oracion": [
+            "San Benito, que antepusiste la Obra de Dios a todo, infunde en nosotros amor por la liturgia y la oración."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Ora y Trabaja",
+          "oracion": [
+            "San Benito, padre del trabajo santificado, haz que nuestra oración y nuestro trabajo glorifiquen juntos a Dios."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Humildad y Obediencia",
+          "oracion": [
+            "San Benito, maestro de humildad, alcánzanos un corazón dócil y dispuesto a cumplir la voluntad del Señor."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Silencio y Escucha",
+          "oracion": [
+            "San Benito, que nos invitaste a escuchar con el oído del corazón, enséñanos a meditar en silencio la palabra de Dios."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Hospitalidad Cristiana",
+          "oracion": [
+            "San Benito, que enseñaste a recibir a todos como al mismo Cristo, ensancha nuestro corazón en la caridad."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Protección contra el Mal",
+          "oracion": [
+            "San Benito, por la fuerza de la Santa Cruz, defiéndenos y protege nuestros hogares de toda asechanza del maligno."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — La Paz de Cristo",
+          "oracion": [
+            "San Benito, mensajero de paz, alcanza la paz de Cristo para nuestro corazón, nuestras familias y la Iglesia."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Nada Anteponer al Amor de Cristo",
+          "oracion": [
+            "San Benito, haz que nunca antepongamos nada al amor de Cristo y lleguemos así a la vida eterna. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Oh Dios, que hiciste de san Benito abad un insigne maestro en la escuela de tu servicio, concédenos que, no anteponiendo nada a tu amor, corramos con el corazón ensanchado por el camino de tus mandamientos. Por Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Saint Benedict the Abbot",
+      "subtitulo": "Preparation for the Feast of July 11",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "May the Holy Cross be my light; let not the dragon be my guide. Peace."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Seeking God",
+          "oracion": [
+            "Saint Benedict, master of the spiritual life, teach us to seek God above all things with a sincere heart."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Spirit of Prayer",
+          "oracion": [
+            "Saint Benedict, who placed the Work of God before all else, instill in us a deep love for liturgy and prayer."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Pray and Work",
+          "oracion": [
+            "Saint Benedict, father of sanctified labor, grant that our prayer and our work may together give glory to God."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Humility and Obedience",
+          "oracion": [
+            "Saint Benedict, teacher of humility, obtain for us a docile heart ready to fulfill the will of the Lord."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Silence and Listening",
+          "oracion": [
+            "Saint Benedict, who urged us to listen with the ear of the heart, teach us to ponder God's word in silence."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Christian Hospitality",
+          "oracion": [
+            "Saint Benedict, who taught us to welcome every guest as Christ himself, enlarge our hearts in charity."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Protection from Evil",
+          "oracion": [
+            "Saint Benedict, through the power of the Holy Cross, defend us and our homes from every snare of the evil one."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — The Peace of Christ",
+          "oracion": [
+            "Saint Benedict, messenger of peace, obtain the peace of Christ for our hearts, our families, and the Church."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Preferring Nothing to Christ",
+          "oracion": [
+            "Saint Benedict, grant that we may prefer nothing whatever to the love of Christ and attain eternal life. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. O God, who made the Abbot Saint Benedict an outstanding master in the school of divine service, grant, we pray, that, putting nothing before love of you, we may hasten with a loving heart in the way of your commands. Through Christ our Lord. Amen."
+      ]
+    }
+  }
+}

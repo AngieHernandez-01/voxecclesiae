@@ -67,6 +67,16 @@ const CATEGORY_LABELS = {
   "sagrado-corazon": "Sagrado Corazón",
   reparacion: "Reparación",
   inmaculada: "Inmaculada",
+  guadalupe: "Guadalupe",
+  "virgen-del-carmen": "Virgen del Carmen",
+  "divina-misericordia": "Divina Misericordia",
+  santos: "Santos",
+  apostoles: "Apóstoles",
+  "doctores-iglesia": "Doctores de la Iglesia",
+  proteccion: "Protección",
+  reconciliacion: "Reconciliación",
+  misiones: "Misiones",
+  purgatorio: "Purgatorio",
 };
 
 function formatCategory(slug) {

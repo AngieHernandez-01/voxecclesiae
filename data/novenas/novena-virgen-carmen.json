@@ -1,0 +1,247 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-virgen-carmen",
+  "tipo": "novena",
+  "categorias": ["mariana", "virgen-del-carmen", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "07-16",
+    "santo_o_advocacion": "Nuestra Señora del Monte Carmelo (Virgen del Carmen)"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional carmelitana de Nuestra Señora del Carmen (16 de julio) — Invocación 'Flos Carmeli'",
+    "notas": "Incluye la antífona tradicional 'Flos Carmeli' y la colecta de la memoria del 16 de julio. Los 9 días siguen el esquema clásico carmelitano, marcados como borrador hasta cotejarse con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Beatam Mariam Virginem de Monte Carmelo",
+      "subtitulo": "Praeparatio ad memoriam diei 16 Iulii",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Flos Carméli, vitis flóriger, splendor caeli, Virgo puérpera singuláris, Mater mitis, sed viri néscia, Carmelítis esto propítia, Stella maris."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Decus Carmeli",
+          "oracion": [
+            "Virgo de Monte Carmélo, flos pulchérrime, trabe corda nostra ad pulchritúdinem vitae in grátia Dei."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Signum Scapularis",
+          "oracion": [
+            "Mater sanctíssima, fac ut Scapuláre tuum sit nobis pignus protectiónis et imitátio virtútum tuárum."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Magistra Orationis",
+          "oracion": [
+            "Domina Carméli, doce nos oráre in siléntio et cor nostrum ad contemplatiónem Dómini eleváre."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Stella Maris",
+          "oracion": [
+            "Stella maris, dírige navem vitae nostrae per procellas mundi usque ad portum salútis aetérnae."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Mater Misericordiae",
+          "oracion": [
+            "Mater misericórdiae, súbveni afflictis, paupréribus et ómnibus qui auxílium tuum maternum implórant."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Exemplar Castitatis et Humilitatis",
+          "oracion": [
+            "Virgo puríssima, custódi corda nostra munda et húmilia ut in ómnibus Dómino placeámus."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Protectio in Periculis",
+          "oracion": [
+            "Mater et Regina Carméli, défende nos a perículis ánimae et córporis et a láqueis inimíci."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Consolatio Animarum in Purgatorio",
+          "oracion": [
+            "Mater piíssima, soláre et líbera ánimas fidélium defunctórum quae in purgatório purificántur."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Perseverantia et Gloria",
+          "oracion": [
+            "Virgo de Monte Carmélo, assiste nobis in hora mortis et pérduc nos ad montem qui Christus est. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Subvéniat nobis, quaésumus, Dómine, Beatíssimae Vírginis Maríae de Monte Carmélo veneránda intercéssio, ut, eius muniti praesídio, ad montem, qui Christus est, perveníre valeámus. Qui tecum vivit et regnat in saécula saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a la Virgen del Carmen",
+      "subtitulo": "Preparación para la fiesta del 16 de julio",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Flor del Carmelo, vid florida, esplendor del cielo, Virgen singular y fecunda, Madre dulce y pura, a los carmelitas y a tus hijos muéstrate propicia, Estrella del mar."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Hermosura del Carmelo",
+          "oracion": [
+            "Virgen del Monte Carmelo, flor hermosísima, atrae nuestro corazón hacia la belleza de vivir en gracia de Dios."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — El Signo del Escapulario",
+          "oracion": [
+            "Madre santísima, haz que tu Escapulario sea para nosotros prenda de protección y compromiso de imitar tus virtudes."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Maestra de Oración",
+          "oracion": [
+            "Señora del Carmelo, enséñanos a orar en el silencio y a elevar el corazón a la contemplación del Señor."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Estrella del Mar",
+          "oracion": [
+            "Estrella del mar, guía la barca de nuestra vida entre las tempestades del mundo hasta el puerto de la salvación eterna."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Madre de Misericordia",
+          "oracion": [
+            "Madre de misericordia, socorre a los afligidos, a los pobres y a cuantos imploran tu auxilio maternal."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Modelo de Pureza y Humildad",
+          "oracion": [
+            "Virgen purísima, guarda nuestro corazón limpio y humilde para agradar en todo al Señor."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Protección en los Peligros",
+          "oracion": [
+            "Madre y Reina del Carmelo, defiéndenos de los peligros del alma y del cuerpo y de las asechanzas del enemigo."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Consuelo de las Almas del Purgatorio",
+          "oracion": [
+            "Madre piadosísima, consuela y libera a las almas de los fieles difuntos que se purifican en el purgatorio."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Perseverancia y Gloria",
+          "oracion": [
+            "Virgen del Monte Carmelo, asísteme en la hora de la muerte y condúcenos al monte que es Cristo. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Señor, que la venerada intercesión de la Santísima Virgen María del Monte Carmelo nos venga en ayuda, para que, sostenidos por su protección, lleguemos hasta el monte que es Cristo. Él que vive y reina por los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Our Lady of Mount Carmel",
+      "subtitulo": "Preparation for the Feast of July 16",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Flower of Carmel, blossoming vine, splendor of heaven, Virgin Mother singular, Mother gentle and pure, to your children be propitious, Star of the sea."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Beauty of Carmel",
+          "oracion": [
+            "Virgin of Mount Carmel, fairest flower, draw our hearts toward the beauty of living in God's grace."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — The Sign of the Scapular",
+          "oracion": [
+            "Most holy Mother, let your Scapular be for us a pledge of protection and a call to imitate your virtues."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Teacher of Prayer",
+          "oracion": [
+            "Our Lady of Carmel, teach us to pray in silence and lift our hearts to the contemplation of the Lord."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Star of the Sea",
+          "oracion": [
+            "Star of the sea, steer the vessel of our lives through the storms of this world to the harbor of eternal salvation."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Mother of Mercy",
+          "oracion": [
+            "Mother of mercy, come to the aid of the afflicted, the poor, and all who implore your maternal help."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Model of Purity and Humility",
+          "oracion": [
+            "Most pure Virgin, keep our hearts clean and humble so that we may please the Lord in all things."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Protection in Danger",
+          "oracion": [
+            "Mother and Queen of Carmel, defend us from dangers of body and soul and from the snares of the enemy."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Comfort of the Souls in Purgatory",
+          "oracion": [
+            "Most merciful Mother, console and deliver the souls of the faithful departed who are being purified in purgatory."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Perseverance and Glory",
+          "oracion": [
+            "Virgin of Mount Carmel, assist us at the hour of death and lead us to the mountain which is Christ. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. May the venerable intercession of the glorious Virgin Mary of Mount Carmel come to our aid, we pray, O Lord, so that, fortified by her protection, we may reach the mountain which is Christ. Who lives and reigns forever and ever. Amen."
+      ]
+    }
+  }
+}

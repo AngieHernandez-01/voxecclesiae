@@ -1,0 +1,247 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-san-antonio-padua",
+  "tipo": "novena",
+  "categorias": ["santos", "doctores-iglesia", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "06-13",
+    "santo_o_advocacion": "San Antonio de Padua, Presbítero y Doctor de la Iglesia"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional franciscana a San Antonio de Padua (13 de junio) y colecta litúrgica",
+    "notas": "Incluye la colecta tradicional de la memoria de San Antonio de Padua (13 de junio). Los 9 días siguen el esquema clásico de sus virtudes, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Sanctum Antonium Patavinum",
+      "subtitulo": "Praeparatio ad memoriam diei 13 Iunii",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Sancte Antóni, Doctor Evangélice et amíce páuperum, ora pro nobis ut gratiam et misericórdiam Dómini consequámur."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Amor Verbi Dei",
+          "oracion": [
+            "Sancte Antóni, arca Testaménti, accénde in nobis amórem erga Sacram Scriptúram ut eam corde docíli meditémur."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Humilitas Franciscana",
+          "oracion": [
+            "Sancte Antóni, qui honóres mundi sprevísti, impetra nobis humilitátem veram et paupertátem spíritus."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Caritas erga Pauperes",
+          "oracion": [
+            "Sancte Antóni, pater páuperum, doce nos Christum in indigéntibus agnóscere et eis corde libenti succúrrere."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Devotio ad Puerum Iesum",
+          "oracion": [
+            "Sancte Antóni, qui Puerum Iesum in ulnis tenúisti, fac ut Christus in córdibus nostris semper requiéscat."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Fides in Eucharistia",
+          "oracion": [
+            "Sancte Antóni, defensor Sacratíssimae Eucharístiae, auge fidem nostram in praesentiam realem Dómini nostri."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Recuperatio Gratiae Perditae",
+          "oracion": [
+            "Sancte Antóni, auxílium in rebus amíssis, adiuva nos ut supra ómnia grátiam Dei et pacem cordis custodiámus."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Zelus Pro Animabus",
+          "oracion": [
+            "Sancte Antóni, praedicátor mirábilis, obtíne nobis zelum apostolicum et verbum veritátis in caritáte."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Puritas Vitae",
+          "oracion": [
+            "Sancte Antóni, lílium puritátis, custódi mentem et corpus nostrum ab omni labe peccáti."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Unio cum Deo",
+          "oracion": [
+            "Sancte Antóni Patavíne, intercéde pro nobis ut post hanc vitam ad visiónem Dei perveníre mereámur. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Omnípotens sempitérne Deus, qui beátum Antónium praedicatórem insígnem et intercessórem in necessitátibus pópulo tuo tribuísti, praesta, quaésumus, ut, eius auxílio, vitae christiánae documenta sectémur et in ómnibus advérsis tuae protectiónis praesídium sentiámus. Per Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a San Antonio de Padua",
+      "subtitulo": "Preparación para la fiesta del 13 de junio",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "San Antonio de Padua, Doctor Evangélico y amigo de los pobres, ruega por nosotros para alcanzar la gracia y la misericordia del Señor."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Amor a la Palabra de Dios",
+          "oracion": [
+            "San Antonio, arca del Testamento, enciende en nosotros el amor por la Sagrada Escritura para meditarla con corazón dócil."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Humildad Franciscana",
+          "oracion": [
+            "San Antonio, que despreciaste los honores del mundo, alcánzanos verdadera humildad y pobreza de espíritu."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Caridad con los Pobres",
+          "oracion": [
+            "San Antonio, padre de los pobres, enséñanos a reconocer a Cristo en los necesitados y a socorrerlos con corazón generoso."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Devoción al Niño Jesús",
+          "oracion": [
+            "San Antonio, que sostuviste al Niño Jesús en tus brazos, haz que Cristo descanse siempre en nuestro corazón."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Fe en la Eucaristía",
+          "oracion": [
+            "San Antonio, defensor de la Santísima Eucaristía, aumenta nuestra fe en la presencia real de nuestro Señor."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Hallazgo de la Gracia Perdida",
+          "oracion": [
+            "San Antonio, auxilio en las cosas perdidas, ayúdanos sobre todo a cuidar y recuperar la gracia de Dios y la paz del alma."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Celo por las Almas",
+          "oracion": [
+            "San Antonio, predicador admirable, alcánzanos celo apostólico y palabras de verdad dichas con caridad."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Pureza de Vida",
+          "oracion": [
+            "San Antonio, lirio de pureza, guarda nuestra mente y nuestro cuerpo libres de toda mancha de pecado."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Unión con Dios",
+          "oracion": [
+            "San Antonio de Padua, intercede por nosotros para que después de esta vida alcancemos la visión de Dios. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Dios todopoderoso y eterno, que diste a tu pueblo en san Antonio de Padua un insigne predicador y un intercesor en las necesidades, concédenos que, con su ayuda, sigamos las enseñanzas de la vida cristiana y sintamos en toda adversidad el auxilio de tu protección. Por Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Saint Anthony of Padua",
+      "subtitulo": "Preparation for the Feast of June 13",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Saint Anthony of Padua, Evangelical Doctor and friend of the poor, pray for us that we may obtain the grace and mercy of the Lord."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Love of the Word of God",
+          "oracion": [
+            "Saint Anthony, ark of the Testament, kindle in us a love for Sacred Scripture so that we may ponder it with docile hearts."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Franciscan Humility",
+          "oracion": [
+            "Saint Anthony, who spurned worldly honors, obtain for us true humility and poverty of spirit."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Charity Toward the Poor",
+          "oracion": [
+            "Saint Anthony, father of the poor, teach us to recognize Christ in the needy and assist them with a willing heart."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Devotion to the Child Jesus",
+          "oracion": [
+            "Saint Anthony, who held the Child Jesus in your arms, grant that Christ may ever rest within our hearts."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Faith in the Eucharist",
+          "oracion": [
+            "Saint Anthony, defender of the Most Holy Eucharist, increase our faith in the real presence of our Lord."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Finding Lost Grace",
+          "oracion": [
+            "Saint Anthony, helper in finding what is lost, help us above all to guard and recover God's grace and peace of heart."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Zeal for Souls",
+          "oracion": [
+            "Saint Anthony, wondrous preacher, obtain for us apostolic zeal and words of truth spoken in charity."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Purity of Life",
+          "oracion": [
+            "Saint Anthony, lily of purity, guard our minds and bodies from every stain of sin."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Union with God",
+          "oracion": [
+            "Saint Anthony of Padua, intercede for us that after this life we may come to behold the face of God. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. Almighty ever-living God, who gave Saint Anthony of Padua to your people as an outstanding preacher and an intercessor in their need, grant that, with his assistance, we may follow the teachings of the Christian life and know your help in every trial. Through Christ our Lord. Amen."
+      ]
+    }
+  }
+}

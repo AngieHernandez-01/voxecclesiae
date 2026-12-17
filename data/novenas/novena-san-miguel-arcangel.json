@@ -1,0 +1,247 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-san-miguel-arcangel",
+  "tipo": "novena",
+  "categorias": ["angelical", "proteccion", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "09-29",
+    "santo_o_advocacion": "San Miguel Arcángel"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional a San Miguel Arcángel (29 de septiembre) — Invocación 'Quis ut Deus' y colecta litúrgica",
+    "notas": "Incluye la colecta tradicional de la fiesta de los Santos Arcángeles (29 de septiembre). Los 9 días contemplan los nueve coros angélicos y la protección espiritual, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Sanctum Michaelem Archangelum",
+      "subtitulo": "Praeparatio ad festum diei 29 Septembris",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Sancte Míchael Archángele, defénde nos in proélio; contra nequítiam et insídias diáboli esto praesídium."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Cum Choro Seraphim",
+          "oracion": [
+            "Sancte Míchael, una cum Séraphim, accénde in córdibus nostris flammam puríssimi amóris Dei."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Cum Choro Cherubim",
+          "oracion": [
+            "Sancte Míchael, una cum Chérubim, impetra nobis lucem veritátis ut a vía peccáti recedámus."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Cum Choro Thronorum",
+          "oracion": [
+            "Sancte Míchael, una cum Thronis, infúnde in ánimas nostras spiritum verae et sincérae humilitátis."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Cum Choro Dominationum",
+          "oracion": [
+            "Sancte Míchael, una cum Dominatiónibus, adiuva nos ut passiónes nostras ratione et grátia moderémur."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Cum Choro Potestatum",
+          "oracion": [
+            "Sancte Míchael, una cum Potestátibus, défende ánimas nostras ab insídiis et tentatiónibus inimíci."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Cum Choro Virtutum",
+          "oracion": [
+            "Sancte Míchael, una cum Virtútibus, confirma nos in certámine spiritáli ut a malo liberémur."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Cum Choro Principatuum",
+          "oracion": [
+            "Sancte Míchael, una cum Principátibus, imple corda nostra spíritu verae oboediéntiae erga Deum."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Cum Choro Archangelorum",
+          "oracion": [
+            "Sancte Míchael, una cum Archángelis, obtíne nobis perseverántiam in fide et óperibus bonis."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Cum Choro Angelorum",
+          "oracion": [
+            "Sancte Míchael, una cum ómnibus Ángelis, custódi nos in hac vita et ad glóriam aetérnam nos pérduc. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Deus, qui miro órdine Angelórum ministéria hominúmque dispénsas, concéde propítius ut a quibus tibi ministrántibus in caelo semper assístitur, ab his in terra vita nostra muniátur. Per Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a San Miguel Arcángel",
+      "subtitulo": "Preparación para la fiesta del 29 de septiembre",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "San Miguel Arcángel, defiéndenos en la lucha; sé nuestro amparo contra la perversidad y las acechanzas del demonio."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Con el Coro de los Serafines",
+          "oracion": [
+            "San Miguel, junto con los Serafines, enciende en nuestro corazón la llama de un amor purísimo hacia Dios."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Con el Coro de los Querubines",
+          "oracion": [
+            "San Miguel, junto con los Querubines, alcánzanos la luz de la verdad para apartarnos de todo camino de pecado."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Con el Coro de los Tronos",
+          "oracion": [
+            "San Miguel, junto con los Tronos, infunde en nuestra alma un espíritu de verdadera y sincera humildad."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Con el Coro de las Dominaciones",
+          "oracion": [
+            "San Miguel, junto con las Dominaciones, ayúdanos a gobernar nuestras pasiones con la razón y la gracia."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Con el Coro de las Potestades",
+          "oracion": [
+            "San Miguel, junto con las Potestades, defiende nuestra alma de las asechanzas y tentaciones del enemigo."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Con el Coro de las Virtudes",
+          "oracion": [
+            "San Miguel, junto con las Virtudes, fortalécenos en el combate espiritual para ser librados de todo mal."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Con el Coro de los Principados",
+          "oracion": [
+            "San Miguel, junto con los Principados, llena nuestro corazón de un espíritu de verdadera obediencia a Dios."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Con el Coro de los Arcángeles",
+          "oracion": [
+            "San Miguel, junto con los Arcángeles, alcánzanos la perseverancia en la fe y en las buenas obras."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Con el Coro de los Ángeles",
+          "oracion": [
+            "San Miguel, junto con todos los Ángeles, guárdanos en esta vida y condúcenos a la gloria eterna. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Oh Dios, que con orden admirable distribuyes los ministerios de los ángeles y de los hombres, concédenos benignamente que nuestra vida en la tierra sea protegida por aquellos que te sirven sin cesar en el cielo. Por Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Saint Michael the Archangel",
+      "subtitulo": "Preparation for the Feast of September 29",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Saint Michael the Archangel, defend us in battle; be our safeguard against the wickedness and snares of the devil."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — With the Choir of Seraphim",
+          "oracion": [
+            "Saint Michael, together with the Seraphim, kindle in our hearts the flame of purest love for God."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — With the Choir of Cherubim",
+          "oracion": [
+            "Saint Michael, together with the Cherubim, obtain for us the light of truth to turn away from every path of sin."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — With the Choir of Thrones",
+          "oracion": [
+            "Saint Michael, together with the Thrones, pour into our souls a spirit of true and sincere humility."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — With the Choir of Dominions",
+          "oracion": [
+            "Saint Michael, together with the Dominions, help us govern our passions through reason and grace."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — With the Choir of Powers",
+          "oracion": [
+            "Saint Michael, together with the Powers, defend our souls from the snares and temptations of the enemy."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — With the Choir of Virtues",
+          "oracion": [
+            "Saint Michael, together with the Virtues, strengthen us in spiritual combat that we may be delivered from evil."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — With the Choir of Principalities",
+          "oracion": [
+            "Saint Michael, together with the Principalities, fill our hearts with a spirit of true obedience to God."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — With the Choir of Archangels",
+          "oracion": [
+            "Saint Michael, together with the Archangels, obtain for us perseverance in faith and in good works."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — With the Choir of Angels",
+          "oracion": [
+            "Saint Michael, together with all the Angels, guard us in this life and lead us to eternal glory. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. O God, who dispose in marvelous order ministries both angelic and human, graciously grant that our life on earth may be defended by those who watch over us as they minister perpetually to you in heaven. Through Christ our Lord. Amen."
+      ]
+    }
+  }
+}
