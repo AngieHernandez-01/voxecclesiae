@@ -112,7 +112,10 @@ const el = {
   catalogView: document.getElementById("catalog-view"),
   detailView: document.getElementById("detail-view"),
   searchInput: document.getElementById("search-input"),
-  categoryChips: document.getElementById("category-chips"),
+  toggleFiltersBtn: document.getElementById("toggle-filters-btn"),
+  activeFiltersBadge: document.getElementById("active-filters-badge"),
+  filtersDrawer: document.getElementById("filters-drawer"),
+  categoryFilter: document.getElementById("category-filter"),
   verificationFilter: document.getElementById("verification-filter"),
   seasonFilter: document.getElementById("season-filter"),
   sortSelect: document.getElementById("sort-select"),
@@ -206,40 +209,25 @@ function updateCounts() {
   );
 }
 
-function renderCategoryChips() {
-  const counts = new Map();
-  for (const item of state.catalog) {
-    for (const cat of item.categorias) {
-      counts.set(cat, (counts.get(cat) || 0) + 1);
-    }
+function populateCategories() {
+  const slugs = Array.from(new Set(state.catalog.flatMap((i) => i.categorias))).sort((a, b) =>
+    formatCategory(a).localeCompare(formatCategory(b)),
+  );
+  el.categoryFilter.innerHTML = '<option value="todas">Todos los temas</option>';
+  for (const slug of slugs) {
+    const opt = document.createElement("option");
+    opt.value = slug;
+    opt.textContent = formatCategory(slug);
+    el.categoryFilter.appendChild(opt);
   }
-  const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+}
 
-  el.categoryChips.innerHTML = "";
-
-  const allChip = document.createElement("button");
-  allChip.type = "button";
-  allChip.className = `topic-chip ${state.activeCategory === "todas" ? "active" : ""}`;
-  allChip.textContent = "Todos los temas";
-  allChip.addEventListener("click", () => {
-    state.activeCategory = "todas";
-    renderCategoryChips();
-    renderCatalog();
-  });
-  el.categoryChips.appendChild(allChip);
-
-  for (const [slug] of sorted) {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = `topic-chip ${state.activeCategory === slug ? "active" : ""}`;
-    btn.textContent = formatCategory(slug);
-    btn.addEventListener("click", () => {
-      state.activeCategory = state.activeCategory === slug ? "todas" : slug;
-      renderCategoryChips();
-      renderCatalog();
-    });
-    el.categoryChips.appendChild(btn);
-  }
+function countDrawerFilters() {
+  let n = 0;
+  if (state.activeCategory !== "todas") n++;
+  if (state.activeVerification !== "todas") n++;
+  if (state.activeSeason !== "todos") n++;
+  return n;
 }
 
 function toggleFavorite(id) {
@@ -261,16 +249,6 @@ function renderDetailFavButton() {
   const isFav = state.favorites.has(state.currentEntry.id);
   el.detailFavBtn.classList.toggle("active", isFav);
   el.detailFavBtn.textContent = isFav ? "★ En favoritos" : "☆ Favorito";
-}
-
-function hasActiveFilters() {
-  return (
-    state.activeType !== "todos" ||
-    state.activeVerification !== "todas" ||
-    state.activeCategory !== "todas" ||
-    state.activeSeason !== "todos" ||
-    state.search.trim().length > 0
-  );
 }
 
 function sortItems(items) {
@@ -325,9 +303,15 @@ function renderCatalog() {
   });
 
   const sorted = sortItems(filtered);
+  const drawerCount = countDrawerFilters();
+  el.activeFiltersBadge.textContent = String(drawerCount);
+  el.activeFiltersBadge.classList.toggle("hidden", drawerCount === 0);
+  el.clearFiltersBtn.classList.toggle(
+    "hidden",
+    drawerCount === 0 && state.activeType === "todos" && !q,
+  );
 
-  el.clearFiltersBtn.classList.toggle("hidden", !hasActiveFilters());
-  el.resultsMeta.textContent = `Mostrando ${sorted.length} de ${state.catalog.length} registros`;
+  el.resultsMeta.textContent = `${sorted.length} ${sorted.length === 1 ? "resultado" : "resultados"}`;
   el.cardsGrid.innerHTML = "";
   el.emptyState.classList.toggle("hidden", sorted.length > 0);
 
@@ -348,20 +332,9 @@ function renderCatalog() {
     const cardTop = document.createElement("div");
     cardTop.className = "card-top";
 
-    const badges = document.createElement("div");
-    badges.className = "badge-row";
-
-    const typeBadge = document.createElement("span");
-    typeBadge.className = `badge type-${item.tipo}`;
-    typeBadge.textContent = TYPE_LABELS[item.tipo] || item.tipo;
-    badges.appendChild(typeBadge);
-
-    if (item.nivel_verificacion) {
-      const v = document.createElement("span");
-      v.className = `badge verif-${item.nivel_verificacion}`;
-      v.textContent = VERIFICATION_LABELS[item.nivel_verificacion] || item.nivel_verificacion;
-      badges.appendChild(v);
-    }
+    const typeLabel = document.createElement("span");
+    typeLabel.className = `card-type type-${item.tipo}`;
+    typeLabel.textContent = TYPE_LABELS[item.tipo] || item.tipo;
 
     const favBtn = document.createElement("button");
     favBtn.type = "button";
@@ -375,7 +348,7 @@ function renderCatalog() {
       toggleFavorite(item.id);
     });
 
-    cardTop.append(badges, favBtn);
+    cardTop.append(typeLabel, favBtn);
 
     const title = document.createElement("h3");
     title.className = "card-title";
@@ -397,6 +370,14 @@ function renderCatalog() {
       excerpt.textContent = item.extracto;
       card.appendChild(excerpt);
     }
+
+    const footer = document.createElement("div");
+    footer.className = "card-footer";
+    const verif = document.createElement("span");
+    verif.className = `verif-text verif-${item.nivel_verificacion}`;
+    verif.textContent = VERIFICATION_LABELS[item.nivel_verificacion] || "";
+    footer.appendChild(verif);
+    card.appendChild(footer);
 
     el.cardsGrid.appendChild(card);
   }
@@ -594,10 +575,10 @@ function renderDetail() {
     const isDayDone = completedSet.has(state.activeDay);
 
     el.novenaProgressBar.classList.remove("hidden");
-    el.novenaProgressText.textContent = `Progreso guardado: ${completedSet.size} / 9 días rezados`;
+    el.novenaProgressText.textContent = `Progreso: ${completedSet.size} / 9 días rezados`;
     el.toggleDayDoneBtn.textContent = isDayDone
-      ? `✓ Día ${state.activeDay} rezado (desmarcar)`
-      : `Marcar Día ${state.activeDay} como rezado`;
+      ? `✓ Día ${state.activeDay} rezado`
+      : `Marcar Día ${state.activeDay} rezado`;
     el.resetNovenaBtn.classList.toggle("hidden", completedSet.size === 0);
 
     el.novenaDaysBar.classList.remove("hidden");
@@ -705,8 +686,19 @@ function copyCurrentText() {
 }
 
 // Event listeners
+el.toggleFiltersBtn.addEventListener("click", () => {
+  const isOpen = !el.filtersDrawer.classList.contains("hidden");
+  el.filtersDrawer.classList.toggle("hidden", isOpen);
+  el.toggleFiltersBtn.setAttribute("aria-expanded", String(!isOpen));
+});
+
 el.searchInput.addEventListener("input", (e) => {
   state.search = e.target.value;
+  renderCatalog();
+});
+
+el.categoryFilter.addEventListener("change", (e) => {
+  state.activeCategory = e.target.value;
   renderCatalog();
 });
 
@@ -732,12 +724,12 @@ el.clearFiltersBtn.addEventListener("click", () => {
   state.activeSeason = "todos";
   state.search = "";
   el.searchInput.value = "";
+  el.categoryFilter.value = "todas";
   el.verificationFilter.value = "todas";
   el.seasonFilter.value = "todos";
   document.querySelectorAll(".filter-pill").forEach((b) => {
     b.classList.toggle("active", b.dataset.type === "todos");
   });
-  renderCategoryChips();
   renderCatalog();
 });
 
@@ -827,7 +819,7 @@ async function init() {
   const data = await res.json();
   state.catalog = data.items || [];
   updateCounts();
-  renderCategoryChips();
+  populateCategories();
   renderCatalog();
   syncFromHash();
 }
