@@ -26,6 +26,30 @@ const VERIFICATION_LABELS = {
   "borrador-por-revisar": "Borrador · Por revisar",
 };
 
+function loadFavorites() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem("vox-favorites") || "[]"));
+  } catch {
+    return new Set();
+  }
+}
+
+function saveFavorites() {
+  localStorage.setItem("vox-favorites", JSON.stringify(Array.from(state.favorites)));
+}
+
+function loadNovenaProgress() {
+  try {
+    return JSON.parse(localStorage.getItem("vox-novena-progress") || "{}");
+  } catch {
+    return {};
+  }
+}
+
+function saveNovenaProgress() {
+  localStorage.setItem("vox-novena-progress", JSON.stringify(state.novenaProgress));
+}
+
 const state = {
   catalog: [],
   activeType: "todos",
@@ -37,6 +61,8 @@ const state = {
   selectedLangs: ["la", "es-419", "en"],
   activeDay: 1,
   fontScale: 1.05,
+  favorites: loadFavorites(),
+  novenaProgress: loadNovenaProgress(),
 };
 
 const el = {
@@ -55,8 +81,13 @@ const el = {
   themeIcon: document.getElementById("theme-icon"),
   langPicker: document.getElementById("lang-picker"),
   detailBadges: document.getElementById("detail-badges"),
+  detailFavBtn: document.getElementById("detail-fav-btn"),
   detailTitle: document.getElementById("detail-title"),
   detailSubtitle: document.getElementById("detail-subtitle"),
+  novenaProgressBar: document.getElementById("novena-progress-bar"),
+  novenaProgressText: document.getElementById("novena-progress-text"),
+  toggleDayDoneBtn: document.getElementById("toggle-day-done-btn"),
+  resetNovenaBtn: document.getElementById("reset-novena-btn"),
   novenaDaysBar: document.getElementById("novena-days-bar"),
   comparatorBody: document.getElementById("comparator-body"),
   detailVerification: document.getElementById("detail-verification"),
@@ -67,6 +98,7 @@ const el = {
   detailNotesWrap: document.getElementById("detail-notes-wrap"),
   detailNotes: document.getElementById("detail-notes"),
   copyBtn: document.getElementById("copy-btn"),
+  printBtn: document.getElementById("print-btn"),
   partituraLink: document.getElementById("partitura-link"),
   jsonLink: document.getElementById("json-link"),
   fontDec: document.getElementById("font-dec"),
@@ -107,6 +139,30 @@ function updateCounts() {
   document.getElementById("count-novena").textContent = String(
     state.catalog.filter((i) => i.tipo === "novena").length,
   );
+  document.getElementById("count-favoritos").textContent = String(
+    state.catalog.filter((i) => state.favorites.has(i.id)).length,
+  );
+}
+
+function toggleFavorite(id) {
+  if (state.favorites.has(id)) {
+    state.favorites.delete(id);
+  } else {
+    state.favorites.add(id);
+  }
+  saveFavorites();
+  updateCounts();
+  renderCatalog();
+  if (state.currentEntry?.id === id) {
+    renderDetailFavButton();
+  }
+}
+
+function renderDetailFavButton() {
+  if (!state.currentEntry) return;
+  const isFav = state.favorites.has(state.currentEntry.id);
+  el.detailFavBtn.classList.toggle("active", isFav);
+  el.detailFavBtn.textContent = isFav ? "★ En favoritos" : "☆ Favorito";
 }
 
 function populateCategories() {
@@ -132,7 +188,11 @@ function hasActiveFilters() {
 function renderCatalog() {
   const q = normalize(state.search.trim());
   const filtered = state.catalog.filter((item) => {
-    if (state.activeType !== "todos" && item.tipo !== state.activeType) return false;
+    if (state.activeType === "favoritos") {
+      if (!state.favorites.has(item.id)) return false;
+    } else if (state.activeType !== "todos" && item.tipo !== state.activeType) {
+      return false;
+    }
     if (state.activeVerification !== "todas" && item.nivel_verificacion !== state.activeVerification) {
       return false;
     }
@@ -158,10 +218,20 @@ function renderCatalog() {
   el.emptyState.classList.toggle("hidden", filtered.length > 0);
 
   for (const item of filtered) {
-    const card = document.createElement("button");
-    card.type = "button";
+    const card = document.createElement("div");
     card.className = "card";
+    card.setAttribute("role", "button");
+    card.tabIndex = 0;
     card.addEventListener("click", () => openEntry(item));
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openEntry(item);
+      }
+    });
+
+    const cardTop = document.createElement("div");
+    cardTop.className = "card-top";
 
     const badges = document.createElement("div");
     badges.className = "badge-row";
@@ -185,6 +255,20 @@ function renderCatalog() {
       badges.appendChild(c);
     }
 
+    const favBtn = document.createElement("button");
+    favBtn.type = "button";
+    const isFav = state.favorites.has(item.id);
+    favBtn.className = `card-fav-btn ${isFav ? "active" : ""}`;
+    favBtn.textContent = isFav ? "★" : "☆";
+    favBtn.title = isFav ? "Quitar de favoritos" : "Guardar en favoritos";
+    favBtn.setAttribute("aria-label", favBtn.title);
+    favBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleFavorite(item.id);
+    });
+
+    cardTop.append(badges, favBtn);
+
     const title = document.createElement("h3");
     title.className = "card-title";
     title.textContent = item.titulos["es-419"] || item.titulos.la || item.id;
@@ -196,7 +280,7 @@ function renderCatalog() {
       <span>${escapeHtml(item.titulos.en || "")}</span>
     `;
 
-    card.append(badges, title, langs);
+    card.append(cardTop, title, langs);
     el.cardsGrid.appendChild(card);
   }
 }
@@ -208,11 +292,21 @@ function escapeHtml(text) {
     .replaceAll(">", "&gt;");
 }
 
-async function openEntry(catalogItem, updateHash = true, day = 1) {
+async function openEntry(catalogItem, updateHash = true, day = null) {
   const res = await fetch(`.${catalogItem.endpoint}`);
   const entry = await res.json();
   state.currentEntry = { ...entry, _endpoint: catalogItem.endpoint };
-  state.activeDay = Math.min(9, Math.max(1, day));
+
+  if (entry.tipo === "novena") {
+    const savedDay = state.novenaProgress[entry.id]?.lastDay || 1;
+    state.activeDay = Math.min(9, Math.max(1, day ?? savedDay));
+    const prog = state.novenaProgress[entry.id] || { completedDays: [], lastDay: state.activeDay };
+    prog.lastDay = state.activeDay;
+    state.novenaProgress[entry.id] = prog;
+    saveNovenaProgress();
+  } else {
+    state.activeDay = 1;
+  }
 
   if (updateHash) {
     const hash =
@@ -336,6 +430,7 @@ function renderDetail() {
   if (!entry) return;
 
   renderLangPicker();
+  renderDetailFavButton();
 
   // Badges
   el.detailBadges.innerHTML = "";
@@ -370,15 +465,31 @@ function renderDetail() {
   el.comparatorBody.innerHTML = "";
 
   if (entry.tipo === "novena") {
+    const prog = state.novenaProgress[entry.id] || { completedDays: [], lastDay: state.activeDay };
+    const completedSet = new Set(prog.completedDays || []);
+    const isDayDone = completedSet.has(state.activeDay);
+
+    el.novenaProgressBar.classList.remove("hidden");
+    el.novenaProgressText.textContent = `Progreso guardado: ${completedSet.size} / 9 días rezados`;
+    el.toggleDayDoneBtn.textContent = isDayDone
+      ? `✓ Día ${state.activeDay} rezado (desmarcar)`
+      : `Marcar Día ${state.activeDay} como rezado`;
+    el.resetNovenaBtn.classList.toggle("hidden", completedSet.size === 0);
+
     el.novenaDaysBar.classList.remove("hidden");
     el.novenaDaysBar.innerHTML = "";
     for (let d = 1; d <= 9; d++) {
+      const done = completedSet.has(d);
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = `day-btn ${state.activeDay === d ? "active" : ""}`;
-      btn.textContent = `Día ${d}`;
+      btn.className = `day-btn ${state.activeDay === d ? "active" : ""} ${done ? "done" : ""}`;
+      btn.textContent = done ? `✓ Día ${d}` : `Día ${d}`;
       btn.addEventListener("click", () => {
         state.activeDay = d;
+        const p = state.novenaProgress[entry.id] || { completedDays: [], lastDay: d };
+        p.lastDay = d;
+        state.novenaProgress[entry.id] = p;
+        saveNovenaProgress();
         const hash = `#novena/${entry.id}/dia-${d}`;
         if (window.location.hash !== hash) {
           history.replaceState(null, "", hash);
@@ -406,6 +517,7 @@ function renderDetail() {
     addSection(dayTitle, (t) => t.dias[dayIdx]?.oracion || []);
     addSection("Oración final", (t) => t.oracion_final);
   } else {
+    el.novenaProgressBar.classList.add("hidden");
     el.novenaDaysBar.classList.add("hidden");
     const byLang = {};
     for (const l of langs) {
@@ -522,9 +634,40 @@ document.querySelectorAll(".seg-btn").forEach((btn) => {
   });
 });
 
-el.backBtn.addEventListener("click", showCatalog);
-el.brandHome.addEventListener("click", showCatalog);
+el.backBtn.addEventListener("click", () => showCatalog(true));
+el.brandHome.addEventListener("click", () => showCatalog(true));
 el.copyBtn.addEventListener("click", copyCurrentText);
+el.printBtn.addEventListener("click", () => window.print());
+
+el.detailFavBtn.addEventListener("click", () => {
+  if (state.currentEntry) toggleFavorite(state.currentEntry.id);
+});
+
+el.toggleDayDoneBtn.addEventListener("click", () => {
+  const entry = state.currentEntry;
+  if (!entry || entry.tipo !== "novena") return;
+  const prog = state.novenaProgress[entry.id] || { completedDays: [], lastDay: state.activeDay };
+  const set = new Set(prog.completedDays || []);
+  if (set.has(state.activeDay)) {
+    set.delete(state.activeDay);
+  } else {
+    set.add(state.activeDay);
+  }
+  prog.completedDays = Array.from(set).sort((a, b) => a - b);
+  prog.lastDay = state.activeDay;
+  state.novenaProgress[entry.id] = prog;
+  saveNovenaProgress();
+  renderDetail();
+});
+
+el.resetNovenaBtn.addEventListener("click", () => {
+  const entry = state.currentEntry;
+  if (!entry || entry.tipo !== "novena") return;
+  state.novenaProgress[entry.id] = { completedDays: [], lastDay: 1 };
+  state.activeDay = 1;
+  saveNovenaProgress();
+  renderDetail();
+});
 
 el.themeToggle.addEventListener("click", () => {
   const current = document.documentElement.getAttribute("data-theme");

@@ -319,6 +319,7 @@ body {
 }
 
 .card {
+  position: relative;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -331,6 +332,101 @@ body {
   text-align: left;
   color: inherit;
   transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.card-fav-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  line-height: 1;
+  padding: 0.15rem 0.25rem;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.card-fav-btn:hover,
+.card-fav-btn.active {
+  color: var(--gold);
+}
+
+.reader-header-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.fav-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fav-btn.active {
+  border-color: var(--gold);
+  background: rgba(166, 124, 55, 0.15);
+  color: var(--gold);
+}
+
+.novena-progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+}
+
+.progress-text {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.novena-progress-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.small-btn {
+  padding: 0.35rem 0.8rem;
+  font-size: 0.82rem;
+}
+
+.day-btn.done {
+  border-color: #1f7a4c;
+  color: #1f7a4c;
+}
+
+[data-theme="dark"] .day-btn.done {
+  border-color: #6ee7a8;
+  color: #6ee7a8;
+}
+
+.day-btn.active.done {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
 }
 
 .card:hover {
@@ -861,4 +957,54 @@ body {
   font-size: 0.82rem;
   max-height: 360px;
   margin: 0;
+}
+
+/* Estilos limpios de impresión / PDF */
+@media print {
+  body {
+    background: #fff !important;
+    color: #111 !important;
+  }
+
+  .site-header,
+  .site-footer,
+  .detail-topbar,
+  .lang-picker,
+  .novena-progress,
+  .novena-days,
+  .fav-btn,
+  .footer-actions {
+    display: none !important;
+  }
+
+  .main-content {
+    padding: 0 !important;
+  }
+
+  .reader-card {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+
+  .parallel-row {
+    break-inside: avoid;
+    border-bottom-color: #ddd !important;
+  }
+
+  .verse,
+  .col-sub,
+  .reader-header h2 {
+    color: #111 !important;
+  }
+
+  .col-title,
+  .section-label {
+    color: #555 !important;
+  }
+
+  .rights-box {
+    color: #444 !important;
+  }
 }
