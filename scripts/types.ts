@@ -101,6 +101,7 @@ export interface CatalogItem {
   categorias: string[];
   idiomas: string[];
   titulos: Record<string, string>;
+  extracto: string;
   licencia: LicenseType;
   nivel_verificacion: VerificationLevel;
   fuente: string;

@@ -57,12 +57,21 @@ for (const entry of entries) {
     titulos[lang] = tr.titulo;
   }
 
+  const esTr = entry.traducciones["es-419"] || entry.traducciones.la;
+  const rawFirst =
+    entry.tipo === "novena"
+      ? (esTr as { oracion_inicial: string[] }).oracion_inicial?.[0] || ""
+      : (esTr as { texto: string[] }).texto?.[0] || "";
+  const singleLine = rawFirst.replace(/\s+/g, " ").trim();
+  const extracto = singleLine.length > 125 ? `${singleLine.slice(0, 122).trim()}…` : singleLine;
+
   catalogItems.push({
     id: entry.id,
     tipo: entry.tipo,
     categorias: entry.categorias,
     idiomas: Object.keys(entry.traducciones),
     titulos,
+    extracto,
     licencia: entry.derechos.licencia,
     nivel_verificacion: entry.derechos.nivel_verificacion,
     fuente: entry.derechos.fuente,

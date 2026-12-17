@@ -11,6 +11,12 @@ const TYPE_LABELS = {
   novena: "Novena",
 };
 
+const TYPE_ORDER = {
+  oracion: 1,
+  cantico: 2,
+  novena: 3,
+};
+
 const LICENSE_LABELS = {
   "dominio-publico": "Dominio Público",
   cc0: "CC0 (Dominio Público)",
@@ -25,6 +31,40 @@ const VERIFICATION_LABELS = {
   "traduccion-tradicional": "Latín oficial · Trad. clásica",
   "borrador-por-revisar": "Borrador · Por revisar",
 };
+
+const VERIFICATION_ORDER = {
+  "oficial-liturgico": 1,
+  "aprobado-imprimatur": 2,
+  "traduccion-tradicional": 3,
+  "borrador-por-revisar": 4,
+};
+
+const CATEGORY_LABELS = {
+  basicas: "Básicas",
+  mariana: "Mariana",
+  eucaristica: "Eucarística",
+  rosario: "Rosario",
+  liturgica: "Litúrgica",
+  trinitaria: "Trinitaria",
+  credo: "Credo",
+  adoracion: "Adoración",
+  "espiritu-santo": "Espíritu Santo",
+  pentecostes: "Pentecostés",
+  "himno-tradicional": "Himno tradicional",
+  "novena-fija": "Novena fija",
+  "accion-de-gracias": "Acción de gracias",
+  "devocion-diaria": "Devoción diaria",
+  encarnacion: "Encarnación",
+  clasica: "Clásica",
+};
+
+function formatCategory(slug) {
+  if (CATEGORY_LABELS[slug]) return CATEGORY_LABELS[slug];
+  return slug
+    .split("-")
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
 
 function loadFavorites() {
   try {
@@ -55,12 +95,15 @@ const state = {
   activeType: "todos",
   activeVerification: "todas",
   activeCategory: "todas",
+  activeSeason: "todos",
+  sortBy: "az",
+  viewMode: localStorage.getItem("vox-view-mode") || "grid",
   search: "",
   currentEntry: null,
   colMode: 3,
   selectedLangs: ["la", "es-419", "en"],
   activeDay: 1,
-  fontScale: 1.05,
+  fontScale: 1.08,
   favorites: loadFavorites(),
   novenaProgress: loadNovenaProgress(),
 };
@@ -69,9 +112,13 @@ const el = {
   catalogView: document.getElementById("catalog-view"),
   detailView: document.getElementById("detail-view"),
   searchInput: document.getElementById("search-input"),
+  categoryChips: document.getElementById("category-chips"),
   verificationFilter: document.getElementById("verification-filter"),
-  categoryFilter: document.getElementById("category-filter"),
+  seasonFilter: document.getElementById("season-filter"),
+  sortSelect: document.getElementById("sort-select"),
   clearFiltersBtn: document.getElementById("clear-filters-btn"),
+  viewGridBtn: document.getElementById("view-grid-btn"),
+  viewListBtn: document.getElementById("view-list-btn"),
   cardsGrid: document.getElementById("cards-grid"),
   resultsMeta: document.getElementById("results-meta"),
   emptyState: document.getElementById("empty-state"),
@@ -112,6 +159,13 @@ function normalize(str) {
     .toLowerCase();
 }
 
+function escapeHtml(text) {
+  return String(text)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;");
+}
+
 function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   localStorage.setItem("vox-theme", theme);
@@ -128,6 +182,14 @@ function initTheme() {
   }
 }
 
+function applyViewMode(mode) {
+  state.viewMode = mode;
+  localStorage.setItem("vox-view-mode", mode);
+  el.cardsGrid.classList.toggle("list-mode", mode === "list");
+  el.viewGridBtn.classList.toggle("active", mode === "grid");
+  el.viewListBtn.classList.toggle("active", mode === "list");
+}
+
 function updateCounts() {
   document.getElementById("count-todos").textContent = String(state.catalog.length);
   document.getElementById("count-oracion").textContent = String(
@@ -142,6 +204,42 @@ function updateCounts() {
   document.getElementById("count-favoritos").textContent = String(
     state.catalog.filter((i) => state.favorites.has(i.id)).length,
   );
+}
+
+function renderCategoryChips() {
+  const counts = new Map();
+  for (const item of state.catalog) {
+    for (const cat of item.categorias) {
+      counts.set(cat, (counts.get(cat) || 0) + 1);
+    }
+  }
+  const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+
+  el.categoryChips.innerHTML = "";
+
+  const allChip = document.createElement("button");
+  allChip.type = "button";
+  allChip.className = `topic-chip ${state.activeCategory === "todas" ? "active" : ""}`;
+  allChip.textContent = "Todos los temas";
+  allChip.addEventListener("click", () => {
+    state.activeCategory = "todas";
+    renderCategoryChips();
+    renderCatalog();
+  });
+  el.categoryChips.appendChild(allChip);
+
+  for (const [slug] of sorted) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `topic-chip ${state.activeCategory === slug ? "active" : ""}`;
+    btn.textContent = formatCategory(slug);
+    btn.addEventListener("click", () => {
+      state.activeCategory = state.activeCategory === slug ? "todas" : slug;
+      renderCategoryChips();
+      renderCatalog();
+    });
+    el.categoryChips.appendChild(btn);
+  }
 }
 
 function toggleFavorite(id) {
@@ -165,24 +263,32 @@ function renderDetailFavButton() {
   el.detailFavBtn.textContent = isFav ? "★ En favoritos" : "☆ Favorito";
 }
 
-function populateCategories() {
-  const cats = Array.from(new Set(state.catalog.flatMap((i) => i.categorias))).sort();
-  el.categoryFilter.innerHTML = '<option value="todas">Todas las categorías</option>';
-  for (const cat of cats) {
-    const opt = document.createElement("option");
-    opt.value = cat;
-    opt.textContent = cat;
-    el.categoryFilter.appendChild(opt);
-  }
-}
-
 function hasActiveFilters() {
   return (
     state.activeType !== "todos" ||
     state.activeVerification !== "todas" ||
     state.activeCategory !== "todas" ||
+    state.activeSeason !== "todos" ||
     state.search.trim().length > 0
   );
+}
+
+function sortItems(items) {
+  const list = [...items];
+  const titleOf = (i) => normalize(i.titulos["es-419"] || i.titulos.la || i.id);
+
+  if (state.sortBy === "tipo") {
+    list.sort((a, b) => (TYPE_ORDER[a.tipo] || 9) - (TYPE_ORDER[b.tipo] || 9) || titleOf(a).localeCompare(titleOf(b)));
+  } else if (state.sortBy === "verificacion") {
+    list.sort(
+      (a, b) =>
+        (VERIFICATION_ORDER[a.nivel_verificacion] || 9) - (VERIFICATION_ORDER[b.nivel_verificacion] || 9) ||
+        titleOf(a).localeCompare(titleOf(b)),
+    );
+  } else {
+    list.sort((a, b) => titleOf(a).localeCompare(titleOf(b)));
+  }
+  return list;
 }
 
 function renderCatalog() {
@@ -199,12 +305,18 @@ function renderCatalog() {
     if (state.activeCategory !== "todas" && !item.categorias.includes(state.activeCategory)) {
       return false;
     }
+    if (state.activeSeason !== "todos") {
+      const seasons = item.metadatos_liturgicos?.tiempos || [];
+      if (!seasons.includes(state.activeSeason)) return false;
+    }
     if (!q) return true;
     const haystack = normalize(
       [
         item.id,
         TYPE_LABELS[item.tipo],
         ...Object.values(item.titulos),
+        item.extracto || "",
+        ...item.categorias.map(formatCategory),
         ...item.categorias,
         item.metadatos_liturgicos?.santo_o_advocacion || "",
       ].join(" "),
@@ -212,14 +324,17 @@ function renderCatalog() {
     return haystack.includes(q);
   });
 
-  el.clearFiltersBtn.classList.toggle("hidden", !hasActiveFilters());
-  el.resultsMeta.textContent = `Mostrando ${filtered.length} de ${state.catalog.length} registros`;
-  el.cardsGrid.innerHTML = "";
-  el.emptyState.classList.toggle("hidden", filtered.length > 0);
+  const sorted = sortItems(filtered);
 
-  for (const item of filtered) {
+  el.clearFiltersBtn.classList.toggle("hidden", !hasActiveFilters());
+  el.resultsMeta.textContent = `Mostrando ${sorted.length} de ${state.catalog.length} registros`;
+  el.cardsGrid.innerHTML = "";
+  el.emptyState.classList.toggle("hidden", sorted.length > 0);
+
+  for (const item of sorted) {
     const card = document.createElement("div");
     card.className = "card";
+    card.dataset.tipo = item.tipo;
     card.setAttribute("role", "button");
     card.tabIndex = 0;
     card.addEventListener("click", () => openEntry(item));
@@ -237,7 +352,7 @@ function renderCatalog() {
     badges.className = "badge-row";
 
     const typeBadge = document.createElement("span");
-    typeBadge.className = "badge";
+    typeBadge.className = `badge type-${item.tipo}`;
     typeBadge.textContent = TYPE_LABELS[item.tipo] || item.tipo;
     badges.appendChild(typeBadge);
 
@@ -246,13 +361,6 @@ function renderCatalog() {
       v.className = `badge verif-${item.nivel_verificacion}`;
       v.textContent = VERIFICATION_LABELS[item.nivel_verificacion] || item.nivel_verificacion;
       badges.appendChild(v);
-    }
-
-    for (const cat of item.categorias.slice(0, 1)) {
-      const c = document.createElement("span");
-      c.className = "badge neutral";
-      c.textContent = cat;
-      badges.appendChild(c);
     }
 
     const favBtn = document.createElement("button");
@@ -277,19 +385,21 @@ function renderCatalog() {
     langs.className = "card-langs";
     langs.innerHTML = `
       <span><em>${escapeHtml(item.titulos.la || "")}</em></span>
+      <span>·</span>
       <span>${escapeHtml(item.titulos.en || "")}</span>
     `;
 
     card.append(cardTop, title, langs);
+
+    if (item.extracto) {
+      const excerpt = document.createElement("p");
+      excerpt.className = "card-excerpt";
+      excerpt.textContent = item.extracto;
+      card.appendChild(excerpt);
+    }
+
     el.cardsGrid.appendChild(card);
   }
-}
-
-function escapeHtml(text) {
-  return String(text)
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;");
 }
 
 async function openEntry(catalogItem, updateHash = true, day = null) {
@@ -345,7 +455,7 @@ function syncFromHash() {
     showCatalog(false);
     return;
   }
-  const day = daySeg?.startsWith("dia-") ? Number(daySeg.slice(4)) || 1 : 1;
+  const day = daySeg?.startsWith("dia-") ? Number(daySeg.slice(4)) || 1 : null;
   openEntry(match, false, day);
 }
 
@@ -412,6 +522,16 @@ function renderParallelBlock(langs, paragraphsByLang, showHeader = false, titles
 
   const maxRows = Math.max(...langs.map((l) => (paragraphsByLang[l] || []).length));
   for (let i = 0; i < maxRows; i++) {
+    const wrap = document.createElement("div");
+    wrap.className = "parallel-row-wrap";
+
+    if (langs.length > 1 && maxRows > 1) {
+      const num = document.createElement("span");
+      num.className = "stanza-num";
+      num.textContent = String(i + 1);
+      wrap.appendChild(num);
+    }
+
     const row = document.createElement("div");
     row.className = `parallel-row ${colsClass}`;
     for (const lang of langs) {
@@ -420,7 +540,8 @@ function renderParallelBlock(langs, paragraphsByLang, showHeader = false, titles
       p.textContent = (paragraphsByLang[lang] || [])[i] || "";
       row.appendChild(p);
     }
-    frag.appendChild(row);
+    wrap.appendChild(row);
+    frag.appendChild(wrap);
   }
   return frag;
 }
@@ -432,12 +553,12 @@ function renderDetail() {
   renderLangPicker();
   renderDetailFavButton();
 
-  // Badges
   el.detailBadges.innerHTML = "";
   const typeBadge = document.createElement("span");
-  typeBadge.className = "badge";
+  typeBadge.className = `badge type-${entry.tipo}`;
   typeBadge.textContent = TYPE_LABELS[entry.tipo] || entry.tipo;
   el.detailBadges.appendChild(typeBadge);
+
   if (entry.derechos.nivel_verificacion) {
     const vb = document.createElement("span");
     vb.className = `badge verif-${entry.derechos.nivel_verificacion}`;
@@ -445,10 +566,11 @@ function renderDetail() {
       VERIFICATION_LABELS[entry.derechos.nivel_verificacion] || entry.derechos.nivel_verificacion;
     el.detailBadges.appendChild(vb);
   }
+
   for (const cat of entry.categorias) {
     const b = document.createElement("span");
     b.className = "badge neutral";
-    b.textContent = cat;
+    b.textContent = formatCategory(cat);
     el.detailBadges.appendChild(b);
   }
 
@@ -457,6 +579,8 @@ function renderDetail() {
   el.detailSubtitle.textContent = es?.subtitulo || entry.metadatos_liturgicos?.santo_o_advocacion || "";
 
   const langs = getActiveLangs();
+  el.comparatorBody.classList.toggle("single-col", langs.length === 1);
+
   const titlesByLang = {};
   for (const l of langs) {
     titlesByLang[l] = entry.traducciones[l]?.titulo || "";
@@ -526,7 +650,6 @@ function renderDetail() {
     el.comparatorBody.appendChild(renderParallelBlock(langs, byLang, true, titlesByLang));
   }
 
-  // Derechos y recursos
   el.detailVerification.textContent =
     VERIFICATION_LABELS[entry.derechos.nivel_verificacion] || entry.derechos.nivel_verificacion;
   if (entry.derechos.imprimatur) {
@@ -592,8 +715,13 @@ el.verificationFilter.addEventListener("change", (e) => {
   renderCatalog();
 });
 
-el.categoryFilter.addEventListener("change", (e) => {
-  state.activeCategory = e.target.value;
+el.seasonFilter.addEventListener("change", (e) => {
+  state.activeSeason = e.target.value;
+  renderCatalog();
+});
+
+el.sortSelect.addEventListener("change", (e) => {
+  state.sortBy = e.target.value;
   renderCatalog();
 });
 
@@ -601,15 +729,20 @@ el.clearFiltersBtn.addEventListener("click", () => {
   state.activeType = "todos";
   state.activeVerification = "todas";
   state.activeCategory = "todas";
+  state.activeSeason = "todos";
   state.search = "";
   el.searchInput.value = "";
   el.verificationFilter.value = "todas";
-  el.categoryFilter.value = "todas";
+  el.seasonFilter.value = "todos";
   document.querySelectorAll(".filter-pill").forEach((b) => {
     b.classList.toggle("active", b.dataset.type === "todos");
   });
+  renderCategoryChips();
   renderCatalog();
 });
+
+el.viewGridBtn.addEventListener("click", () => applyViewMode("grid"));
+el.viewListBtn.addEventListener("click", () => applyViewMode("list"));
 
 window.addEventListener("hashchange", syncFromHash);
 
@@ -684,9 +817,9 @@ el.fontInc.addEventListener("click", () => {
   document.documentElement.style.setProperty("--reader-size", `${state.fontScale}rem`);
 });
 
-// Init
 async function init() {
   initTheme();
+  applyViewMode(state.viewMode);
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
   }
@@ -694,7 +827,7 @@ async function init() {
   const data = await res.json();
   state.catalog = data.items || [];
   updateCounts();
-  populateCategories();
+  renderCategoryChips();
   renderCatalog();
   syncFromHash();
 }

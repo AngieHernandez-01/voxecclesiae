@@ -24,10 +24,15 @@
         </button>
 
         <div class="header-actions">
-          <a class="pill-link" href="./editor.html">+ Crear entrada</a>
           <a class="pill-link" href="./api/v1/catalogo.json" target="_blank" rel="noopener">API JSON</a>
           <a class="pill-link" href="./vox-ecclesiae.db" download>SQLite</a>
-          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar modo claro u oscuro" title="Modo claro / oscuro">
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            type="button"
+            aria-label="Cambiar modo claro u oscuro"
+            title="Modo claro / oscuro"
+          >
             <span id="theme-icon" aria-hidden="true">☾</span>
           </button>
         </div>
@@ -38,29 +43,45 @@
       <!-- Vista Catálogo / Buscador -->
       <section id="catalog-view" aria-label="Catálogo y buscador">
         <div class="hero">
+          <p class="hero-kicker">Archivo católico abierto · Solo lectura verificada</p>
           <h1>Un solo lugar para orar y aprender</h1>
-          <p>
-            Archivo católico abierto y sin fines de lucro con oraciones, cánticos tradicionales y novenas fijas
-            alineadas en <strong>Latín</strong>, <strong>Español</strong> e <strong>Inglés</strong>.
+          <p class="hero-desc">
+            Oraciones, cánticos tradicionales y novenas fijas alineadas en
+            <strong>Latín</strong>, <strong>Español</strong> e <strong>Inglés</strong>, con fuente oficial y
+            derechos transparentes.
           </p>
+        </div>
 
+        <div class="filter-panel">
           <div class="search-box">
             <span class="search-icon" aria-hidden="true">⌕</span>
             <input
               id="search-input"
               type="search"
-              placeholder="Buscar por título, palabra, santo o categoría (ej. Ave Maria, Tantum Ergo, Espíritu Santo)..."
+              placeholder="Buscar por título, palabra, santo o tema (ej. Ave Maria, Tantum Ergo, Espíritu Santo)..."
               autocomplete="off"
             />
           </div>
 
           <div class="filter-row" role="tablist" aria-label="Filtrar por tipo">
-            <button class="filter-pill active" data-type="todos" type="button">Todos <span class="count" id="count-todos">0</span></button>
-            <button class="filter-pill" data-type="oracion" type="button">Oraciones <span class="count" id="count-oracion">0</span></button>
-            <button class="filter-pill" data-type="cantico" type="button">Cánticos <span class="count" id="count-cantico">0</span></button>
-            <button class="filter-pill" data-type="novena" type="button">Novenas <span class="count" id="count-novena">0</span></button>
-            <button class="filter-pill" data-type="favoritos" type="button">★ Favoritos <span class="count" id="count-favoritos">0</span></button>
+            <button class="filter-pill active" data-type="todos" type="button">
+              Todos <span class="count" id="count-todos">0</span>
+            </button>
+            <button class="filter-pill" data-type="oracion" type="button">
+              Oraciones <span class="count" id="count-oracion">0</span>
+            </button>
+            <button class="filter-pill" data-type="cantico" type="button">
+              Cánticos <span class="count" id="count-cantico">0</span>
+            </button>
+            <button class="filter-pill" data-type="novena" type="button">
+              Novenas <span class="count" id="count-novena">0</span>
+            </button>
+            <button class="filter-pill" data-type="favoritos" type="button">
+              ★ Favoritos <span class="count" id="count-favoritos">0</span>
+            </button>
           </div>
+
+          <div class="topic-rail" id="category-chips" aria-label="Filtrar por tema"></div>
 
           <div class="advanced-filters">
             <label class="select-wrap">
@@ -75,9 +96,25 @@
             </label>
 
             <label class="select-wrap">
-              <span>Categoría</span>
-              <select id="category-filter">
-                <option value="todas">Todas las categorías</option>
+              <span>Tiempo litúrgico</span>
+              <select id="season-filter">
+                <option value="todos">Todos los tiempos</option>
+                <option value="todo-el-ano">Todo el año</option>
+                <option value="adviento">Adviento</option>
+                <option value="navidad">Navidad</option>
+                <option value="cuaresma">Cuaresma</option>
+                <option value="semana-santa">Semana Santa</option>
+                <option value="pascua">Pascua</option>
+                <option value="ordinario">Tiempo Ordinario</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span>Ordenar</span>
+              <select id="sort-select">
+                <option value="az">Alfabético (A–Z)</option>
+                <option value="tipo">Por tipo</option>
+                <option value="verificacion">Oficiales primero</option>
               </select>
             </label>
 
@@ -85,10 +122,17 @@
           </div>
         </div>
 
-        <div id="results-meta" class="results-meta"></div>
+        <div class="results-bar">
+          <div id="results-meta" class="results-meta"></div>
+          <div class="view-toggle" role="group" aria-label="Modo de visualización">
+            <button id="view-grid-btn" class="view-btn active" type="button" title="Vista en tarjetas">▦ Tarjetas</button>
+            <button id="view-list-btn" class="view-btn" type="button" title="Vista en lista compacta">☰ Lista</button>
+          </div>
+        </div>
+
         <div id="cards-grid" class="cards-grid"></div>
         <div id="empty-state" class="empty-state hidden">
-          No se encontraron resultados para tu búsqueda. Prueba con otra palabra o cambia el filtro.
+          No se encontraron resultados con estos filtros. Prueba con otra palabra o limpia los filtros.
         </div>
       </section>
 
@@ -117,7 +161,13 @@
           <header class="reader-header">
             <div class="reader-header-top">
               <div class="reader-badges" id="detail-badges"></div>
-              <button id="detail-fav-btn" class="fav-btn" type="button" aria-label="Guardar en favoritos" title="Guardar en favoritos">
+              <button
+                id="detail-fav-btn"
+                class="fav-btn"
+                type="button"
+                aria-label="Guardar en favoritos"
+                title="Guardar en favoritos"
+              >
                 ☆ Favorito
               </button>
             </div>
@@ -140,7 +190,9 @@
           <footer class="reader-footer">
             <div class="rights-box">
               <div><strong>Verificación:</strong> <span id="detail-verification"></span></div>
-              <div id="detail-imprimatur-wrap" class="hidden"><strong>Imprimatur:</strong> <span id="detail-imprimatur"></span></div>
+              <div id="detail-imprimatur-wrap" class="hidden">
+                <strong>Imprimatur:</strong> <span id="detail-imprimatur"></span>
+              </div>
               <div><strong>Fuente:</strong> <span id="detail-source"></span></div>
               <div><strong>Derechos:</strong> <span id="detail-license"></span></div>
               <div id="detail-notes-wrap" class="hidden"><strong>Nota:</strong> <span id="detail-notes"></span></div>
@@ -149,7 +201,9 @@
             <div class="footer-actions">
               <button id="copy-btn" class="action-btn" type="button">Copiar texto</button>
               <button id="print-btn" class="action-btn secondary" type="button">Imprimir / PDF</button>
-              <a id="partitura-link" class="action-btn hidden" href="#" target="_blank" rel="noopener">Ver partitura (GregoBase)</a>
+              <a id="partitura-link" class="action-btn hidden" href="#" target="_blank" rel="noopener">
+                Ver partitura (GregoBase)
+              </a>
               <a id="json-link" class="action-btn secondary" href="#" target="_blank" rel="noopener">Ver JSON API</a>
             </div>
           </footer>
@@ -161,7 +215,7 @@
       <div class="container footer-inner">
         <p>
           <strong>Vox Ecclesiae</strong> — Iniciativa laica católica, abierta y sin fines de lucro.
-          Datos verificados con fuente y licencia explícita.
+          Textos verificados con fuente y licencia explícita.
         </p>
         <p class="footer-sub">API estática v1 · Base SQLite portable · Funciona sin conexión (PWA)</p>
       </div>

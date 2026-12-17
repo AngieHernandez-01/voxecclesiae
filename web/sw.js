@@ -1,13 +1,5 @@
-const CACHE_NAME = "vox-ecclesiae-v5";
-const PRECACHE = [
-  "./",
-  "./index.html",
-  "./editor.html",
-  "./styles.css",
-  "./app.js",
-  "./editor.js",
-  "./api/v1/catalogo.json",
-];
+const CACHE_NAME = "vox-ecclesiae-v6";
+const PRECACHE = ["./", "./index.html", "./styles.css", "./app.js", "./api/v1/catalogo.json"];
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
