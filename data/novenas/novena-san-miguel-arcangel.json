@@ -9,7 +9,7 @@
     "santo_o_advocacion": "San Miguel Arcángel"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional a San Miguel Arcángel (29 de septiembre) — Invocación 'Quis ut Deus' y colecta litúrgica",
     "notas": "Incluye la colecta tradicional de la fiesta de los Santos Arcángeles (29 de septiembre). Los 9 días contemplan los nueve coros angélicos y la protección espiritual, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
@@ -93,6 +93,7 @@
     },
     "es-419": {
       "titulo": "Novena a San Miguel Arcángel",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 29 de septiembre",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -164,11 +165,12 @@
         }
       ],
       "oracion_final": [
-        "Oremos. Oh Dios, que con orden admirable distribuyes los ministerios de los ángeles y de los hombres, concédenos benignamente que nuestra vida en la tierra sea protegida por aquellos que te sirven sin cesar en el cielo. Por Jesucristo nuestro Señor. Amén."
+        "Oremos. Oh Dios, que con orden admirable distribuyes los ministerios de los ángeles y de los hombres, concédenos propicio que nuestra vida en la tierra sea protegida por aquellos que en el cielo te asisten siempre sirviéndote. Por Cristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Saint Michael the Archangel",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Feast of September 29",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -240,7 +242,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. O God, who dispose in marvelous order ministries both angelic and human, graciously grant that our life on earth may be defended by those who watch over us as they minister perpetually to you in heaven. Through Christ our Lord. Amen."
+        "Let us pray. O God, who in a wonderful order dost dispense the ministries of angels and of men, mercifully grant that our life on earth may be defended by those who ever stand before thee ministering in heaven. Through Christ our Lord. Amen."
       ]
     }
   }

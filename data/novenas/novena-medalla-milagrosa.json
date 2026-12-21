@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Nuestra Señora de la Medalla Milagrosa"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional de Nuestra Señora de la Medalla Milagrosa (27 de noviembre, apariciones a Santa Catalina Labouré en 1830)",
     "notas": "Incluye la jaculatoria oficial revelada en 1830 ('Oh María, sin pecado concebida...'). Los 9 días siguen el recorrido clásico de las apariciones y simbolismo de la Medalla, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
@@ -41,7 +41,7 @@
           "dia": 3,
           "titulo": "Dies III — Signum Numismatis",
           "oracion": [
-            "Virgo potens, fac ut Numísma tuum sit nobis signum fidei, protectiónis et fidélitatis erga Christum."
+            "Virgo potens, fac ut Numísma tuum sit nobis signum fidei, protectiónis et fidelitátis erga Christum."
           ]
         },
         {
@@ -89,11 +89,12 @@
       ],
       "oracion_final": [
         "O María, sine labe concépta, ora pro nobis qui confúgimus ad te. (Ter)",
-        "Orémus. Dómine Iesu Christe, qui Beatíssimam Vírginem Maríam Matrem tuam ab orígine immaculátam innumeris miráculis claram esse voluísti, concéde ut eius semper patrocínium implorántes, gáudia consequámur aetérna. Qui vivis et regnas in saécula saeculórum. Amen."
+        "Orémus. Dómine Iesu Christe, qui Beatíssimam Vírginem Maríam Matrem tuam ab orígine immaculátam innúmeris miráculis claréscere voluísti: concéde, ut, eiúsdem patrocínium semper implorántes, gáudia consequámur aetérna. Qui vivis et regnas in saécula saeculórum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena a la Virgen de la Medalla Milagrosa",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 27 de noviembre",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -166,11 +167,12 @@
       ],
       "oracion_final": [
         "Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti. (Tres veces)",
-        "Oremos. Señor Jesucristo, que quisiste glorificar con innumerables milagros a tu Madre la Santísima Virgen María, concebida sin mancha desde el primer instante, concédenos que, implorando siempre su protección, alcancemos los gozos eternos. Tú que vives y reinas por los siglos de los siglos. Amén."
+        "Oremos. Señor Jesucristo, que quisiste que la bienaventurada Virgen María, tu Madre, inmaculada desde su origen, resplandeciera por innumerables milagros, concédenos que, implorando siempre su protección, alcancemos los gozos eternos. Tú que vives y reinas por los siglos de los siglos. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Our Lady of the Miraculous Medal",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción inglesa tradicional (dominio público)",
       "subtitulo": "Preparation for the Feast of November 27",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -243,7 +245,7 @@
       ],
       "oracion_final": [
         "O Mary, conceived without sin, pray for us who have recourse to thee. (Three times)",
-        "Let us pray. O Lord Jesus Christ, who have vouchsafed to glorify by numberless miracles the Blessed Virgin Mary, your Mother, immaculate from the first moment of her conception, grant that all who devoutly implore her protection on earth may eternally enjoy your presence in heaven. Who live and reign forever and ever. Amen."
+        "Let us pray. O Lord Jesus Christ, who hast vouchsafed to glorify by numberless miracles the Blessed Virgin Mary, thy Mother, immaculate from the first moment of her conception, grant that all who devoutly implore her protection on earth may eternally enjoy thy presence in heaven. Who livest and reignest world without end. Amen."
       ]
     }
   }

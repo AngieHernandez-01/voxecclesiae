@@ -9,7 +9,7 @@
     "santo_o_advocacion": "San Judas Tadeo, Apóstol"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional a San Judas Tadeo Apóstol (28 de octubre, fiesta de los Santos Simón y Judas)",
     "notas": "Novena devocional en honor a San Judas Tadeo, patrono de las causas difíciles. Marcada como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
@@ -27,7 +27,7 @@
           "dia": 1,
           "titulo": "Dies I — Vocatio ad Apostolatum",
           "oracion": [
-            "Sancte Iuda Thaddaée, qui vocem Christi secútus es, impetra nobis fidélitatem in vocatióne nostra christiána."
+            "Sancte Iuda Thaddaée, qui vocem Christi secútus es, impetra nobis fidelitátem in vocatióne nostra christiána."
           ]
         },
         {
@@ -41,7 +41,7 @@
           "dia": 3,
           "titulo": "Dies III — Spes in Rebus Difficilibus",
           "oracion": [
-            "Sancte Iuda, patróne causárum difficílium, confirma spem nostram quando víae humánae clausae vidéntur."
+            "Sancte Iuda, patróne causárum difficílium, confirma spem nostram quando viae humánae clausae vidéntur."
           ]
         },
         {
@@ -55,7 +55,7 @@
           "dia": 5,
           "titulo": "Dies V — Caritatis Operatio",
           "oracion": [
-            "Sancte Iuda, misericórdiae praeco, doce nos fratribus afflíctis et paupréribus corde generóso subveníre."
+            "Sancte Iuda, misericórdiae praeco, doce nos fratribus afflíctis et paupéribus corde generóso subveníre."
           ]
         },
         {
@@ -88,11 +88,12 @@
         }
       ],
       "oracion_final": [
-        "Orémus. Deus, qui nos per beátos Apóstolos tuos Simónem et Iudam ad agnitiónem tui nóminis perveníre tribuísti, da nobis eórum glóriam sempitérnam et proficiéndo celebráre, et celebrándo profícere. Per Christum Dóminum nostrum. Amen."
+        "Orémus. Deus, qui nos per beátos Apóstolos tuos Simónem et Iudam ad agnitiónem tui nóminis veníre tribuísti, da nobis eórum glóriam sempitérnam et proficiéndo celebráre, et celebrándo profícere. Per Christum Dóminum nostrum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena a San Judas Tadeo",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 28 de octubre",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -164,11 +165,12 @@
         }
       ],
       "oracion_final": [
-        "Oremos. Oh Dios, que por medio de tus santos Apóstoles Simón y Judas nos hiciste llegar al conocimiento de tu nombre, concédenos celebrar su gloria eterna progresando en la fe, y progresar en la fe al celebrarla. Por Jesucristo nuestro Señor. Amén."
+        "Oremos. Oh Dios, que por tus bienaventurados apóstoles Simón y Judas nos concediste llegar al conocimiento de tu nombre, concédenos celebrar su gloria eterna progresando en la virtud, y progresar en la virtud celebrándola. Por Cristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Saint Jude Thaddeus",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Feast of October 28",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -240,7 +242,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. O God, who by the blessed Apostles Simon and Jude have brought us to acknowledge your name, graciously grant that we may celebrate their eternal glory by growing in faith, and grow in faith by celebrating it. Through Christ our Lord. Amen."
+        "Let us pray. O God, who by thy blessed Apostles Simon and Jude hast granted us to come to the knowledge of thy name, grant us to celebrate their everlasting glory by advancing in virtue, and to advance in virtue by celebrating it. Through Christ our Lord. Amen."
       ]
     }
   }

@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Espíritu Santo (Pentecostés)"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Oración inicial y colecta final oficiales (Misal Romano / Enchiridion Indulgentiarum); días 1–9 en borrador devocional basado en los 7 dones",
     "notas": "Las oraciones inicial y final son textos litúrgicos oficiales. Los textos breves de los días 1 al 9 están marcados como borrador hasta cotejarse palabra por palabra con una edición histórica impresa con Imprimatur."
@@ -93,6 +93,7 @@
     },
     "es-419": {
       "titulo": "Novena al Espíritu Santo",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la solemnidad de Pentecostés",
       "oracion_inicial": [
         "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor.",
@@ -164,11 +165,12 @@
         }
       ],
       "oracion_final": [
-        "Oremos. Oh Dios, que instruiste los corazones de tus fieles con la luz del Espíritu Santo, concédenos que, animados y guiados por este mismo Espíritu, aprendamos a obrar rectamente y gocemos siempre de su divino consuelo. Por Jesucristo nuestro Señor. Amén."
+        "Oremos. Oh Dios, que instruiste los corazones de los fieles con la luz del Espíritu Santo, concédenos, por el mismo Espíritu, saborear el bien y gozar siempre de su consuelo. Por Cristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to the Holy Spirit",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Solemnity of Pentecost",
       "oracion_inicial": [
         "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love.",
@@ -240,7 +242,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. O God, who by the light of the Holy Spirit did instruct the hearts of the faithful, grant that by the same Holy Spirit we may be truly wise and ever enjoy his consolations. Through Christ our Lord. Amen."
+        "Let us pray. O God, who didst instruct the hearts of the faithful by the light of the Holy Spirit, grant us by the same Spirit to relish what is right and ever to rejoice in his consolation. Through Christ our Lord. Amen."
       ]
     }
   }

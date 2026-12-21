@@ -9,7 +9,7 @@
     "santo_o_advocacion": "San Antonio de Padua, Presbítero y Doctor de la Iglesia"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional franciscana a San Antonio de Padua (13 de junio) y colecta litúrgica",
     "notas": "Incluye la colecta tradicional de la memoria de San Antonio de Padua (13 de junio). Los 9 días siguen el esquema clásico de sus virtudes, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
@@ -88,11 +88,12 @@
         }
       ],
       "oracion_final": [
-        "Orémus. Omnípotens sempitérne Deus, qui beátum Antónium praedicatórem insígnem et intercessórem in necessitátibus pópulo tuo tribuísti, praesta, quaésumus, ut, eius auxílio, vitae christiánae documenta sectémur et in ómnibus advérsis tuae protectiónis praesídium sentiámus. Per Christum Dóminum nostrum. Amen."
+        "Orémus. Ecclésiam tuam, Deus, beáti Antónii Confessóris tui atque Doctóris sollémnitas votíva laetíficet: ut spirituálibus semper muniátur auxíliis, et gáudiis pérfrui mereátur aetérnis. Per Christum Dóminum nostrum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena a San Antonio de Padua",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 13 de junio",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -164,11 +165,12 @@
         }
       ],
       "oracion_final": [
-        "Oremos. Dios todopoderoso y eterno, que diste a tu pueblo en san Antonio de Padua un insigne predicador y un intercesor en las necesidades, concédenos que, con su ayuda, sigamos las enseñanzas de la vida cristiana y sintamos en toda adversidad el auxilio de tu protección. Por Jesucristo nuestro Señor. Amén."
+        "Oremos. Oh Dios, que la solemnidad votiva del bienaventurado Antonio, tu confesor y doctor, alegre a tu Iglesia, para que esté siempre fortalecida con auxilios espirituales y merezca gozar de las alegrías eternas. Por Cristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Saint Anthony of Padua",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Feast of June 13",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -240,7 +242,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. Almighty ever-living God, who gave Saint Anthony of Padua to your people as an outstanding preacher and an intercessor in their need, grant that, with his assistance, we may follow the teachings of the Christian life and know your help in every trial. Through Christ our Lord. Amen."
+        "Let us pray. May the votive solemnity of blessed Anthony, thy Confessor and Doctor, gladden thy Church, O God, that she may ever be fortified with spiritual help and be worthy to enjoy everlasting joys. Through Christ our Lord. Amen."
       ]
     }
   }

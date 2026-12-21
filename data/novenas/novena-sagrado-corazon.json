@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Sacratísimo Corazón de Jesús"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional al Sagrado Corazón de Jesús (invocación tradicional y colecta de la Solemnidad)",
     "notas": "Incluye la jaculatoria tradicional indulgenciada ('Cor Iesu sacratissimum, miserere nobis'). Los 9 días siguen el esquema tradicional de consagración y reparación, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
@@ -89,11 +89,12 @@
       ],
       "oracion_final": [
         "V. Iesu mitis et húmilis corde.\nR. Fac cor nostrum secúndum cor tuum.",
-        "Orémus. Deus, qui in Corde Fílii tui, nostris vulneráto peccátis, infinítos dilectiónis thesáuros misericórditer largíri dignáris, concéde ut, illi devótum pietátis nostrae praestántes obséquium, dignae quoque satisfactiónis exhibeámus offícium. Per eúndem Christum Dóminum nostrum. Amen."
+        "Orémus. Deus, qui nobis in Corde Fílii tui, nostris vulneráto peccátis, infinítos dilectiónis thesáuros misericórditer largíri dignáris, concéde, quaésumus, ut, illi devótum pietátis nostrae praestántes obséquium, dignae quoque satisfactiónis exhibeámus offícium. Per eúndem Christum Dóminum nostrum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena al Sagrado Corazón de Jesús",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la solemnidad del Sagrado Corazón de Jesús",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -166,11 +167,12 @@
       ],
       "oracion_final": [
         "V. Jesús, manso y humilde de corazón.\nR. Haz nuestro corazón semejante al tuyo.",
-        "Oremos. Oh Dios, que en el Corazón de tu Hijo, herido por nuestros pecados, te dignas prodigarnos los infinitos tesoros de tu amor, concédenos que, al rendirle el homenaje de nuestra piedad, le ofrezcamos también una digna reparación. Por el mismo Jesucristo nuestro Señor. Amén."
+        "Oremos. Oh Dios, que en el Corazón de tu Hijo, herido por nuestros pecados, te dignas misericordiosamente concedernos los tesoros infinitos de tu amor, te rogamos que, al tributarle el devoto homenaje de nuestra piedad, le ofrezcamos también una digna satisfacción. Por el mismo Cristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to the Most Sacred Heart of Jesus",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Solemnity of the Most Sacred Heart of Jesus",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -243,7 +245,7 @@
       ],
       "oracion_final": [
         "V. Jesus, meek and humble of heart.\nR. Make our hearts like unto thine.",
-        "Let us pray. O God, who in the Heart of your Son, wounded by our sins, mercifully bestow upon us the infinite treasures of your love, grant that as we pay him the homage of our devotion, we may also offer him worthy reparation. Through the same Christ our Lord. Amen."
+        "Let us pray. O God, who in the Heart of thy Son, wounded by our sins, dost mercifully vouchsafe to bestow upon us the infinite treasures of thy love, grant, we beseech thee, that as we render him the devout homage of our piety, we may also offer him worthy satisfaction. Through the same Christ our Lord. Amen."
       ]
     }
   }

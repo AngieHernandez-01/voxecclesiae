@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Inmaculada Concepción de la Santísima Virgen María"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición litúrgica y devocional de la Solemnidad de la Inmaculada Concepción (8 de diciembre) — Colecta del Misal Romano",
     "notas": "Incluye el versículo tradicional ('Tota pulchra es, Maria') y la colecta litúrgica oficial de la Solemnidad del 8 de diciembre. Los 9 días siguen el esquema clásico de preparación, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
@@ -94,6 +94,7 @@
     },
     "es-419": {
       "titulo": "Novena a la Inmaculada Concepción",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la solemnidad del 8 de diciembre",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -166,11 +167,12 @@
       ],
       "oracion_final": [
         "V. En tu concepción, Virgen, fuiste inmaculada.\nR. Ruega por nosotros al Padre, cuyo Hijo diste a luz.",
-        "Oremos. Oh Dios, que por la Inmaculada Concepción de la Virgen preparaste una morada digna para tu Hijo y, en previsión de la muerte de tu Hijo, la preservaste de todo pecado, concédenos que, por su intercesión, lleguemos también nosotros limpios a tu presencia. Por el mismo Jesucristo nuestro Señor. Amén."
+        "Oremos. Oh Dios, que por la Inmaculada Concepción de la Virgen preparaste a tu Hijo una digna morada, te rogamos que, así como en previsión de la muerte de ese mismo Hijo la preservaste de toda mancha, nos concedas también a nosotros, purificados por su intercesión, llegar hasta ti. Por el mismo Cristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to the Immaculate Conception",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Solemnity of December 8",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -243,7 +245,7 @@
       ],
       "oracion_final": [
         "V. In your conception, O Virgin, you were immaculate.\nR. Pray for us to the Father, whose Son you brought forth.",
-        "Let us pray. O God, who by the Immaculate Conception of the Blessed Virgin prepared a worthy dwelling for your Son, grant, we pray, that as you preserved her from every stain by virtue of the Death of your Son, which you foresaw, so through her intercession we too may be cleansed and admitted to your presence. Through the same Christ our Lord. Amen."
+        "Let us pray. O God, who by the Immaculate Conception of the Virgin didst prepare a worthy dwelling for thy Son, we beseech thee that, as by the foreseen death of this same Son thou didst preserve her from all stain, so thou wouldst grant us also, made pure by her intercession, to come unto thee. Through the same Christ our Lord. Amen."
       ]
     }
   }

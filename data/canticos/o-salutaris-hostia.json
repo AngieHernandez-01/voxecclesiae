@@ -11,7 +11,7 @@
     "licencia": "dominio-publico",
     "nivel_verificacion": "traduccion-tradicional",
     "fuente": "Verbum Supernum Prodiens (Santo Tomás de Aquino, s. XIII) — Liber Usualis",
-    "notas": "Latín oficial de la Iglesia. Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción tradicional católica al español."
+    "notas": "Latín oficial de la Iglesia. Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción literal al español hecha para Vox Ecclesiae (CC0)."
   },
   "recursos": {
     "partitura_url": "https://gregobase.selapa.net/chant.php?id=2277"
@@ -27,14 +27,16 @@
     },
     "es-419": {
       "titulo": "Oh Hostia Salvadora",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Himno para la Exposición del Santísimo",
       "texto": [
-        "Oh Hostia salvadora,\nque abres la puerta del cielo:\nnos oprimen las luchas enemigas;\ndanos fuerza, tráenos auxilio.",
-        "Al Señor uno y trino\nsea dada gloria sempiterna;\nque Él nos conceda vida sin fin\nen la patria celestial. Amén."
+        "Oh Hostia saludable,\nque abres la puerta del cielo:\nnos acosan guerras enemigas,\ndanos fuerza, préstanos auxilio.",
+        "Al Señor uno y trino\nsea la gloria eterna,\nque nos dé la vida sin término\nen la patria. Amén."
       ]
     },
     "en": {
       "titulo": "O Saving Victim",
+      "fuente_traduccion": "Traducción de Edward Caswall (Lyra Catholica, 1849), dominio público",
       "subtitulo": "Hymn for Exposition of the Blessed Sacrament",
       "texto": [
         "O saving Victim, opening wide\nthe gate of heaven to man below:\nour foes press on from every side;\nthine aid supply, thy strength bestow.",

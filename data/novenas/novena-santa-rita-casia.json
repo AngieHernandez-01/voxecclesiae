@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Santa Rita de Casia"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional agustiniana a Santa Rita de Casia (22 de mayo) y colecta litúrgica",
     "notas": "Incluye la colecta tradicional de la memoria de Santa Rita de Casia (22 de mayo). Los 9 días siguen el recorrido clásico de su vida y virtudes, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
@@ -27,7 +27,7 @@
           "dia": 1,
           "titulo": "Dies I — Oboedientia in Familia",
           "oracion": [
-            "Sancta Rita, fília oboédiens, impetra nobis pacem et concordiam in famílias nostras."
+            "Sancta Rita, fília oboédiens, impetra nobis pacem et concordiam in famíliis nostris."
           ]
         },
         {
@@ -55,7 +55,7 @@
           "dia": 5,
           "titulo": "Dies V — Perseverantia in Vocatione",
           "oracion": [
-            "Sancta Rita, quae claustrum mirabíliter intrásti, firma nos in fidélitate erga vocatiónem nostram."
+            "Sancta Rita, quae claustrum mirabíliter intrásti, firma nos in fidelitáte erga vocatiónem nostram."
           ]
         },
         {
@@ -88,11 +88,12 @@
         }
       ],
       "oracion_final": [
-        "Orémus. Da nobis, quaésumus, Dómine, sapiéntiam et fortitúdinem Crucis, quibus sanctam Ritam ita imbuísti, ut inimícos dilígere et in córpore suo passiónis Fílii tui stigmata portare mererétur. Per eúndem Christum Dóminum nostrum. Amen."
+        "Orémus. Deus, qui sanctae Ritae tantam grátiam conférre dignátus es, ut inimícos dilígeret, et in corde ac fronte caritátis et passiónis tuae signa portáret: da nobis, quaésumus, eius intercessióne et méritis, inimícis nostris sic párcere, et passiónis tuae dolóres contemplári, ut promíssa mítibus ac lugéntibus praémia consequámur. Qui vivis et regnas in saécula saeculórum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena a Santa Rita de Casia",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 22 de mayo",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -164,11 +165,12 @@
         }
       ],
       "oracion_final": [
-        "Oremos. Concédenos, Señor, la sabiduría y la fortaleza de la Cruz con que llenaste a santa Rita, para que, amando a nuestros enemigos y participando en los sufrimientos de Cristo, merezcamos llegar a su gloria. Por el mismo Jesucristo nuestro Señor. Amén."
+        "Oremos. Oh Dios, que te dignaste conceder a santa Rita tanta gracia que amó a sus enemigos y llevó en su corazón y en su frente las señales de tu caridad y de tu Pasión, concédenos, por su intercesión y sus méritos, perdonar de tal modo a nuestros enemigos y contemplar los dolores de tu Pasión, que alcancemos los premios prometidos a los mansos y a los que lloran. Tú que vives y reinas por los siglos de los siglos. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Saint Rita of Cascia",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Feast of May 22",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -240,7 +242,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. Bestow on us, we pray, O Lord, the wisdom and strength of the Cross, with which you were pleased to endow Saint Rita, so that, suffering in every tribulation with Christ, we may participate more deeply in his Paschal Mystery. Through the same Christ our Lord. Amen."
+        "Let us pray. O God, who didst vouchsafe to bestow such grace upon Saint Rita that she loved her enemies and bore in her heart and on her brow the marks of thy charity and Passion, grant us, we beseech thee, through her intercession and merits, so to spare our enemies and to contemplate the sorrows of thy Passion, that we may obtain the rewards promised to the meek and to those who mourn. Who livest and reignest world without end. Amen."
       ]
     }
   }

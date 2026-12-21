@@ -9,7 +9,7 @@
     "santo_o_advocacion": "San Benito Abad"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición benedictina a San Benito Abad (11 de julio) — Lema 'Ora et Labora' e inscripción de la Medalla de San Benito",
     "notas": "Incluye la inscripción tradicional de la Cruz de San Benito ('Crux Sacra Sit Mihi Lux') y la colecta de la fiesta del 11 de julio. Los 9 días siguen los pilares de la Regla de San Benito, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
@@ -88,11 +88,12 @@
         }
       ],
       "oracion_final": [
-        "Orémus. Deus, qui beatíssimum Benedíctum abbátem praeclárum in schola tui servítii magistrum effecísti, concéde ut, nihil amóri tuo praeponéntes, in vía mandatórum tuórum dilatáto corde currámus. Per Christum Dóminum nostrum. Amen."
+        "Orémus. Intercéssio nos, quaésumus, Dómine, beáti Benedícti Abbátis comméndet: ut, quod nostris méritis non valémus, eius patrocínio assequámur. Per Christum Dóminum nostrum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena a San Benito Abad",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 11 de julio",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -164,11 +165,12 @@
         }
       ],
       "oracion_final": [
-        "Oremos. Oh Dios, que hiciste de san Benito abad un insigne maestro en la escuela de tu servicio, concédenos que, no anteponiendo nada a tu amor, corramos con el corazón ensanchado por el camino de tus mandamientos. Por Jesucristo nuestro Señor. Amén."
+        "Oremos. Te rogamos, Señor, que nos recomiende ante ti la intercesión del bienaventurado abad Benito, para que alcancemos por su patrocinio lo que no podemos por nuestros méritos. Por Cristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Saint Benedict the Abbot",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Feast of July 11",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -240,7 +242,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. O God, who made the Abbot Saint Benedict an outstanding master in the school of divine service, grant, we pray, that, putting nothing before love of you, we may hasten with a loving heart in the way of your commands. Through Christ our Lord. Amen."
+        "Let us pray. May the intercession of blessed Benedict the Abbot commend us to thee, we beseech thee, O Lord, that what we cannot obtain by our own merits we may gain through his patronage. Through Christ our Lord. Amen."
       ]
     }
   }

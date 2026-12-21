@@ -25,6 +25,7 @@
     },
     "es-419": {
       "titulo": "Ángel de Dios (Ángel de la Guarda)",
+      "fuente_traduccion": "Versión tradicional en español de uso común en la Iglesia (dominio público)",
       "texto": [
         "Ángel de Dios, que eres mi custodio,",
         "pues la bondad divina me ha encomendado a ti,",
@@ -33,6 +34,7 @@
     },
     "en": {
       "titulo": "Angel of God (Guardian Angel Prayer)",
+      "fuente_traduccion": "Traducción inglesa tradicional (dominio público)",
       "texto": [
         "Angel of God, my guardian dear,",
         "to whom God's love commits me here,",

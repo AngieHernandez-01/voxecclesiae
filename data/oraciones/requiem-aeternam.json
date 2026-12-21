@@ -24,6 +24,7 @@
     },
     "es-419": {
       "titulo": "Por los fieles difuntos (Descanso eterno)",
+      "fuente_traduccion": "Versión tradicional en español de uso común en la Iglesia (dominio público)",
       "texto": [
         "V. Dales, Señor, el descanso eterno.\nR. Y brille para ellos la luz perpetua.",
         "V. Descansen en paz.\nR. Amén."
@@ -31,6 +32,7 @@
     },
     "en": {
       "titulo": "Eternal Rest (For the Faithful Departed)",
+      "fuente_traduccion": "Traducción inglesa tradicional (dominio público)",
       "texto": [
         "V. Eternal rest grant unto them, O Lord.\nR. And let perpetual light shine upon them.",
         "V. May they rest in peace.\nR. Amen."

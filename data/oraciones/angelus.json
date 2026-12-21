@@ -4,7 +4,7 @@
   "tipo": "oracion",
   "categorias": ["mariana", "devocion-diaria", "encarnacion"],
   "metadatos_liturgicos": {
-    "tiempos": ["adviento", "navidad", "cuaresma", "ordinario"],
+    "tiempos": ["adviento", "navidad", "cuaresma", "semana-santa", "ordinario"],
     "santo_o_advocacion": "Santísima Virgen María"
   },
   "derechos": {
@@ -26,16 +26,18 @@
     },
     "es-419": {
       "titulo": "El Ángelus",
+      "fuente_traduccion": "Versión tradicional en español de uso común en la Iglesia (dominio público)",
       "texto": [
         "V. El Ángel del Señor anunció a María.\nR. Y concibió por obra del Espíritu Santo. (Avemaría...)",
         "V. He aquí la esclava del Señor.\nR. Hágase en mí según tu palabra. (Avemaría...)",
         "V. Y el Verbo se hizo carne.\nR. Y habitó entre nosotros. (Avemaría...)",
-        "V. Ruega por nosotros, Santa Madre de Dios.\nR. Para que seamos dignos de alcanzar las promesas de nuestro Señor Jesucristo.",
-        "Oremos. Te suplicamos, Señor, que derrames tu gracia en nuestras almas, para que los que, por el anuncio del Ángel, hemos conocido la encarnación de tu Hijo Jesucristo, por su pasión y su cruz seamos llevados a la gloria de su resurrección. Por el mismo Jesucristo nuestro Señor. Amén."
+        "V. Ruega por nosotros, Santa Madre de Dios.\nR. Para que seamos dignos de alcanzar las promesas de Jesucristo.",
+        "Oremos. Infunde, Señor, tu gracia en nuestras almas, para que los que, por el anuncio del Ángel, hemos conocido la encarnación de tu Hijo Jesucristo, por su pasión y su cruz seamos llevados a la gloria de su resurrección. Por el mismo Jesucristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "The Angelus",
+      "fuente_traduccion": "Traducción inglesa tradicional (dominio público)",
       "texto": [
         "V. The Angel of the Lord declared unto Mary.\nR. And she conceived of the Holy Spirit. (Hail Mary...)",
         "V. Behold the handmaid of the Lord.\nR. Be it done unto me according to thy word. (Hail Mary...)",

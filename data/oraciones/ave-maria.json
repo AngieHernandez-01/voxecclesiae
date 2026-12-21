@@ -24,6 +24,7 @@
     },
     "es-419": {
       "titulo": "Avemaría",
+      "fuente_traduccion": "Versión tradicional en español de uso común en la Iglesia (dominio público)",
       "texto": [
         "Dios te salve, María, llena eres de gracia, el Señor es contigo.",
         "Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús.",
@@ -32,6 +33,7 @@
     },
     "en": {
       "titulo": "Hail Mary",
+      "fuente_traduccion": "Traducción inglesa tradicional (dominio público)",
       "texto": [
         "Hail, Mary, full of grace, the Lord is with thee.",
         "Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus.",

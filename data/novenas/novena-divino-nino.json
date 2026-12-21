@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Divino Niño Jesús"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional católica a la Santa Infancia de Jesús (Divino Niño Jesús)",
     "notas": "Novena devocional en torno a los misterios de la infancia de Jesús (Encarnación, Belén, Nazaret). Marcada como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
@@ -27,7 +27,7 @@
           "dia": 1,
           "titulo": "Dies I — Mysterium Incarnationis",
           "oracion": [
-            "Divíne Puer Iesu, Verbum caro factum, doce nos adóráre amórem imménsum quo de caelo propter nos descendísti."
+            "Divíne Puer Iesu, Verbum caro factum, doce nos adoráre amórem imménsum quo de caelo propter nos descendísti."
           ]
         },
         {
@@ -94,6 +94,7 @@
     },
     "es-419": {
       "titulo": "Novena al Divino Niño Jesús",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0)",
       "subtitulo": "Devoción a la Santa Infancia de Jesús",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -171,6 +172,7 @@
     },
     "en": {
       "titulo": "Novena to the Divine Child Jesus",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0)",
       "subtitulo": "Devotion to the Holy Infancy of Jesus",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",

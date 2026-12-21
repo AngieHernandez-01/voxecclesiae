@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Santa Teresita del Niño Jesús, Virgen y Doctora de la Iglesia"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional carmelitana a Santa Teresita del Niño Jesús (1 de octubre) y colecta litúrgica",
     "notas": "Incluye la colecta tradicional de la memoria del 1 de octubre. Los 9 días recorren el 'caminito' de infancia espiritual de Santa Teresita, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
@@ -88,11 +88,12 @@
         }
       ],
       "oracion_final": [
-        "Orémus. Deus, qui regnum tuum humílibus et párvulis áperis, da nobis beátae Terésiae vírginis fidénter sémítam sequi, ut, eius intercessióne, glória tua sempitérna nobis revelétur. Per Christum Dóminum nostrum. Amen."
+        "Orémus. Dómine, qui dixísti: Nisi efficiámini sicut párvuli, non intrábitis in regnum caelórum: da nobis, quaésumus, ita sanctae Terésiae Vírginis in humilitáte et simplicitáte cordis vestígia sectári, ut praémia consequámur aetérna. Qui vivis et regnas in saécula saeculórum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena a Santa Teresita del Niño Jesús",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 1 de octubre",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -164,11 +165,12 @@
         }
       ],
       "oracion_final": [
-        "Oremos. Oh Dios, que abres tu reino a los humildes y pequeños, concédenos seguir confiadamente el camino de santa Teresa del Niño Jesús, para que, por su intercesión, se nos revele tu gloria eterna. Por Jesucristo nuestro Señor. Amén."
+        "Oremos. Señor, que dijiste: Si no se hacen como niños, no entrarán en el reino de los cielos, concédenos seguir de tal modo las huellas de santa Teresa, virgen, en la humildad y sencillez de corazón, que alcancemos los premios eternos. Tú que vives y reinas por los siglos de los siglos. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Saint Thérèse of the Child Jesus",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Feast of October 1",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -240,7 +242,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. O God, who open your kingdom to those who are humble and to little ones, lead us to follow trustingly in the little way of Saint Thérèse, so that through her intercession we may see your eternal glory revealed. Through Christ our Lord. Amen."
+        "Let us pray. O Lord, who hast said: Unless you become as little children, you shall not enter into the kingdom of heaven, grant us, we beseech thee, so to follow the footsteps of the holy virgin Teresa in humility and simplicity of heart, that we may obtain everlasting rewards. Who livest and reignest world without end. Amen."
       ]
     }
   }

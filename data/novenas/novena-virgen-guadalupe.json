@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Nuestra Señora de Guadalupe"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional de Nuestra Señora de Guadalupe (12 de diciembre, Patrona de América)",
     "notas": "Estructura de 9 días inspirada en el relato tradicional del Tepeyac (1531) y las palabras de la Virgen a San Juan Diego. Marcada como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
@@ -89,11 +89,12 @@
       ],
       "oracion_final": [
         "V. Non fecit táliter omni natióni.\nR. Et iudícia sua non manifestávit eis.",
-        "Orémus. Deus, Pater misericordiárum, qui pópulum tuum sub speciáli protectióne Beatíssimae Vírginis Maríae de Guadalupe constituísti, concéde nobis, eius intercessióne, in fide profícere et pacem ac iustítiam in mundo quaérere. Per Christum Dóminum nostrum. Amen."
+        "Orémus. Deus, qui sub beatíssimae Vírginis Maríae singulári patrocínio constitútos perpétuis benefíciis nos cumulári voluísti: praesta supplícibus tuis, ut, cuius hódie commemoratióne laetámur in terris, eius conspéctu perfruámur in caelis. Per Christum Dóminum nostrum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena a la Virgen de Guadalupe",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 12 de diciembre",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -166,11 +167,12 @@
       ],
       "oracion_final": [
         "V. No hizo cosa igual con ninguna otra nación.\nR. Ni les dio a conocer sus juicios.",
-        "Oremos. Oh Dios, Padre de misericordia, que pusiste a tu pueblo bajo la especial protección de la Santísima Virgen María de Guadalupe, concédenos, por su intercesión, crecer en la fe y buscar la paz y la justicia en el mundo. Por Jesucristo nuestro Señor. Amén."
+        "Oremos. Oh Dios, que quisiste colmarnos de continuos beneficios al ponernos bajo el singular patrocinio de la santísima Virgen María, concede a tus siervos que, alegrándonos hoy en la tierra con su memoria, gocemos de su presencia en el cielo. Por Cristo nuestro Señor. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Our Lady of Guadalupe",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Feast of December 12",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -243,7 +245,7 @@
       ],
       "oracion_final": [
         "V. He has not dealt thus with any other nation.\nR. Nor has he made known to them his ordinances.",
-        "Let us pray. O God, Father of mercies, who placed your people under the singular protection of the Most Blessed Virgin Mary of Guadalupe, grant that by her intercession we may grow in faith and seek peace and justice throughout the world. Through Christ our Lord. Amen."
+        "Let us pray. O God, who hast willed that we, placed under the singular patronage of the most blessed Virgin Mary, should be enriched with perpetual benefits, grant to thy suppliants that we who rejoice today in her commemoration on earth may enjoy the sight of her in heaven. Through Christ our Lord. Amen."
       ]
     }
   }

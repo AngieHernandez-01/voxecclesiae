@@ -9,7 +9,7 @@
     "santo_o_advocacion": "San José, Esposo de la Santísima Virgen María"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional católica (Solemnidad de San José, 19 de marzo) y oración tradicional 'Ad te, beate Ioseph' / Colecta tradicional",
     "notas": "Incluye invocaciones tradicionales de la Iglesia y la colecta litúrgica de San José. Los días 1–9 siguen el esquema clásico de virtudes y misterios de San José, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
@@ -41,7 +41,7 @@
           "dia": 3,
           "titulo": "Dies III — Oboedientia Legi Dei",
           "oracion": [
-            "Sancte Ioseph, exémplar oboediéntiae, fac ut praecepta Dómini corde pronto et húmili observémus."
+            "Sancte Ioseph, exémplar oboediéntiae, fac ut praecepta Dómini corde prompto et húmili observémus."
           ]
         },
         {
@@ -88,12 +88,13 @@
         }
       ],
       "oracion_final": [
-        "Orémus. Deus, qui in ineffábili providéntia beátum Ioseph sanctíssimae Genetrícis tuae Sponsum elígere dignátus es, praesta, quaésumus, ut quem protectórem venerámur in terris, intercessórem habére mereámur in caelis. Per Christum Dóminum nostrum. Amen.",
+        "Orémus. Deus, qui ineffábili providéntia beátum Ioseph sanctíssimae Genetrícis tuae Sponsum elígere dignátus es, praesta, quaésumus, ut quem protectórem venerámur in terris, intercessórem habére mereámur in caelis. Qui vivis et regnas in saécula saeculórum. Amen.",
         "Iesus, Ioseph et María, vobis cor et ánimam meam dono."
       ]
     },
     "es-419": {
       "titulo": "Novena a San José",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la solemnidad de San José (19 de marzo)",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -160,21 +161,22 @@
           "dia": 9,
           "titulo": "Día 9 — Gracia de una Buena Muerte",
           "oracion": [
-            "San José, patrono de la buena muerte, asísteme en la hora final para partir en gracia de Dios junto a Jesús y María."
+            "San José, patrono de la buena muerte, asístenos en la hora final para partir en gracia de Dios junto a Jesús y María."
           ]
         }
       ],
       "oracion_final": [
-        "Oremos. Oh Dios, que con inefable providencia elegiste a san José como esposo de la santísima Madre de tu Hijo, concédenos que merezcamos tener como intercesor en el cielo al que veneramos como protector en la tierra. Por Jesucristo nuestro Señor. Amén.",
+        "Oremos. Oh Dios, que con inefable providencia te dignaste elegir al bienaventurado José por esposo de tu santísima Madre, concédenos que merezcamos tener por intercesor en el cielo al que veneramos como protector en la tierra. Tú que vives y reinas por los siglos de los siglos. Amén.",
         "Jesús, José y María, les doy el corazón y el alma mía."
       ]
     },
     "en": {
       "titulo": "Novena to Saint Joseph",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Solemnity of Saint Joseph (March 19)",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
-        "To you, O blessed Joseph, do we come in our tribulation, and having implored the help of your most holy Spouse, we confidently invoke your patronage also."
+        "To thee, O blessed Joseph, do we come in our tribulation, and having implored the help of thy most holy Spouse, we confidently invoke thy patronage also."
       ],
       "dias": [
         {
@@ -242,7 +244,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. O God, who in your ineffable providence were pleased to choose blessed Joseph to be the spouse of your most holy Mother, grant that we may be worthy to have him for our intercessor in heaven whom we venerate as our protector on earth. Through Christ our Lord. Amen.",
+        "Let us pray. O God, who in thine unspeakable providence didst vouchsafe to choose blessed Joseph to be the spouse of thy most holy Mother, grant, we beseech thee, that we may be worthy to have him for our intercessor in heaven whom we venerate as our protector on earth. Who livest and reignest world without end. Amen.",
         "Jesus, Joseph, and Mary, I give you my heart and my soul."
       ]
     }

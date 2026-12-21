@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Benditas Almas del Purgatorio (Fieles Difuntos)"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición católica de sufragio por los fieles difuntos (2 de noviembre) — Invocación 'Requiem aeternam' y colecta litúrgica",
     "notas": "Incluye las invocaciones oficiales 'Requiem aeternam' y la colecta por los fieles difuntos. Los 9 días recorren las intenciones clásicas de sufragio, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
@@ -94,6 +94,7 @@
     },
     "es-419": {
       "titulo": "Novena por las Benditas Almas del Purgatorio",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Sufragio por los fieles difuntos (2 de noviembre)",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -166,11 +167,12 @@
       ],
       "oracion_final": [
         "V. Dales, Señor, el descanso eterno.\nR. Y brille para ellos la luz perpetua. Descansen en paz. Amén.",
-        "Oremos. Oh Dios, Creador y Redentor de todos los fieles, concede a las almas de tus siervos y siervas el perdón de todos sus pecados, para que, por nuestras piadosas súplicas, alcancen la misericordia que siempre desearon. Tú que vives y reinas por los siglos de los siglos. Amén."
+        "Oremos. Oh Dios, Creador y Redentor de todos los fieles, concede a las almas de tus siervos y siervas el perdón de todos sus pecados, para que, por medio de piadosas súplicas, obtengan la indulgencia que siempre desearon. Tú que vives y reinas por los siglos de los siglos. Amén."
       ]
     },
     "en": {
       "titulo": "Novena for the Holy Souls in Purgatory",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Prayers for the Faithful Departed (November 2)",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -243,7 +245,7 @@
       ],
       "oracion_final": [
         "V. Eternal rest grant unto them, O Lord.\nR. And let perpetual light shine upon them. May they rest in peace. Amen.",
-        "Let us pray. O God, the Creator and Redeemer of all the faithful, grant to the souls of your servants departed the remission of all their sins, that through pious supplications they may obtain the pardon they have always desired. Who live and reign forever and ever. Amen."
+        "Let us pray. O God, the Creator and Redeemer of all the faithful, grant to the souls of thy servants departed the remission of all their sins, that through pious supplications they may obtain the pardon which they have always desired. Who livest and reignest world without end. Amen."
       ]
     }
   }

@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Jesús de la Divina Misericordia"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional de la Divina Misericordia (9 intenciones del Viernes Santo al Domingo de la Misericordia)",
     "notas": "Sigue las 9 intenciones clásicas de la Novena a la Divina Misericordia (toda la humanidad, sacerdotes y religiosos, almas devotas, no creyentes, hermanos separados, almas mansas y niños, devotos de la Misericordia, almas del purgatorio y almas tibias). Marcada como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
@@ -53,7 +53,7 @@
         },
         {
           "dia": 5,
-          "titulo": "Dies V — Pro Fratribus Separatiis",
+          "titulo": "Dies V — Pro Fratribus Separatis",
           "oracion": [
             "Misericórdissime Iesu, congrega in unitáte Ecclésiae tuae omnes christiános, ut sit unum ovíle et unus Pastor."
           ]
@@ -69,7 +69,7 @@
           "dia": 7,
           "titulo": "Dies VII — Pro Cultoribus Misericordiae",
           "oracion": [
-            "Misericórdissime Iesu, fortífica eos qui misericórdiam tuam venerántur et in mundo témoines eius sunt."
+            "Misericórdissime Iesu, fortífica eos qui misericórdiam tuam venerántur et in mundo testes eius sunt."
           ]
         },
         {
@@ -94,6 +94,7 @@
     },
     "es-419": {
       "titulo": "Novena a la Divina Misericordia",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); las fórmulas de la Coronilla siguen el Diario de santa Faustina Kowalska (†1938)",
       "subtitulo": "Del Viernes Santo al Domingo de la Divina Misericordia",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -171,6 +172,7 @@
     },
     "en": {
       "titulo": "Novena to the Divine Mercy",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); las fórmulas de la Coronilla siguen el Diario de santa Faustina Kowalska (†1938)",
       "subtitulo": "From Good Friday to Divine Mercy Sunday",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",

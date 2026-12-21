@@ -9,7 +9,7 @@
     "santo_o_advocacion": "Nuestra Señora del Monte Carmelo (Virgen del Carmen)"
   },
   "derechos": {
-    "licencia": "dominio-publico",
+    "licencia": "cc0",
     "nivel_verificacion": "borrador-por-revisar",
     "fuente": "Tradición devocional carmelitana de Nuestra Señora del Carmen (16 de julio) — Invocación 'Flos Carmeli'",
     "notas": "Incluye la antífona tradicional 'Flos Carmeli' y la colecta de la memoria del 16 de julio. Los 9 días siguen el esquema clásico carmelitano, marcados como borrador hasta cotejarse con una edición impresa con Imprimatur."
@@ -20,14 +20,14 @@
       "subtitulo": "Praeparatio ad memoriam diei 16 Iulii",
       "oracion_inicial": [
         "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
-        "Flos Carméli, vitis flóriger, splendor caeli, Virgo puérpera singuláris, Mater mitis, sed viri néscia, Carmelítis esto propítia, Stella maris."
+        "Flos Carméli, vitis florígera, splendor caeli, Virgo puérpera singuláris, Mater mitis, sed viri néscia, Carmelítis esto propítia, Stella maris."
       ],
       "dias": [
         {
           "dia": 1,
           "titulo": "Dies I — Decus Carmeli",
           "oracion": [
-            "Virgo de Monte Carmélo, flos pulchérrime, trabe corda nostra ad pulchritúdinem vitae in grátia Dei."
+            "Virgo de Monte Carmélo, flos pulchérrime, trahe corda nostra ad pulchritúdinem vitae in grátia Dei."
           ]
         },
         {
@@ -55,7 +55,7 @@
           "dia": 5,
           "titulo": "Dies V — Mater Misericordiae",
           "oracion": [
-            "Mater misericórdiae, súbveni afflictis, paupréribus et ómnibus qui auxílium tuum maternum implórant."
+            "Mater misericórdiae, súbveni afflictis, paupéribus et ómnibus qui auxílium tuum maternum implórant."
           ]
         },
         {
@@ -88,11 +88,12 @@
         }
       ],
       "oracion_final": [
-        "Orémus. Subvéniat nobis, quaésumus, Dómine, Beatíssimae Vírginis Maríae de Monte Carmélo veneránda intercéssio, ut, eius muniti praesídio, ad montem, qui Christus est, perveníre valeámus. Qui tecum vivit et regnat in saécula saeculórum. Amen."
+        "Orémus. Deus, qui beatíssimae semper Vírginis et Genetrícis tuae Maríae singulári título Carméli órdinem decorásti: concéde propítius; ut, cuius hódie commemoratiónem sollémni celebrámus offício, eius munití praesídiis, ad gáudia sempitérna perveníre mereámur. Qui vivis et regnas in saécula saeculórum. Amen."
       ]
     },
     "es-419": {
       "titulo": "Novena a la Virgen del Carmen",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparación para la fiesta del 16 de julio",
       "oracion_inicial": [
         "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
@@ -159,16 +160,17 @@
           "dia": 9,
           "titulo": "Día 9 — Perseverancia y Gloria",
           "oracion": [
-            "Virgen del Monte Carmelo, asísteme en la hora de la muerte y condúcenos al monte que es Cristo. Amén."
+            "Virgen del Monte Carmelo, asístenos en la hora de la muerte y condúcenos al monte que es Cristo. Amén."
           ]
         }
       ],
       "oracion_final": [
-        "Oremos. Señor, que la venerada intercesión de la Santísima Virgen María del Monte Carmelo nos venga en ayuda, para que, sostenidos por su protección, lleguemos hasta el monte que es Cristo. Él que vive y reina por los siglos de los siglos. Amén."
+        "Oremos. Oh Dios, que honraste a la Orden del Carmelo con el título singular de la bienaventurada siempre Virgen María, tu Madre, concédenos propicio que, celebrando hoy solemnemente su conmemoración, protegidos por su amparo, merezcamos llegar a los gozos eternos. Tú que vives y reinas por los siglos de los siglos. Amén."
       ]
     },
     "en": {
       "titulo": "Novena to Our Lady of Mount Carmel",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Preparation for the Feast of July 16",
       "oracion_inicial": [
         "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
@@ -240,7 +242,7 @@
         }
       ],
       "oracion_final": [
-        "Let us pray. May the venerable intercession of the glorious Virgin Mary of Mount Carmel come to our aid, we pray, O Lord, so that, fortified by her protection, we may reach the mountain which is Christ. Who lives and reigns forever and ever. Amen."
+        "Let us pray. O God, who hast honored the Order of Carmel with the singular title of the most blessed Mary, ever Virgin, thy Mother, mercifully grant that we who this day solemnly keep her commemoration may, defended by her protection, deserve to attain to everlasting joys. Who livest and reignest world without end. Amen."
       ]
     }
   }
