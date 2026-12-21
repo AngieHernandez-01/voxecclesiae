@@ -168,6 +168,8 @@ const el = {
   detailLicense: document.getElementById("detail-license"),
   detailNotesWrap: document.getElementById("detail-notes-wrap"),
   detailNotes: document.getElementById("detail-notes"),
+  detailTranslationsWrap: document.getElementById("detail-translations-wrap"),
+  detailTranslations: document.getElementById("detail-translations"),
   copyBtn: document.getElementById("copy-btn"),
   printBtn: document.getElementById("print-btn"),
   partituraLink: document.getElementById("partitura-link"),
@@ -662,6 +664,11 @@ function renderDetail() {
   }
   el.detailSource.textContent = entry.derechos.fuente;
   el.detailLicense.textContent = LICENSE_LABELS[entry.derechos.licencia] || entry.derechos.licencia;
+  const trSources = Object.entries(entry.traducciones)
+    .filter(([, t]) => t.fuente_traduccion)
+    .map(([l, t]) => `${LANG_LABELS[l] || l}: ${t.fuente_traduccion}`);
+  el.detailTranslations.textContent = trSources.join(" · ");
+  el.detailTranslationsWrap.classList.toggle("hidden", trSources.length === 0);
   if (entry.derechos.notas) {
     el.detailNotesWrap.classList.remove("hidden");
     el.detailNotes.textContent = entry.derechos.notas;
