@@ -9,6 +9,7 @@
   },
   "scripts": {
     "lint:syntax": "node --check web/app.js web/sw.js",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
     "validate": "node --experimental-strip-types scripts/validate.ts",
     "build": "node --experimental-strip-types scripts/build.ts",
     "check": "npm run lint:syntax && npm run validate && npm run build",
