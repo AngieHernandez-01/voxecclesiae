@@ -8,9 +8,10 @@
     "node": ">=22.13.0"
   },
   "scripts": {
+    "lint:syntax": "node --check web/app.js web/sw.js",
     "validate": "node --experimental-strip-types scripts/validate.ts",
     "build": "node --experimental-strip-types scripts/build.ts",
-    "check": "npm run validate && npm run build",
+    "check": "npm run lint:syntax && npm run validate && npm run build",
     "preview": "node --experimental-strip-types scripts/serve.ts"
   },
   "keywords": [

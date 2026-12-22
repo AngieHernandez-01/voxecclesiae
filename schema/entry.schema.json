@@ -93,7 +93,8 @@
         },
         "imprimatur": {
           "type": "string",
-          "description": "Referencia de Imprimatur / Nihil Obstat si aplica."
+          "minLength": 3,
+          "description": "Referencia de Imprimatur / Nihil Obstat (obligatorio cuando nivel_verificacion es 'aprobado-imprimatur')."
         },
         "fuente": {
           "type": "string",
@@ -102,6 +103,14 @@
         "notas": {
           "type": "string"
         }
+      },
+      "if": {
+        "properties": {
+          "nivel_verificacion": { "const": "aprobado-imprimatur" }
+        }
+      },
+      "then": {
+        "required": ["imprimatur"]
       }
     },
     "recursos": {
