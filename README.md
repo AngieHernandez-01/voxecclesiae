@@ -30,15 +30,19 @@ vox-ecclesiae/
 ├── data/
 │   ├── oraciones/          # Oraciones canónicas (JSON)
 │   ├── canticos/           # Himnos y cantos de dominio público (JSON)
-│   └── novenas/            # Novenas fijas de 9 días (JSON)
+│   └── novenas/            # Novenas de 9 días (JSON)
 ├── schema/
 │   └── entry.schema.json   # JSON Schema oficial (Draft 2020-12)
 ├── scripts/
 │   ├── types.ts            # Tipos TypeScript
-│   ├── validator.ts        # Validador de esquema y alineación trilingüe
+│   ├── loader.ts           # Carga y validación de todos los archivos de data/
+│   ├── validator.ts        # Validador de esquema, alineación trilingüe y origen de traducciones
 │   ├── validate.ts         # CLI: npm run validate
-│   └── build.ts            # CLI: npm run build (API estática + SQLite)
+│   ├── build.ts            # CLI: npm run build (API estática + SQLite + web)
+│   └── serve.ts            # CLI: npm run preview (servidor local)
+├── web/                    # Código fuente de la web / PWA (HTML, CSS, JS, service worker)
 └── dist/                   # Salida generada automáticamente
+    ├── index.html, app.js, styles.css, sw.js, manifest.webmanifest
     ├── api/v1/
     │   ├── catalogo.json
     │   ├── all.json
@@ -74,4 +78,16 @@ npm run preview
 ## Licencias y derechos de autor
 
 * **Código, esquemas y scripts:** Licencia [MIT](./LICENSE).
-* **Textos y contenidos:** Cada archivo en `data/` indica individualmente su campo `derechos.licencia` y `derechos.fuente`. La colección base prioriza textos tradicionales en **dominio público** y referencias a recursos abiertos (como GregoBase / CC0 para partituras gregorianas). No se incluyen letras ni partituras de cantos modernos con derechos reservados sin autorización expresa.
+* **Textos y contenidos:** Cada archivo en `data/` indica individualmente `derechos.licencia` y `derechos.fuente`, y cada traducción indica su origen en `fuente_traduccion`. Solo se publican textos libres:
+  * **Dominio público:** textos latinos tradicionales (oraciones comunes, himnos, colectas del Misal Romano anterior a 1962) y traducciones antiguas ya libres (p. ej. Edward Caswall, Gerard Manley Hopkins, Catecismo de Baltimore).
+  * **CC0:** textos y traducciones hechos para el proyecto (traducciones literales del latín y el texto devocional de las novenas).
+* **No se incluyen** traducciones litúrgicas modernas con derechos (Misal Romano de ICEL en inglés, misales actuales de las conferencias episcopales), ni letras o partituras de cantos modernos sin autorización expresa. Las partituras enlazadas remiten a recursos abiertos como GregoBase.
+
+## Aprobación eclesiástica
+
+Que un texto sea libre de derechos no significa que esté aprobado por la Iglesia; son cuestiones distintas, y el campo `nivel_verificacion` refleja la segunda:
+
+* `oficial-liturgico`: texto de libros oficiales de la Iglesia (Misal, Liturgia de las Horas, Compendio del Catecismo, *Enchiridion Indulgentiarum*).
+* `traduccion-tradicional`: texto oficial en latín con traducciones tradicionales.
+* `aprobado-imprimatur`: texto publicado con *imprimatur* (debe citarse en `derechos.imprimatur`).
+* `borrador-por-revisar`: texto sin aprobación eclesiástica. Las novenas actuales están en este nivel: sus oraciones diarias se compusieron para el proyecto y no tienen *imprimatur* (cf. c. 826 §3 del Código de Derecho Canónico), aunque las oraciones litúrgicas que incluyen sí son textos de la Iglesia.
