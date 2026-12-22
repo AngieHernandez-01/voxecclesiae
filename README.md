@@ -6,51 +6,27 @@
 
 ## Misión
 
-**Vox Ecclesiae** (*"Voz de la Iglesia"*) es una iniciativa laica católica, **sin fines de lucro** y de código abierto, creada con el deseo de reunir en un solo lugar ordenado las oraciones, cánticos tradicionales y novenas de la Iglesia Católica, facilitando la oración, el aprendizaje y el desarrollo de herramientas digitales fieles al Magisterio.
+**Vox Ecclesiae** (*"Voz de la Iglesia"*) es una iniciativa laica católica, **sin fines de lucro** y de código abierto, creada para reunir en un solo lugar ordenado las oraciones, cánticos tradicionales y novenas de la Iglesia Católica, facilitando la oración, el aprendizaje y el desarrollo de herramientas digitales fieles al Magisterio.
 
 > Este proyecto no busca fines comerciales. Si eres sacerdote, religioso o fiel laico y detectas algún error en un texto, traducción o fuente, cualquier corrección es siempre bienvenida.
 
 ---
 
-## Características principales
+## Arquitectura y principios
 
-* **Trilingüe desde el origen:** Cada registro incluye **Latín (`la`)**, **Español de Latinoamérica (`es-419`)** e **Inglés (`en`)**, con soporte en el esquema para variantes regionales oficiales (como `es-ES`, `en-GB`, etc.).
-* **Alineación paralela:** Los párrafos y estrofas están alineados entre idiomas para permitir lectores y comparadores en paralelo (1, 2 o 3 columnas).
-* **Verificación, derechos y fuentes transparentes:** Cada entrada declara explícitamente su `nivel_verificacion` (`oficial-liturgico`, `aprobado-imprimatur`, `traduccion-tradicional`, `borrador-por-revisar`), su fuente oficial, su licencia (priorizando dominio público y licencias abiertas) y, en cada traducción, su origen (`fuente_traduccion`).
-* **Buscador y Comparador Web (PWA):** Biblioteca de solo lectura con búsqueda tolerante a tildes, filtros desplegables (tema, verificación, tiempo litúrgico, orden), favoritos locales, progreso guardado en novenas, modo claro/oscuro, vista limpia para imprimir/PDF y funcionamiento sin conexión.
-* **100 % portable y sin amarre (*zero lock-in*):** Los datos viven en archivos JSON validados mediante JSON Schema. Con un solo comando se genera la web estática, una **API estática REST (`/api/v1/`)** y una base de datos **SQLite (`vox-ecclesiae.db`)**.
-* **Cero dependencias externas en el núcleo:** Solo requiere Node.js 22+.
-
----
-
-## Estructura del proyecto
+* **Fuente única de verdad (`data/`):** Todos los textos viven en archivos JSON trilingües (`la`, `es-419`, `en`, con soporte para variantes regionales BCP 47) validados mediante JSON Schema.
+* **100 % portable (*zero lock-in*) y cero dependencias externas:** Con Node.js 22+ se generan automáticamente la web estática PWA, la **API REST estática (`/api/v1/`)** y una base **SQLite (`vox-ecclesiae.db`)**.
+* **Reglas automatizadas:** La alineación entre idiomas, `fuente_traduccion`, `imprimatur`, límites de arquitectura y contratos de compilación se verifican con `scripts/validator.ts`, `tests/` (`node:test`), `.githooks/` y CI.
 
 ```text
 vox-ecclesiae/
-├── data/
-│   ├── oraciones/          # Oraciones canónicas (JSON)
-│   ├── canticos/           # Himnos y cantos de dominio público (JSON)
-│   └── novenas/            # Novenas de 9 días (JSON)
-├── schema/
-│   └── entry.schema.json   # JSON Schema oficial (Draft 2020-12)
-├── scripts/
-│   ├── types.ts            # Tipos TypeScript
-│   ├── loader.ts           # Carga y validación de todos los archivos de data/
-│   ├── validator.ts        # Validador de esquema, alineación trilingüe y origen de traducciones
-│   ├── validate.ts         # CLI: npm run validate
-│   ├── build.ts            # CLI: npm run build (API estática + SQLite + web)
-│   └── serve.ts            # CLI: npm run preview (servidor local)
-├── web/                    # Código fuente de la web / PWA (HTML, CSS, JS, service worker)
-└── dist/                   # Salida generada automáticamente
-    ├── index.html, app.js, styles.css, sw.js, manifest.webmanifest
-    ├── api/v1/
-    │   ├── catalogo.json
-    │   ├── all.json
-    │   ├── oraciones.json
-    │   ├── canticos.json
-    │   ├── novenas.json
-    │   └── <tipo>/<id>.json
-    └── vox-ecclesiae.db
+├── data/                   # Oraciones, cánticos y novenas (JSON)
+├── schema/                 # JSON Schema oficial (Draft 2020-12)
+├── scripts/                # Validador puro, loader, build (API + SQLite + web) y preview
+├── tests/                  # Tests unitarios, guardia de arquitectura y contrato de build
+├── web/                    # Buscador y comparador trilingüe (PWA de solo lectura)
+├── .githooks/              # Hooks versionados (pre-commit y pre-push)
+└── dist/                   # Salida generada (web + api/v1/ + vox-ecclesiae.db)
 ```
 
 ---
@@ -60,14 +36,14 @@ vox-ecclesiae/
 Requiere **Node.js 22+**:
 
 ```bash
-# Validar todos los archivos JSON y su alineación entre idiomas
-npm run validate
+# Activar Git hooks locales del proyecto (una sola vez tras clonar)
+npm run setup:hooks
 
-# Generar la API estática (dist/api/v1/), SQLite (dist/vox-ecclesiae.db) y la web (dist/index.html)
-npm run build
-
-# Ejecutar validación + compilación
+# Validar sintaxis JS, datos, alineación y generar dist/ (API + SQLite + web)
 npm run check
+
+# Ejecutar suite de tests (validador, arquitectura y contrato de build)
+npm test
 
 # Abrir la web localmente en http://localhost:4321
 npm run preview
@@ -78,16 +54,16 @@ npm run preview
 ## Licencias y derechos de autor
 
 * **Código, esquemas y scripts:** Licencia [MIT](./LICENSE).
-* **Textos y contenidos:** Cada archivo en `data/` indica individualmente `derechos.licencia` y `derechos.fuente`, y cada traducción indica su origen en `fuente_traduccion`. Solo se publican textos libres:
-  * **Dominio público:** textos latinos tradicionales (oraciones comunes, himnos, colectas del Misal Romano anterior a 1962) y traducciones antiguas ya libres (p. ej. Edward Caswall, Gerard Manley Hopkins, Catecismo de Baltimore).
-  * **CC0:** textos y traducciones hechos para el proyecto (traducciones literales del latín y el texto devocional de las novenas).
-* **No se incluyen** traducciones litúrgicas modernas con derechos (Misal Romano de ICEL en inglés, misales actuales de las conferencias episcopales), ni letras o partituras de cantos modernos sin autorización expresa. Las partituras enlazadas remiten a recursos abiertos como GregoBase.
+* **Contenidos (`data/`):** Cada archivo declara `derechos.licencia`, `derechos.fuente` y `fuente_traduccion` por idioma no latino. Solo se publican textos libres:
+  * **Dominio público:** textos latinos tradicionales (oraciones comunes, himnos, colectas del Misal Romano anterior a 1962) y traducciones antiguas libres (p. ej. Edward Caswall, Gerard Manley Hopkins, Catecismo de Baltimore).
+  * **CC0:** textos y traducciones elaborados para el proyecto.
+* **No se incluyen** traducciones litúrgicas modernas con derechos (Misal de ICEL en inglés, misales actuales de conferencias episcopales) ni letras o partituras de cantos modernos sin autorización expresa. Las partituras enlazadas remiten a recursos abiertos como GregoBase.
 
 ## Aprobación eclesiástica
 
-Que un texto sea libre de derechos no significa que esté aprobado por la Iglesia; son cuestiones distintas, y el campo `nivel_verificacion` refleja la segunda:
+Que un texto sea libre de derechos no implica aprobación eclesiástica; el campo `nivel_verificacion` distingue ambos planos:
 
 * `oficial-liturgico`: texto de libros oficiales de la Iglesia (Misal, Liturgia de las Horas, Compendio del Catecismo, *Enchiridion Indulgentiarum*).
-* `traduccion-tradicional`: texto oficial en latín con traducciones tradicionales.
-* `aprobado-imprimatur`: texto publicado con *imprimatur* (debe citarse en `derechos.imprimatur`).
-* `borrador-por-revisar`: texto sin aprobación eclesiástica. Las novenas actuales están en este nivel: sus oraciones diarias se compusieron para el proyecto y no tienen *imprimatur* (cf. c. 826 §3 del Código de Derecho Canónico), aunque las oraciones litúrgicas que incluyen sí son textos de la Iglesia.
+* `traduccion-tradicional`: texto oficial en latín con traducciones tradicionales libres de derechos.
+* `aprobado-imprimatur`: texto publicado con *imprimatur* (exige citarlo en `derechos.imprimatur`).
+* `borrador-por-revisar`: texto devocional aún sin aprobación eclesiástica (cf. c. 826 §3 del Código de Derecho Canónico).
