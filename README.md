@@ -16,7 +16,7 @@
 
 * **Trilingüe desde el origen:** Cada registro incluye **Latín (`la`)**, **Español de Latinoamérica (`es-419`)** e **Inglés (`en`)**, con soporte en el esquema para variantes regionales oficiales (como `es-ES`, `en-GB`, etc.).
 * **Alineación paralela:** Los párrafos y estrofas están alineados entre idiomas para permitir lectores y comparadores en paralelo (1, 2 o 3 columnas).
-* **Verificación, derechos y fuentes transparentes:** Cada entrada declara explícitamente su `nivel_verificacion` (`oficial-liturgico`, `aprobado-imprimatur`, `traduccion-tradicional`, `borrador-por-revisar`), su fuente oficial y su licencia (priorizando dominio público y licencias abiertas).
+* **Verificación, derechos y fuentes transparentes:** Cada entrada declara explícitamente su `nivel_verificacion` (`oficial-liturgico`, `aprobado-imprimatur`, `traduccion-tradicional`, `borrador-por-revisar`), su fuente oficial, su licencia (priorizando dominio público y licencias abiertas) y, en cada traducción, su origen (`fuente_traduccion`).
 * **Buscador y Comparador Web (PWA):** Biblioteca de solo lectura con búsqueda tolerante a tildes, filtros desplegables (tema, verificación, tiempo litúrgico, orden), favoritos locales, progreso guardado en novenas, modo claro/oscuro, vista limpia para imprimir/PDF y funcionamiento sin conexión.
 * **100 % portable y sin amarre (*zero lock-in*):** Los datos viven en archivos JSON validados mediante JSON Schema. Con un solo comando se genera la web estática, una **API estática REST (`/api/v1/`)** y una base de datos **SQLite (`vox-ecclesiae.db`)**.
 * **Cero dependencias externas en el núcleo:** Solo requiere Node.js 22+.

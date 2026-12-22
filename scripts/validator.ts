@@ -143,6 +143,17 @@ export function validateEntry(
       }
     }
 
+    // Toda traducción (no el latín original) debe declarar su origen, para garantizar que es libre de derechos
+    for (const lang of langKeys) {
+      const t = trads[lang] as Record<string, unknown> | null;
+      if (lang === "la" || typeof t !== "object" || t === null) continue;
+      if (!isNonEmptyString(t.fuente_traduccion)) {
+        errors.push(
+          `Falta 'traducciones.${lang}.fuente_traduccion': indica el origen de la traducción y su situación de derechos (p. ej. "Traducción inglesa tradicional (dominio público)").`,
+        );
+      }
+    }
+
     if (expectedType === "oracion" || expectedType === "cantico") {
       const lengths: Record<string, number> = {};
       for (const lang of langKeys) {

@@ -121,8 +121,18 @@
     "traducciones": {
       "type": "object",
       "required": ["la", "es-419", "en"],
+      "properties": {
+        "la": {
+          "oneOf": [
+            { "$ref": "#/$defs/textoTraduccion" },
+            { "$ref": "#/$defs/novenaTraduccion" }
+          ]
+        }
+      },
       "patternProperties": {
-        "^[a-z]{2}(-[A-Z0-9]{2,4})?$": {
+        "^(?!la$)[a-z]{2}(-[A-Z0-9]{2,4})?$": {
+          "description": "Toda traducción distinta del latín original debe declarar su origen en 'fuente_traduccion'.",
+          "required": ["fuente_traduccion"],
           "oneOf": [
             { "$ref": "#/$defs/textoTraduccion" },
             { "$ref": "#/$defs/novenaTraduccion" }
@@ -145,7 +155,7 @@
           "minItems": 1,
           "items": { "type": "string", "minLength": 1 }
         },
-        "fuente_traduccion": { "type": "string" }
+        "fuente_traduccion": { "type": "string", "minLength": 3, "description": "Origen de la traducción y su situación de derechos." }
       }
     },
     "novenaDia": {
@@ -189,7 +199,7 @@
           "minItems": 1,
           "items": { "type": "string", "minLength": 1 }
         },
-        "fuente_traduccion": { "type": "string" }
+        "fuente_traduccion": { "type": "string", "minLength": 3, "description": "Origen de la traducción y su situación de derechos." }
       }
     }
   }
