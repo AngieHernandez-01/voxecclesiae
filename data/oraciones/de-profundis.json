@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "de-profundis",
+  "tipo": "oracion",
+  "categorias": ["difuntos", "reconciliacion", "liturgica", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["cuaresma", "todo-el-ano"],
+    "fecha_fiesta": "11-02"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Salmo 129 (130), Biblia Sacra Vulgata (dominio público) — Oración penitencial y por los difuntos",
+    "notas": "Texto latino de la Vulgata (dominio público) con traducciones literales propias en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "De Profundis (Psalmus 129)",
+      "texto": [
+        "De profúndis clamávi ad te, Dómine:\nDómine, exáudi vocem meam.\nFiant aures tuae intendéntes\nin vocem deprecatiónis meae.",
+        "Si iniquitátes observáveris, Dómine:\nDómine, quis sustinébit?\nQuia apud te propitiátio est:\net propter legem tuam sustínui te, Dómine.",
+        "Sustínuit ánima mea in verbo eius:\nsperávit ánima mea in Dómino.\nA custódia matutína usque ad noctem\nsperet Ísrael in Dómino.",
+        "Quia apud Dóminum misericórdia,\net copiósa apud eum redémptio.\nEt ipse rédimet Ísrael\nex ómnibus iniquitátibus eius."
+      ]
+    },
+    "es-419": {
+      "titulo": "Desde lo profundo (Salmo 130 — De Profundis)",
+      "fuente_traduccion": "Traducción literal de la Vulgata hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Desde lo profundo clamé a ti, Señor:\nSeñor, escucha mi voz.\nEstén atentos tus oídos\na la voz de mi súplica.",
+        "Si llevas cuenta de las iniquidades, Señor:\nSeñor, ¿quién podrá sostenerse?\nPero junto a ti está el perdón,\ny por tu ley esperé en ti, Señor.",
+        "Esperó mi alma en su palabra,\nconfió mi alma en el Señor.\nDesde la vigilia de la mañana hasta la noche,\nespere Israel en el Señor.",
+        "Porque en el Señor está la misericordia\ny con Él la redención abundante;\ny Él mismo redimirá a Israel\nde todas sus iniquidades."
+      ]
+    },
+    "en": {
+      "titulo": "Out of the Depths (Psalm 130 — De Profundis)",
+      "fuente_traduccion": "Literal English translation from the Vulgate for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Out of the depths I have cried to you, O Lord:\nLord, hear my voice.\nLet your ears be attentive\nto the voice of my supplication.",
+        "If you keep account of iniquities, O Lord:\nLord, who shall stand?\nFor with you there is forgiveness,\nand because of your law I have waited for you, O Lord.",
+        "My soul has waited upon his word;\nmy soul has hoped in the Lord.\nFrom the morning watch even until night,\nlet Israel hope in the Lord.",
+        "For with the Lord there is mercy,\nand with him plentiful redemption.\nAnd he himself shall redeem Israel\nfrom all its iniquities."
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "suscipe-san-ignacio",
+  "tipo": "oracion",
+  "categorias": ["santos", "ofrenda", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "fecha_fiesta": "07-31",
+    "santo_o_advocacion": "San Ignacio de Loyola"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "San Ignacio de Loyola, Ejercicios Espirituales n. 234 (siglo XVI, dominio público)",
+    "notas": "Texto original en español del siglo XVI (dominio público), acompañado de versión latina tradicional y traducción literal al inglés en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Suscipe, Domine",
+      "subtitulo": "Sanctus Ignatius de Loyola",
+      "texto": [
+        "Súscipe, Dómine, univérsam meam libertátem.\nÁccipe memóriam, intelléctum atque voluntátem omnem.",
+        "Quidquid hábeo vel possídeo, mihi largítus es;\nid tibi totum restítuo, ac tuae prorsus voluntáti trado gubernándum.",
+        "Amórem tui solum cum grátia tua mihi dones, et dives sum satis, nec áliud quidquam ultra posco. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Tomad, Señor, y recibid (Suscipe)",
+      "subtitulo": "San Ignacio de Loyola",
+      "fuente_traduccion": "Texto original de San Ignacio de Loyola (Ejercicios Espirituales, s. XVI, dominio público)",
+      "texto": [
+        "Tomad, Señor, y recibid toda mi libertad,\nmi memoria, mi entendimiento y toda mi voluntad,",
+        "todo mi haber y mi poseer;\nvos me lo disteis, a vos, Señor, lo torno;\ntodo es vuestro, disponed a toda vuestra voluntad.",
+        "Dadme vuestro amor y gracia, que esta me basta. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Take, Lord, and Receive (Suscipe)",
+      "subtitulo": "Saint Ignatius of Loyola",
+      "fuente_traduccion": "Literal English translation from Latin/Spanish for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Take, Lord, and receive all my liberty,\nmy memory, my understanding, and my entire will,",
+        "all that I have and call my own.\nYou have given all to me; to you, Lord, I return it.\nEverything is yours; do with it what you will.",
+        "Give me only your love and your grace, for that is enough for me. Amen."
+      ]
+    }
+  }
+}

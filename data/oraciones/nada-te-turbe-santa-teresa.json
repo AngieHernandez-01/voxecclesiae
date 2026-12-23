@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "nada-te-turbe-santa-teresa",
+  "tipo": "oracion",
+  "categorias": ["santos", "doctores-iglesia", "confianza", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "fecha_fiesta": "10-15",
+    "santo_o_advocacion": "Santa Teresa de Jesús (Teresa de Ávila)"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Santa Teresa de Jesús, Marcapáginas / Poesía espiritual (siglo XVI, dominio público)",
+    "notas": "Poema-oración original en español del siglo XVI (dominio público), con traducciones literales al latín e inglés en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Nihil te turbet",
+      "subtitulo": "Sancta Teresia a Iesu",
+      "texto": [
+        "Nihil te turbet,\nnihil te térreat,\nómnia tránseunt,\nDeus non mutátur.",
+        "Patiéntia ómnia cónsequitur;\nqui Deum habet, nihil ei deest:\nsolus Deus súfficit."
+      ]
+    },
+    "es-419": {
+      "titulo": "Nada te turbe",
+      "subtitulo": "Santa Teresa de Jesús",
+      "fuente_traduccion": "Texto original de Santa Teresa de Jesús (siglo XVI, dominio público)",
+      "texto": [
+        "Nada te turbe,\nnada te espante,\ntodo se pasa,\nDios no se muda.",
+        "La paciencia todo lo alcanza;\nquien a Dios tiene nada le falta:\nsolo Dios basta."
+      ]
+    },
+    "en": {
+      "titulo": "Let Nothing Disturb You",
+      "subtitulo": "Saint Teresa of Avila",
+      "fuente_traduccion": "Literal English translation from Spanish for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Let nothing disturb you,\nlet nothing frighten you,\nall things are passing away:\nGod never changes.",
+        "Patience obtains all things;\nwhoever has God lacks nothing:\nGod alone suffices."
+      ]
+    }
+  }
+}
