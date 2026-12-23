@@ -84,6 +84,10 @@ const el = {
   jsonLink: document.getElementById("json-link"),
   fontDec: document.getElementById("font-dec"),
   fontInc: document.getElementById("font-inc"),
+  aboutBtn: document.getElementById("about-btn"),
+  footerAboutBtn: document.getElementById("footer-about-btn"),
+  aboutDialog: document.getElementById("about-dialog"),
+  aboutCloseBtn: document.getElementById("about-close-btn"),
 };
 
 function showError(message, retryFn = null) {
@@ -332,6 +336,17 @@ el.fontDec.addEventListener("click", () => {
 el.fontInc.addEventListener("click", () => {
   state.fontScale = Math.min(1.55, Number((state.fontScale + 0.1).toFixed(2)));
   document.documentElement.style.setProperty("--reader-size", `${state.fontScale}rem`);
+});
+
+function openAboutDialog() {
+  el.aboutDialog?.showModal?.();
+}
+
+el.aboutBtn?.addEventListener("click", openAboutDialog);
+el.footerAboutBtn?.addEventListener("click", openAboutDialog);
+el.aboutCloseBtn?.addEventListener("click", () => el.aboutDialog?.close?.());
+el.aboutDialog?.addEventListener("click", (e) => {
+  if (e.target === el.aboutDialog) el.aboutDialog.close();
 });
 
 async function loadData() {

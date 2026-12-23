@@ -25,6 +25,7 @@
         </button>
 
         <div class="header-actions">
+          <button id="about-btn" class="pill-link" type="button">Acerca de</button>
           <a class="pill-link" href="./api/v1/catalogo.json" target="_blank" rel="noopener">API</a>
           <a class="pill-link" href="./vox-ecclesiae.db" download>SQLite</a>
           <button
@@ -247,10 +248,46 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>
-          <strong>Vox Ecclesiae</strong> — Iniciativa laica católica, abierta y sin fines de lucro.
+          <strong>Vox Ecclesiae</strong> — Iniciativa personal de una fiel laica católica, sin fines de lucro y de
+          código abierto.
+        </p>
+        <p class="footer-disclaimer">
+          No es un sitio oficial ni cuenta con validación institucional de la Iglesia Católica; se ofrece con respeto
+          para facilitar la oración y el estudio personal.
+          <button id="footer-about-btn" class="link-btn" type="button">Leer aviso completo</button>
         </p>
       </div>
     </footer>
+
+    <dialog id="about-dialog" class="about-dialog" aria-labelledby="about-dialog-title">
+      <div class="about-dialog-body">
+        <div class="about-dialog-header">
+          <h2 id="about-dialog-title">Acerca de Vox Ecclesiae</h2>
+          <button id="about-close-btn" class="icon-btn" type="button" aria-label="Cerrar">✕</button>
+        </div>
+        <p>
+          <strong>Vox Ecclesiae</strong> es una iniciativa personal creada por una fiel laica católica con el deseo de
+          reunir en un solo lugar ordenado oraciones, cánticos tradicionales y novenas en Latín, Español e Inglés,
+          para uso personal, aprendizaje y servicio gratuito.
+        </p>
+        <p>
+          <strong>Aviso importante:</strong> Este proyecto <strong>no es una publicación oficial de la Iglesia Católica</strong>
+          ni cuenta con aprobación o validación institucional. No tiene fines comerciales ni de lucro.
+        </p>
+        <p>
+          Cada entrada indica con transparencia su fuente, su licencia (solo dominio público o CC0 en textos completos)
+          y su nivel de verificación eclesial. Para obras modernas con derechos reservados se publica únicamente la
+          ficha de referencia bibliográfica, sin reproducir letra ni partitura.
+        </p>
+        <p class="about-dialog-note">
+          Si eres sacerdote, religioso o fiel laico y notas algún error en un texto, traducción o fuente, puedes
+          reportarlo en
+          <a href="https://github.com/AngieHernandez-01/voxecclesiae/issues" target="_blank" rel="noopener">
+            GitHub Issues
+          </a>.
+        </p>
+      </div>
+    </dialog>
 
     <script type="module" src="./js/main.js"></script>
   </body>

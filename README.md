@@ -12,11 +12,11 @@
 
 ---
 
-## Misión
+## Misión y aviso importante
 
-**Vox Ecclesiae** (*«Voz de la Iglesia»*) es una iniciativa laica católica, **sin fines de lucro** y de código abierto, nacida para reunir en un solo lugar ordenado y gratuito oraciones, cánticos tradicionales y novenas de la Iglesia Católica, facilitando la oración, el aprendizaje y el desarrollo de herramientas digitales fieles al Magisterio.
+**Vox Ecclesiae** (*«Voz de la Iglesia»*) es una **iniciativa personal de una fiel laica católica**, **sin fines de lucro ni uso comercial** y de código abierto, nacida de la necesidad de reunir en un solo lugar ordenado oraciones, cánticos tradicionales y novenas para uso propio, oración y aprendizaje.
 
-> Este proyecto no persigue fines comerciales. Si eres sacerdote, religioso o fiel laico y detectas algún error en un texto, traducción o fuente, abre un *Issue* o un *Pull Request*: cualquier corrección es siempre bienvenida.
+> **Aviso de transparencia:** Este proyecto **no es una publicación oficial ni cuenta con validación institucional de la Iglesia Católica**. Se realiza con profundo respeto al Magisterio y a los derechos de autor. Si eres sacerdote, religioso o fiel laico y detectas algún error en un texto, traducción o fuente, abre un *Issue* o un *Pull Request*: cualquier corrección es siempre bienvenida.
 
 ---
 

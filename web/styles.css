@@ -1020,6 +1020,82 @@ body {
   margin: 0;
 }
 
+.footer-disclaimer {
+  margin-top: 0.35rem !important;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.link-btn {
+  border: none;
+  background: none;
+  padding: 0;
+  margin-left: 0.25rem;
+  color: var(--accent);
+  font-size: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.pill-link {
+  cursor: pointer;
+}
+
+.about-dialog {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  max-width: 560px;
+  width: calc(100% - 2rem);
+  padding: 0;
+  box-shadow: var(--shadow-hover);
+}
+
+.about-dialog::backdrop {
+  background: rgba(15, 12, 10, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.about-dialog-body {
+  padding: 1.5rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  font-size: 0.93rem;
+}
+
+.about-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+
+.about-dialog-header h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+}
+
+.about-dialog-body p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.about-dialog-note {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.about-dialog-note a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 @media (max-width: 820px) {
   .cols-3,
   .cols-2,

@@ -1,4 +1,4 @@
-const CACHE_NAME = "vox-ecclesiae-v9";
+const CACHE_NAME = "vox-ecclesiae-v10";
 const PRECACHE = [
   "./",
   "./index.html",
