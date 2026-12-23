@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "alegre-la-manana-espinosa",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["repertorio-parroquial", "liturgica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "pascua", "todo-el-ano"],
+    "momento_misa": ["entrada"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Juan Antonio Espinosa (1969) — Repertorio litúrgico hispano (OCP)",
+    "notas": "Obra moderna protegida por derechos de autor. Vox Ecclesiae conserva únicamente su ficha bibliográfica y uso litúrgico, sin reproducir letra ni partitura."
+  },
+  "ficha_referencia": {
+    "autor": "Juan Antonio Espinosa",
+    "ano": 1969,
+    "editorial": "Oregon Catholic Press (OCP) / Ediciones Musicales PAX",
+    "resumen": "Canto procesional de entrada de alabanza matutina y dominical que invita a la comunidad a celebrar la presencia del Señor al comenzar el día y la Eucaristía.",
+    "enlace_oficial_url": "https://www.ocp.org/"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Alegre la Mañana",
+      "subtitulo": "Canto de entrada — Juan Antonio Espinosa (1969)"
+    }
+  }
+}

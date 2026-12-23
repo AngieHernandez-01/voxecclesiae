@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "cerca-de-ti-senor-mason",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["repertorio-parroquial", "difuntos", "eucaristica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["cuaresma", "ordinario", "todo-el-ano"],
+    "momento_misa": ["comunion", "general"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Melodía Bethany (Lowell Mason, 1856) — Adaptaciones hispanas en cantorales parroquiales",
+    "notas": "Se incluye como ficha de referencia de repertorio parroquial sin reproducir adaptaciones editoriales modernas con derechos reservados."
+  },
+  "ficha_referencia": {
+    "autor": "Lowell Mason (melodía, 1856) / Adaptación litúrgica hispana",
+    "ano": 1856,
+    "editorial": "Cantorales parroquiales / OCP",
+    "resumen": "Canto meditativo de confianza y cercanía con Dios, muy utilizado en la comunión, en Cuaresma y en celebraciones exequiales.",
+    "enlace_oficial_url": "https://www.ocp.org/"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Cerca de Ti, Señor",
+      "subtitulo": "Canto de comunión y exequias"
+    },
+    "en": {
+      "titulo": "Nearer, My God, to Thee",
+      "subtitulo": "Hymn of trust (Bethany)"
+    }
+  }
+}

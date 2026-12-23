@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "santa-maria-del-camino-espinosa",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["repertorio-parroquial", "mariana"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "santo_o_advocacion": "Santísima Virgen María",
+    "momento_misa": ["salida", "general"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Juan Antonio Espinosa (1972) — Repertorio mariano parroquial (OCP)",
+    "notas": "Obra moderna protegida por derechos de autor. Vox Ecclesiae conserva únicamente su ficha bibliográfica y uso litúrgico, sin reproducir letra ni partitura."
+  },
+  "ficha_referencia": {
+    "autor": "Juan Antonio Espinosa",
+    "ano": 1972,
+    "editorial": "Oregon Catholic Press (OCP) / Ediciones Musicales PAX",
+    "resumen": "Canto mariano de envío y peregrinación que pide el acompañamiento de la Virgen María en el caminar cotidiano del pueblo cristiano.",
+    "enlace_oficial_url": "https://www.ocp.org/"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Santa María del Camino",
+      "subtitulo": "Canto mariano — Juan Antonio Espinosa (1972)"
+    },
+    "en": {
+      "titulo": "Come with Us, O Blessed Mary (Santa María del Camino)",
+      "subtitulo": "Marian hymn — Juan Antonio Espinosa (1972)"
+    }
+  }
+}
