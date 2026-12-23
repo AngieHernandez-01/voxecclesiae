@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "ave-verum-corpus",
+  "tipo": "cantico",
+  "categorias": ["eucaristica", "adoracion", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano", "semana-santa"],
+    "momento_misa": ["comunion", "adoracion"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Himno eucarístico medieval (siglo XIV, atribuido al Papa Inocencio VI) — Liber Usualis",
+    "notas": "Texto latino oficial de dominio público. Traducciones literales libres de derechos."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=2279"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Ave Verum Corpus",
+      "subtitulo": "Himno Eucarístico (siglo XIV)",
+      "texto": [
+        "Ave, verum Corpus natum\nde María Vírgine:\nvere passum, immolátum\nin cruce pro hómine.",
+        "Cuius latus perforátum\nfluxit aqua et sánguine:\nesto nobis praegustátum\nin mortis exámine.",
+        "O Iesu dulcis, O Iesu pie,\nO Iesu Fili Maríae.\nMiserére mei. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Salve, Verdadero Cuerpo (Ave Verum Corpus)",
+      "subtitulo": "Himno Eucarístico (siglo XIV)",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Salve, verdadero Cuerpo nacido\nde la Virgen María:\nverdaderamente padeciste, inmolado\nen la cruz por el hombre.",
+        "De cuyo costado traspasado\nbrotó agua y sangre:\nsé para nosotros alimento anticipado\nen la prueba de la muerte.",
+        "Oh Jesús dulce, oh Jesús piadoso,\noh Jesús, Hijo de María.\nTen misericordia de mí. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Hail, True Body (Ave Verum Corpus)",
+      "subtitulo": "Eucharistic Hymn (14th century)",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Hail, true Body, born\nof the Virgin Mary,\nwho truly suffered, sacrificed\non the cross for mankind.",
+        "From whose pierced side\nflowed water and blood:\nbe for us a foretaste of heaven\nin the trial of death.",
+        "O sweet Jesus, O merciful Jesus,\nO Jesus, Son of Mary.\nHave mercy on me. Amen."
+      ]
+    }
+  }
+}

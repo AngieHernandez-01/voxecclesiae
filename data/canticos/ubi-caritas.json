@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "ubi-caritas",
+  "tipo": "cantico",
+  "categorias": ["liturgica", "eucaristica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["semana-santa", "todo-el-ano"],
+    "momento_misa": ["ofertorio", "comunion"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Antífona tradicional del Jueves Santo (atribuida a Paulino de Aquileya, s. VIII) — Liber Usualis",
+    "notas": "Texto latino tradicional de dominio público cantado en el lavatorio de los pies del Jueves Santo."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1085"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Ubi Caritas et Amor",
+      "subtitulo": "Antífona del Jueves Santo",
+      "texto": [
+        "Ubi cáritas et amor, Deus ibi est.",
+        "Congregávit nos in unum Christi amor.\nExsultémus et in ipso iucundémur.\nTimeámus et amémus Deum vivum.\nEt ex corde diligámus nos sincéro.",
+        "Simul ergo cum in unum congregámur:\nne nos mente dividámur, caveámus.\nCessent iúrgia malígna, cessent lites.\nEt in médio nostri sit Christus Deus.",
+        "Simul quoque cum beátis videámus\ngloriánter vultum tuum, Christe Deus:\ngáudium, quod est imménsum atque probum,\nsaécula per infiníta saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Donde hay caridad y amor (Ubi Caritas)",
+      "subtitulo": "Antífona del Jueves Santo",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Donde hay caridad y amor, allí está Dios.",
+        "Nos congregó en la unidad el amor de Cristo.\nRegocijémonos y alegrémonos en Él.\nTemamos y amemos al Dios vivo,\ny amémonos unos a otros con corazón sincero.",
+        "Cuando nos reunimos juntos en uno,\ncuidemos de no dividirnos en el alma.\nCesen las contiendas malignas, cesen las disputas,\ny en medio de nosotros esté Cristo Dios.",
+        "Y veamos también junto con los bienaventurados,\nllenos de gloria, tu rostro, Cristo Dios:\ngozo que es inmenso y verdadero,\npor los siglos infinitos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Where Charity and Love Are (Ubi Caritas)",
+      "subtitulo": "Holy Thursday Antiphon",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Where charity and love are, God is there.",
+        "The love of Christ has gathered us into one.\nLet us rejoice and be glad in him.\nLet us fear and love the living God,\nand love one another with a sincere heart.",
+        "Therefore, when we are gathered together as one,\nlet us take care not to be divided in mind.\nLet malicious quarrels cease, let strife cease,\nand let Christ our God be in our midst.",
+        "And together with the blessed may we behold\nyour face in glory, O Christ our God:\njoy that is immense and pure,\nfor endless ages of ages. Amen."
+      ]
+    }
+  }
+}

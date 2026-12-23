@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "ave-maris-stella",
+  "tipo": "cantico",
+  "categorias": ["mariana", "liturgica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "santo_o_advocacion": "Santísima Virgen María",
+    "momento_misa": ["entrada", "salida", "general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Himno mariano medieval de Vísperas (siglos VIII–IX) — Liber Usualis",
+    "notas": "Texto latino oficial de dominio público. Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción literal española en CC0."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1323"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Ave Maris Stella",
+      "subtitulo": "Himno Mariano de Vísperas",
+      "texto": [
+        "Ave, maris stella,\nDei Mater alma,\natque semper Virgo,\nfelix caeli porta.",
+        "Sumens illud Ave\nGabriélis ore,\nfunda nos in pace,\nmutans Hevae nomen.",
+        "Solve vincla reis,\nprofer lumen caecis,\nmala nostra pelle,\nbona cuncta posce.",
+        "Monstra te esse matrem,\nsumat per te preces,\nqui pro nobis natus\ntulit esse tuus.",
+        "Virgo singuláris,\ninter omnes mitis,\nnos culpis solútos\nmites fac et castos.",
+        "Vitam praesta puram,\niter para tutum,\nut vidéntes Iesum\nsemper collaetémur.",
+        "Sit laus Deo Patri,\nsummo Christo decus,\nSpirítui Sancto,\ntribus honor unus. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Salve, Estrella del Mar (Ave Maris Stella)",
+      "subtitulo": "Himno Mariano de Vísperas",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Salve, estrella del mar,\nMadre santa de Dios,\ny siempre Virgen,\ndichosa puerta del cielo.",
+        "Al recibir aquel «Ave»\nde labios de Gabriel,\ncimiéntanos en la paz,\ncambiando el nombre de Eva.",
+        "Desata las cadenas de los cautivos,\nda luz a los ciegos,\nahuyenta nuestros males\ny pídenos todos los bienes.",
+        "Muéstrate como Madre:\nreciba por ti nuestras súplicas\naquel que, nacido por nosotros,\nquiso ser hijo tuyo.",
+        "Virgen singular,\ndulce entre todas,\nlibres de nuestras culpas,\nhaznos mansos y puros.",
+        "Concédenos una vida limpia,\nprepáranos un camino seguro,\npara que, contemplando a Jesús,\nnos alegremos eternamente.",
+        "Alabanza a Dios Padre,\ngloria a Cristo altísimo,\ny al Espíritu Santo:\na los Tres, un solo honor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Hail, O Star of the Ocean (Ave Maris Stella)",
+      "subtitulo": "Marian Vespers Hymn",
+      "fuente_traduccion": "Traducción inglesa del P. Edward Caswall (1849, dominio público)",
+      "texto": [
+        "Hail, O Star of the ocean,\nGod's own Mother blest,\never sinless Virgin,\ngate of heav'nly rest.",
+        "Taking that sweet Ave,\nwhich from Gabriel came,\npeace confirm within us,\nchanging Eva's name.",
+        "Break the sinners' fetters,\nmake our blindness day,\nchase all evils from us,\nfor all blessings pray.",
+        "Show thyself a Mother,\nmay the Word divine\nborn for us thine Infant\nhear our prayers through thine.",
+        "Virgin all excelling,\nmildest of the mild,\nfree from guilt preserve us\nmeek and undefiled.",
+        "Keep our life all spotless,\nmake our way secure\ntill we find in Jesus\njoy for evermore.",
+        "Praise to God the Father,\nhonor to the Son,\nin the Holy Spirit\nbe the glory one. Amen."
+      ]
+    }
+  }
+}

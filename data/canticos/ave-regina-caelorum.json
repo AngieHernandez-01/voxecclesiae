@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "ave-regina-caelorum",
+  "tipo": "cantico",
+  "categorias": ["mariana", "cuaresma", "liturgica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["cuaresma", "semana-santa"],
+    "santo_o_advocacion": "Santísima Virgen María",
+    "momento_misa": ["salida", "general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Antífona mariana de Cuaresma (siglo XII) — Liber Usualis",
+    "notas": "Una de las cuatro antífonas marianas mayores de la Liturgia de las Horas (desde el 2 de febrero hasta el Miércoles Santo)."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1082"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Ave Regina Caelorum",
+      "subtitulo": "Antífona Mariana de Cuaresma",
+      "texto": [
+        "Ave, Regína caelórum,\nAve, Dómina Angelórum:\nSalve, radix, salve, porta,\nex qua mundo lux est orta:",
+        "Gaude, Virgo gloriósa,\nsuper omnes speciósa,\nVale, o valde decóra,\net pro nobis Christum exóra."
+      ]
+    },
+    "es-419": {
+      "titulo": "Salve, Reina de los Cielos (Ave Regina Caelorum)",
+      "subtitulo": "Antífona Mariana de Cuaresma",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Salve, Reina de los cielos,\nsalve, Señora de los ángeles:\nsalve raíz, salve puerta,\npor la cual nació la luz para el mundo:",
+        "Alégrate, Virgen gloriosa,\nhermosa sobre todas;\nsalve, oh muy agraciada,\ny ruega por nosotros a Cristo."
+      ]
+    },
+    "en": {
+      "titulo": "Hail, Queen of Heaven (Ave Regina Caelorum)",
+      "subtitulo": "Marian Antiphon of Lent",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Hail, Queen of heaven,\nhail, Lady of the angels:\nhail, root, hail, gate\nfrom which the light has arisen for the world:",
+        "Rejoice, glorious Virgin,\nlovely above all others;\nfarewell, most gracious one,\nand pray to Christ for us."
+      ]
+    }
+  }
+}

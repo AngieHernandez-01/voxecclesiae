@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "alma-redemptoris-mater",
+  "tipo": "cantico",
+  "categorias": ["mariana", "liturgica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["adviento", "navidad"],
+    "santo_o_advocacion": "Santísima Virgen María",
+    "momento_misa": ["salida", "general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Antífona mariana de Adviento y Navidad (atribuida a Hermann Contracto, s. XI) — Liber Usualis",
+    "notas": "Una de las cuatro antífonas marianas mayores de la Liturgia de las Horas (desde el primer domingo de Adviento hasta el 2 de febrero)."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1081"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Alma Redemptoris Mater",
+      "subtitulo": "Antífona Mariana de Adviento y Navidad",
+      "texto": [
+        "Alma Redemptóris Mater, quae pérvia caeli\nporta manes, et stella maris, succúrre cadénti,\nsúrgere qui curat, pópulo:",
+        "tu quae genuísti,\nnatúra miránte, tuum sanctum Genitórem,\nVirgo prius ac postérius,\nGabriélis ab ore sumens illud Ave,\npeccatórum miserére."
+      ]
+    },
+    "es-419": {
+      "titulo": "Madre del Redentor (Alma Redemptoris Mater)",
+      "subtitulo": "Antífona Mariana de Adviento y Navidad",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Madre nutricia del Redentor, que permaneces\npuerta abierta del cielo y estrella del mar, socorre al pueblo\nque cae y procura levantarse:",
+        "tú que engendraste,\nante el asombro de la naturaleza, a tu santo Creador,\nVirgen antes y después del parto,\nrecibiendo aquel «Ave» de labios de Gabriel,\nten piedad de los pecadores."
+      ]
+    },
+    "en": {
+      "titulo": "Loving Mother of the Redeemer (Alma Redemptoris Mater)",
+      "subtitulo": "Marian Antiphon of Advent and Christmas",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Loving Mother of the Redeemer, who remain\nthe accessible gate of heaven and star of the sea, aid your falling\npeople who strive to rise again:",
+        "you who bore,\nwhile nature marveled, your own holy Creator,\nVirgin before and after,\nreceiving that 'Ave' from Gabriel's lips,\nhave mercy on sinners."
+      ]
+    }
+  }
+}
