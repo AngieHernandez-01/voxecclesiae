@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "cristo-te-necesita-gabarain",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["repertorio-parroquial", "liturgica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "momento_misa": ["ofertorio", "comunion", "salida"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Pbro. Cesáreo Gabaráin — Repertorio litúrgico parroquial (OCP / Ediciones Paulinas)",
+    "notas": "Obra moderna protegida por derechos de autor. Vox Ecclesiae conserva únicamente su ficha bibliográfica y uso litúrgico, sin reproducir letra ni partitura."
+  },
+  "ficha_referencia": {
+    "autor": "Pbro. Cesáreo Gabaráin",
+    "editorial": "Oregon Catholic Press (OCP) / Ediciones Paulinas",
+    "resumen": "Canto de caridad fraterna y compromiso cristiano que invita a amar al prójimo sin distinciones como rostro de Cristo.",
+    "enlace_oficial_url": "https://www.ocp.org/"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Cristo te necesita para amar",
+      "subtitulo": "Canto de caridad — Pbro. Cesáreo Gabaráin"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "be-not-afraid-dufford",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["repertorio-parroquial", "confianza"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "cuaresma", "todo-el-ano"],
+    "momento_misa": ["comunion", "salida", "general"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Bob Dufford, S.J. (1975) — Oregon Catholic Press (OCP)",
+    "notas": "Obra moderna protegida por derechos de autor. Vox Ecclesiae conserva únicamente su ficha bibliográfica y uso litúrgico, sin reproducir letra ni partitura."
+  },
+  "ficha_referencia": {
+    "autor": "Bob Dufford, S.J.",
+    "ano": 1975,
+    "editorial": "Oregon Catholic Press (OCP)",
+    "resumen": "Canto de consuelo y confianza inspirado en Isaías 43, 2-3 y Lucas 6, 20, muy utilizado en misas en inglés, celebraciones comunitarias y exequias.",
+    "enlace_oficial_url": "https://www.ocp.org/"
+  },
+  "traducciones": {
+    "en": {
+      "titulo": "Be Not Afraid",
+      "subtitulo": "Hymn of trust — Bob Dufford, S.J. (1975)"
+    },
+    "es-419": {
+      "titulo": "No Temas (Be Not Afraid)",
+      "subtitulo": "Canto de confianza — Bob Dufford, S.J. (1975)"
+    }
+  }
+}
