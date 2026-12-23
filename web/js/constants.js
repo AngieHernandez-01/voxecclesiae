@@ -87,6 +87,8 @@ export const CATEGORY_LABELS = {
   vocacional: "Vocacional",
   ofrenda: "Ofrenda",
   confianza: "Confianza",
+  "hora-santa": "Hora Santa",
+  paz: "Paz",
   "san-jose": "San José",
   "sagrada-familia": "Sagrada Familia",
   "medalla-milagrosa": "Medalla Milagrosa",

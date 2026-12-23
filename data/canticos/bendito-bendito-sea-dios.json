@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "bendito-bendito-sea-dios",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["hora-santa", "eucaristica", "adoracion", "repertorio-parroquial"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano", "semana-santa"],
+    "momento_misa": ["adoracion", "comunion"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Canto eucarístico tradicional hispanoamericano — Cantorales parroquiales y OCP",
+    "notas": "Canto tradicional de adoración eucarística muy extendido en Latinoamérica. Se publica como ficha de repertorio sin reproducir arreglos editoriales modernos."
+  },
+  "ficha_referencia": {
+    "autor": "Tradicional hispanoamericano",
+    "editorial": "Cantorales parroquiales / OCP",
+    "resumen": "Canto popular de adoración al Santísimo Sacramento que une la alabanza de los fieles en la tierra con el canto de los ángeles en el cielo durante la Hora Santa.",
+    "enlace_oficial_url": "https://www.ocp.org/es-us/search?q=Bendito+Bendito+Bendito+Sea+Dios"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Bendito, Bendito, Bendito sea Dios",
+      "subtitulo": "Canto tradicional de Adoración y Hora Santa"
+    }
+  }
+}

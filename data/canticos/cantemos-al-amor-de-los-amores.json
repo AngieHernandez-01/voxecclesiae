@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "cantemos-al-amor-de-los-amores",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["hora-santa", "eucaristica", "adoracion", "repertorio-parroquial"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano", "semana-santa"],
+    "momento_misa": ["adoracion", "comunion"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Himno del XXII Congreso Eucarístico Internacional (Madrid, 1911) — Letra: P. Restituto del Valle; Música: Juan Ignacio Busca de Sagastizábal",
+    "notas": "Himno eucarístico emblemático de las Horas Santas en el mundo hispano. Se publica como ficha de referencia sin reproducir arreglos editoriales modernos."
+  },
+  "ficha_referencia": {
+    "autor": "P. Restituto del Valle / Juan Ignacio Busca de Sagastizábal",
+    "ano": 1911,
+    "editorial": "Cantorales parroquiales / OCP",
+    "resumen": "Gran himno eucarístico de adoración y triunfo del Amor de Cristo en la Eucaristía, cantado habitualmente en la Exposición y Bendición del Santísimo Sacramento y en Corpus Christi.",
+    "enlace_oficial_url": "https://www.ocp.org/es-us/search?q=Cantemos+al+Amor+de+los+Amores"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Cantemos al Amor de los Amores",
+      "subtitulo": "Himno Eucarístico para Hora Santa y Corpus Christi"
+    }
+  }
+}

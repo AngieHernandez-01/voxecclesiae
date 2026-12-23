@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "oh-buen-jesus-tradicional",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["hora-santa", "eucaristica", "adoracion", "repertorio-parroquial"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano", "cuaresma"],
+    "momento_misa": ["comunion", "adoracion"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Canto eucarístico tradicional hispano — Cantorales parroquiales y OCP",
+    "notas": "Se publica únicamente como ficha de referencia para Hora Santa y Comunión, sin reproducir arreglos editoriales protegidos."
+  },
+  "ficha_referencia": {
+    "autor": "Tradicional hispano",
+    "editorial": "Cantorales parroquiales / OCP",
+    "resumen": "Canto de fe y humildad ante la presencia real de Cristo en la Eucaristía, muy usado en la comunión y en momentos de silencio durante la Hora Santa.",
+    "enlace_oficial_url": "https://www.ocp.org/es-us/search?q=Oh+Buen+Jesus"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Oh Buen Jesús",
+      "subtitulo": "Canto tradicional de Comunión y Hora Santa"
+    }
+  }
+}
