@@ -39,6 +39,16 @@ test("build genera API estática y base SQLite coherentes con data/", () => {
     assert.equal(existsSync(endpointFile), true, `Falta el endpoint generado: ${item.endpoint}`);
   }
 
+  // 1b. Índice de búsqueda de texto completo
+  const searchIndexPath = join(DIST_DIR, "api", "v1", "search-index.json");
+  assert.equal(existsSync(searchIndexPath), true, "Debe existir dist/api/v1/search-index.json");
+  const searchIndex = JSON.parse(readFileSync(searchIndexPath, "utf-8")) as {
+    entries: Record<string, string>;
+  };
+  assert.equal(Object.keys(searchIndex.entries).length, entries.length);
+  assert.ok(searchIndex.entries["salve-regina"]?.includes("valle de lagrimas"));
+  assert.ok(searchIndex.entries["dios-es-fiel-taule"]?.includes("alberto taule"));
+
   // 2. Contrato SQLite
   const dbPath = join(DIST_DIR, "vox-ecclesiae.db");
   assert.equal(existsSync(dbPath), true, "Debe existir dist/vox-ecclesiae.db");
@@ -59,6 +69,7 @@ test("build genera API estática y base SQLite coherentes con data/", () => {
       db.prepare("SELECT name FROM sqlite_master WHERE type = 'index'").all() as Array<{ name: string }>
     ).map((r) => r.name);
     assert.ok(indexes.includes("idx_entries_tipo"));
+    assert.ok(indexes.includes("idx_entries_modo"));
     assert.ok(indexes.includes("idx_entries_verificacion"));
     assert.ok(indexes.includes("idx_translations_idioma"));
   } finally {

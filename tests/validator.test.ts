@@ -125,3 +125,41 @@ test("rechaza id que no coincide con el nombre del archivo", () => {
   assert.equal(res.valid, false);
   assert.ok(res.errors.some((e) => e.includes("debe coincidir")));
 });
+
+test("acepta ficha de referencia sin texto protegido y rechaza texto en referencia", () => {
+  const ref = {
+    id: "canto-ref-test",
+    tipo: "cantico",
+    modo_contenido: "referencia",
+    categorias: ["cuaresma"],
+    derechos: {
+      licencia: "derechos-reservados",
+      nivel_verificacion: "traduccion-tradicional",
+      fuente: "Editorial de prueba",
+    },
+    ficha_referencia: {
+      autor: "Autor de Prueba",
+      ano: 1982,
+      resumen: "Resumen litúrgico propio sin reproducir la letra.",
+    },
+    traducciones: {
+      "es-419": { titulo: "Canto de Prueba" },
+    },
+  };
+  const ok = validateEntry(ref, "canto-ref-test", "cantico");
+  assert.equal(ok.valid, true, ok.errors.join("; "));
+
+  const badRef = structuredClone(ref);
+  (badRef.traducciones["es-419"] as Record<string, unknown>).texto = ["Letra protegida"];
+  const fail = validateEntry(badRef, "canto-ref-test", "cantico");
+  assert.equal(fail.valid, false);
+  assert.ok(fail.errors.some((e) => e.includes("no debe incluir texto completo")));
+});
+
+test("rechaza licencia derechos-reservados en entradas de texto completo", () => {
+  const prayer = makeValidPrayer();
+  prayer.derechos.licencia = "derechos-reservados";
+  const res = validateEntry(prayer, "oratio-test", "oracion");
+  assert.equal(res.valid, false);
+  assert.ok(res.errors.some((e) => e.includes("derechos-reservados")));
+});

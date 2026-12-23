@@ -35,7 +35,7 @@ touched_data=0
 while IFS= read -r file; do
   [ -f "$file" ] || continue
   case "$file" in
-    web/*.js)
+    web/*.js|web/*/*.js)
       node --check "$file"
       ;;
     data/*.json|data/*/*.json)

@@ -57,7 +57,7 @@ npm run preview
 * **Contenidos (`data/`):** Cada archivo declara `derechos.licencia`, `derechos.fuente` y `fuente_traduccion` por idioma no latino. Solo se publican textos libres:
   * **Dominio público:** textos latinos tradicionales (oraciones comunes, himnos, colectas del Misal Romano anterior a 1962) y traducciones antiguas libres (p. ej. Edward Caswall, Gerard Manley Hopkins, Catecismo de Baltimore).
   * **CC0:** textos y traducciones elaborados para el proyecto.
-* **No se incluyen** traducciones litúrgicas modernas con derechos (Misal de ICEL en inglés, misales actuales de conferencias episcopales) ni letras o partituras de cantos modernos sin autorización expresa. Las partituras enlazadas remiten a recursos abiertos como GregoBase.
+* **No se incluyen** traducciones litúrgicas modernas con derechos (Misal de ICEL en inglés, misales actuales de conferencias episcopales) ni letras o partituras de cantos modernos sin autorización expresa. Para obras modernas útiles en repertorio parroquial existe `modo_contenido: "referencia"`, que guarda únicamente ficha bibliográfica, uso litúrgico y enlace oficial sin reproducir texto protegido. Las partituras enlazadas remiten a recursos abiertos como GregoBase.
 
 ## Aprobación eclesiástica
 
