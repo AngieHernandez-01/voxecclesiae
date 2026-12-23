@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "adeste-fideles",
+  "tipo": "cantico",
+  "categorias": ["navidad", "adoracion", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["navidad"],
+    "fecha_fiesta": "12-25",
+    "momento_misa": ["entrada", "salida", "general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Adeste Fideles (John Francis Wade, c. 1744, dominio público) — Liber Usualis",
+    "notas": "Texto latino tradicional de Navidad (dominio público). Traducción inglesa de Frederick Oakeley (1841, dominio público) y traducción literal española en CC0."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=2292"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Adeste Fideles",
+      "subtitulo": "Himno Tradicional de Navidad",
+      "texto": [
+        "Adéste fidéles, laeti triumphántes,\nveníte, veníte in Béthlehem.\nNatum vidéte Regem Angelórum.\nVeníte adorémus, veníte adorémus,\nveníte adorémus Dóminum.",
+        "Deum de Deo, lumen de lúmine,\ngestant puéllae víscera:\nDeum verum, génitum non factum.\nVeníte adorémus, veníte adorémus,\nveníte adorémus Dóminum.",
+        "Cantet nunc io, chorus Angelórum,\ncantet nunc aula caeléstium:\nGlória, glória in excélsis Deo.\nVeníte adorémus, veníte adorémus,\nveníte adorémus Dóminum.",
+        "Ergo qui natus die hodiérna,\nIesu, tibi sit glória:\nPatris aetérni Verbum caro factum.\nVeníte adorémus, veníte adorémus,\nveníte adorémus Dóminum."
+      ]
+    },
+    "es-419": {
+      "titulo": "Venid, fieles todos (Adeste Fideles)",
+      "subtitulo": "Himno Tradicional de Navidad",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Acudid, fieles, alegres y triunfantes,\nvenid, venid a Belén.\nContemplad nacido al Rey de los Ángeles.\nVenid, adoremos, venid, adoremos,\nvenid, adoremos al Señor.",
+        "Dios de Dios, luz de luz,\nlo lleva el seno de la Virgen:\nDios verdadero, engendrado, no creado.\nVenid, adoremos, venid, adoremos,\nvenid, adoremos al Señor.",
+        "Cante ahora con júbilo el coro de los Ángeles,\ncante ahora la corte celestial:\nGloria, gloria a Dios en las alturas.\nVenid, adoremos, venid, adoremos,\nvenid, adoremos al Señor.",
+        "A ti, pues, nacido en este día,\nJesús, sea dada toda gloria:\nVerbo del Padre eterno hecho carne.\nVenid, adoremos, venid, adoremos,\nvenid, adoremos al Señor."
+      ]
+    },
+    "en": {
+      "titulo": "O Come, All Ye Faithful (Adeste Fideles)",
+      "subtitulo": "Traditional Christmas Hymn",
+      "fuente_traduccion": "Traducción inglesa de Frederick Oakeley (1841, dominio público)",
+      "texto": [
+        "O come, all ye faithful, joyful and triumphant,\nO come ye, O come ye to Bethlehem.\nCome and behold him, born the King of Angels.\nO come, let us adore him, O come, let us adore him,\nO come, let us adore him, Christ the Lord.",
+        "God of God, Light of Light,\nLo, he abhors not the Virgin's womb;\nvery God, begotten, not created.\nO come, let us adore him, O come, let us adore him,\nO come, let us adore him, Christ the Lord.",
+        "Sing, choirs of angels, sing in exultation,\nsing, all ye citizens of heaven above:\nGlory to God in the highest.\nO come, let us adore him, O come, let us adore him,\nO come, let us adore him, Christ the Lord.",
+        "Yea, Lord, we greet thee, born this happy morning,\nJesus, to thee be glory given;\nWord of the Father, now in flesh appearing.\nO come, let us adore him, O come, let us adore him,\nO come, let us adore him, Christ the Lord."
+      ]
+    }
+  }
+}

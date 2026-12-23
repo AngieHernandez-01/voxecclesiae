@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "veni-sancte-spiritus-secuencia",
+  "tipo": "cantico",
+  "categorias": ["espiritu-santo", "pentecostes", "liturgica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["pascua"],
+    "fecha_fiesta": "movil",
+    "momento_misa": ["general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Sequentia de Pentecostés (atribuida a Esteban Langton, s. XIII) — Missale Romanum anterior a 1962 / Liber Usualis",
+    "notas": "Secuencia oficial latina de Pentecostés (dominio público). Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción literal española en CC0."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=997"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Veni, Sancte Spiritus (Sequentia)",
+      "subtitulo": "Secuencia de Pentecostés",
+      "texto": [
+        "Veni, Sancte Spíritus,\net emítte caélitus\nlucis tuae rádium.",
+        "Veni, pater páuperum,\nveni, dator múnerum,\nveni, lumen córdium.",
+        "Consolátor óptime,\ndulcis hospes ánimae,\ndulce refrigérium.",
+        "In labóre réquies,\nin aestu tempéries,\nin fletu solácium.",
+        "O lux beatíssima,\nreple cordis íntima\ntuórum fidélium.",
+        "Sine tuo númine,\nnihil est in hómine,\nnihil est innóxium.",
+        "Lava quod est sórdidum,\nriga quod est áridum,\nsana quod est sáuciam.",
+        "Flecte quod est rígidum,\nfove quod est frígidum,\nrege quod est dévium.",
+        "Da tuis fidélibus,\nin te confidéntibus,\nsacrum septenárium.",
+        "Da virtútis méritum,\nda salútis éxitum,\nda perénne gáudium. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Ven, Espíritu Santo (Secuencia de Pentecostés)",
+      "subtitulo": "Secuencia de Pentecostés",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Ven, Espíritu Santo,\ny envía desde el cielo\nun rayo de tu luz.",
+        "Ven, padre de los pobres,\nven, dador de los dones,\nven, luz de los corazones.",
+        "Consolador buenísimo,\ndulce huésped del alma,\ndulce alivio.",
+        "Descanso en la fatiga,\nfrescura en el ardor,\nconsuelo en el llanto.",
+        "Oh luz santísima,\nllena lo más íntimo del corazón\nde tus fieles.",
+        "Sin tu presencia divina,\nnada hay en el hombre,\nnada hay inocente.",
+        "Lava lo que está manchado,\nriega lo que está árido,\nsana lo que está herido.",
+        "Doblega lo que es rígido,\ncalienta lo que está frío,\nendereza lo que está extraviado.",
+        "Concede a tus fieles,\nque confían en ti,\ntus siete dones sagrados.",
+        "Dales el mérito de la virtud,\ndales el puerto de la salvación,\ndales el gozo eterno. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Come, Thou Holy Spirit, Come (Pentecost Sequence)",
+      "subtitulo": "Sequence for Pentecost",
+      "fuente_traduccion": "Traducción inglesa del P. Edward Caswall (1849, dominio público)",
+      "texto": [
+        "Come, thou Holy Spirit, come,\nand from thy celestial home\nshed a ray of light divine.",
+        "Come, thou Father of the poor,\ncome, thou source of all our store,\ncome, within our bosoms shine.",
+        "Thou, of comforters the best,\nthou, the soul's most welcome guest,\nsweet refreshment here below.",
+        "In our labor, rest most sweet,\ngrateful coolness in the heat,\nsolace in the midst of woe.",
+        "O most blessed Light divine,\nshine within these hearts of thine,\nand our inmost being fill.",
+        "Where thou art not, man hath naught,\nnothing good in deed or thought,\nnothing free from taint of ill.",
+        "Heal our wounds, our strength renew,\non our dryness pour thy dew,\nwash the stains of guilt away.",
+        "Bend the stubborn heart and will,\nmelt the frozen, warm the chill,\nguide the steps that go astray.",
+        "On the faithful, who adore\nand confess thee, evermore\nin thy sevenfold gift descend.",
+        "Give them virtue's sure reward,\ngive them thy salvation, Lord,\ngive them joys that never end. Amen."
+      ]
+    }
+  }
+}

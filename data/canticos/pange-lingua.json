@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "pange-lingua",
+  "tipo": "cantico",
+  "categorias": ["eucaristica", "adoracion", "liturgica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["semana-santa", "todo-el-ano"],
+    "momento_misa": ["adoracion", "comunion"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Pange Lingua Gloriosi (Santo Tomás de Aquino, s. XIII) — Liber Usualis / Missale Romanum anterior a 1962",
+    "notas": "Himno completo de seis estrofas para Jueves Santo y Corpus Christi (dominio público). Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción literal española en CC0."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1261"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Pange Lingua Gloriosi",
+      "subtitulo": "Himno Eucarístico Completo (Santo Tomás de Aquino)",
+      "texto": [
+        "Pange, lingua, gloriósi\nCórporis mystérium,\nSanguinísque pretiósi,\nquem in mundi prétium\nfructus ventris generósi\nRex effúdit géntium.",
+        "Nobis datus, nobis natus\nex intácta Vírgine,\net in mundo conversátus,\nsparso verbi sémine,\nsui moras incolátus\nmiro clausit órdine.",
+        "In suprémae nocte cenae\nrecúmbens cum frátribus,\nobserváta lege plene\ncibis in legálibus,\ncibum turbae duodénae\nse dat suis mánibus.",
+        "Verbum caro, panem verum\nverbo carnem éfficit:\nfitque sanguis Christi merum,\net si sensus déficit,\nad firmándum cor sincérum\nsola fides súfficit.",
+        "Tantum ergo Sacraméntum\nvenerémur cérnui:\net antíquum documéntum\nnovo cedat rítui:\npraestet fides suppleméntum\nsénsuum deféctui.",
+        "Genitóri, Genitóque\nlaus et iubilátio,\nsalus, honor, virtus quoque\nsit et benedíctio:\nprocedénti ab utróque\ncompar sit laudátio. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Canta, lengua, el misterio (Pange Lingua)",
+      "subtitulo": "Himno Eucarístico Completo (Santo Tomás de Aquino)",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Canta, lengua, el misterio\ndel Cuerpo glorioso\ny de la Sangre preciosa\nque, como rescate del mundo,\nel Rey de las naciones, fruto de un seno noble,\nderramó por nosotros.",
+        "Dado a nosotros, nacido para nosotros\nde una Virgen intacta,\nhabiendo vivido en el mundo\ny sembrado la semilla de la Palabra,\ncerró el tiempo de su estancia\ncon admirable disposición.",
+        "En la noche de la Última Cena,\nrecostado a la mesa con sus hermanos,\ncumplida plenamente la ley\nen los alimentos prescritos,\nse da a sí mismo con sus propias manos\ncomo alimento a los doce.",
+        "El Verbo hecho carne convierte con su palabra\nel pan verdadero en su carne,\ny el vino se vuelve Sangre de Cristo;\ny si los sentidos fallan,\npara afianzar un corazón sincero\nbasta la sola fe.",
+        "Veneremos, pues, inclinados\ntan grande Sacramento;\ny ceda la antigua figura\nel paso al nuevo rito;\npreste la fe su suplemento\na la incapacidad de los sentidos.",
+        "Al Padre y al Hijo\nsean dados alabanza y júbilo,\nsalud, honor, poder\ny bendición;\nal que procede de ambos\nsea dada igual alabanza. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Sing, My Tongue, the Savior's Glory (Pange Lingua)",
+      "subtitulo": "Complete Eucharistic Hymn (St. Thomas Aquinas)",
+      "fuente_traduccion": "Traducción inglesa del P. Edward Caswall (1849, dominio público)",
+      "texto": [
+        "Sing, my tongue, the Savior's glory,\nof his flesh the mystery sing;\nof the blood, all price exceeding,\nshed by our immortal King,\ndestined, for the world's redemption,\nfrom a noble womb to spring.",
+        "Of a pure and spotless Virgin\nborn for us on earth below,\nhe, as Man, with man conversing,\nstayed, the seeds of truth to sow;\nthen he closed in solemn order\nwondrously his life of woe.",
+        "On the night of that Last Supper,\nseated with his chosen band,\nhe, the paschal victim eating,\nfirst fulfills the Law's command;\nthen as food to all his brethren\ngives himself with his own hand.",
+        "Word-made-flesh, the bread of nature\nby his word to flesh he turns;\nwine into his blood he changes:\nwhat though sense no change discerns?\nOnly be the heart in earnest,\nfaith her lesson quickly learns.",
+        "Down in adoration falling,\nLo! the sacred Host we hail;\nLo! o'er ancient forms departing\nnewer rites of grace prevail;\nfaith for all defects supplying,\nwhere the feeble senses fail.",
+        "To the everlasting Father,\nand the Son who reigns on high,\nwith the Holy Spirit proceeding\nforth from each eternally,\nbe salvation, honor, blessing,\nmight, and endless majesty. Amen."
+      ]
+    }
+  }
+}

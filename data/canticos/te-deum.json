@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "te-deum",
+  "tipo": "cantico",
+  "categorias": ["accion-de-gracias", "trinitaria", "liturgica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "momento_misa": ["salida", "general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Hymnus Ambrosianus — Te Deum Laudamus (siglo IV) — Liber Usualis / Enchiridion Indulgentiarum",
+    "notas": "Himno solemne de acción de gracias de la Iglesia (siglo IV, dominio público) con traducciones literales en CC0."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=2295"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Te Deum Laudamus",
+      "subtitulo": "Himno de Acción de Gracias",
+      "texto": [
+        "Te Deum laudámus: te Dóminum confitémur.\nTe aetérnum Patrem omnis terra venerátur.",
+        "Tibi omnes Ángeli, tibi caeli et univérsae Potestátes,\ntibi Chérubim et Séraphim incessábili voce proclámant:\nSanctus, Sanctus, Sanctus, Dóminus Deus Sábaoth.\nPleni sunt caeli et terra maiestátis glóriae tuae.",
+        "Te gloriósus Apostolórum chorus,\nte Prophetárum laudábilis númerus,\nte Mártyrum candidátus laudat exércitus.\nTe per orbem terrárum sancta confitétur Ecclésia:\nPatrem imménsae maiestátis;\nvenerándum tuum verum et únicum Fílium;\nSanctum quoque Paráclitum Spíritum.",
+        "Tu Rex glóriae, Christe.\nTu Patris sempitérnus es Fílius.\nTu, ad liberándum susceptúrus hóminem, non horruísti Vírginis úterum.\nTu, devícto mortis acúleo, aperuísti credéntibus regna caelórum.\nTu ad déxteram Dei sedes, in glória Patris.\nIudex créderis esse ventúrus.",
+        "Te ergo quaésumus, tuis fámulis súbveni, quos pretióso sánguine redemísti.\nAetérna fac cum sanctis tuis in glória numerári.",
+        "Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuae.\nEt rege eos, et extólle illos usque in aetérnum.\nPer síngulos dies benedícimus te;\net laudámus nomen tuum in saéculum, et in saéculum saéculi.",
+        "Dignáre, Dómine, die isto sine peccáto nos custodíre.\nMiserére nostri, Dómine, miserére nostri.\nFiat misericórdia tua, Dómine, super nos, quemádmodum sperávimus in te.\nIn te, Dómine, sperávi: non confúndar in aetérnum."
+      ]
+    },
+    "es-419": {
+      "titulo": "A ti, oh Dios, te alabamos (Te Deum)",
+      "subtitulo": "Himno de Acción de Gracias",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "A ti, oh Dios, te alabamos; a ti, Señor, te reconocemos.\nA ti, eterno Padre, te venera toda la tierra.",
+        "A ti todos los Ángeles, a ti los cielos y todas las Potestades,\na ti Querubines y Serafines te proclaman sin cesar:\nSanto, Santo, Santo es el Señor, Dios de los ejércitos.\nLlenos están los cielos y la tierra de la majestad de tu gloria.",
+        "A ti te alaba el glorioso coro de los Apóstoles,\na ti la alabable multitud de los Profetas,\na ti el ejército vestido de blanco de los Mártires.\nA ti te confiesa la santa Iglesia por toda la redondez de la tierra:\nPadre de inmensa majestad;\nHijo tuyo verdadero y único, digno de adoración;\ny también Espíritu Santo Consolador.",
+        "Tú eres el Rey de la gloria, Cristo.\nTú eres el Hijo eterno del Padre.\nTú, al asumir la humanidad para liberarla, no desdeñaste el seno de la Virgen.\nTú, vencido el aguijón de la muerte, abriste a los creyentes el reino de los cielos.\nTú estás sentado a la derecha de Dios, en la gloria del Padre.\nCreemos que vendrás como Juez.",
+        "Te suplicamos, pues, que socorras a tus siervos, a quienes redimiste con tu sangre preciosa.\nHaz que seamos contados con tus santos en la gloria eterna.",
+        "Salva a tu pueblo, Señor, y bendice tu heredad.\nGobiérnalos y ensálzalos por siempre.\nDía tras día te bendecimos\ny alabamos tu nombre por los siglos y por los siglos de los siglos.",
+        "Dígnate, Señor, guardarnos sin pecado en este día.\nTen piedad de nosotros, Señor, ten piedad de nosotros.\nVenga tu misericordia, Señor, sobre nosotros, como hemos esperado en ti.\nEn ti, Señor, he esperado: no quedaré defraudado para siempre."
+      ]
+    },
+    "en": {
+      "titulo": "You Are God, We Praise You (Te Deum)",
+      "subtitulo": "Hymn of Thanksgiving",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "We praise you, O God; we acclaim you as Lord.\nAll the earth worships you, the Father everlasting.",
+        "To you all Angels, to you the heavens and all the Powers,\nto you Cherubim and Seraphim cry out with unceasing voice:\nHoly, Holy, Holy, Lord God of hosts.\nHeaven and earth are full of the majesty of your glory.",
+        "The glorious choir of the Apostles praises you,\nthe noble fellowship of the Prophets praises you,\nthe white-robed army of Martyrs praises you.\nThroughout the world the holy Church acclaims you:\nFather of majesty unbounded;\nyour venerable, true, and only Son;\nand also the Holy Spirit, the Comforter.",
+        "You, Christ, are the King of glory.\nYou are the eternal Son of the Father.\nWhen you took upon yourself to deliver mankind, you did not disdain the Virgin's womb.\nWhen you overcame the sting of death, you opened the kingdom of heaven to all believers.\nYou are seated at the right hand of God, in the glory of the Father.\nWe believe that you will come to be our Judge.",
+        "We therefore pray you, help your servants, whom you have redeemed with your precious blood.\nBring them to be numbered with your saints in glory everlasting.",
+        "Save your people, Lord, and bless your inheritance.\nGovern them and lift them up forever.\nDay by day we bless you,\nand we praise your name forever, and unto ages of ages.",
+        "Vouchsafe, O Lord, to keep us this day without sin.\nHave mercy on us, Lord, have mercy on us.\nLet your mercy be upon us, O Lord, even as we have hoped in you.\nIn you, O Lord, have I hoped: let me never be confounded."
+      ]
+    }
+  }
+}
