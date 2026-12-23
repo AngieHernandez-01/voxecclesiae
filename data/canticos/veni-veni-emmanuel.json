@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "veni-veni-emmanuel",
+  "tipo": "cantico",
+  "categorias": ["adviento", "liturgica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["adviento"],
+    "momento_misa": ["entrada", "general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Veni, Veni, Emmanuel — Paráfrasis métrica de las Antífonas de la O (Psalteriolum Cantionum Catholicarum, 1710, dominio público)",
+    "notas": "Texto latino tradicional de Adviento (1710, dominio público), con traducción inglesa de John Mason Neale (1851, dominio público) y traducción literal española en CC0."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=2291"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Veni, Veni, Emmanuel",
+      "subtitulo": "Himno de Adviento (Antífonas de la O)",
+      "texto": [
+        "Veni, veni, Emmánuel,\ncaptívum solve Ísrael,\nqui gemit in exsílio,\nprivátus Dei Fílio.\nGaude! Gaude! Emmánuel\nnascétur pro te, Ísrael!",
+        "Veni, o Iesse Vírgula,\nex hostis tuos úngula,\nde specu tuos tártari\neduc, et antro bárathri.\nGaude! Gaude! Emmánuel\nnascétur pro te, Ísrael!",
+        "Veni, veni, o Óriens,\nsoláre nos advéniens,\nnoctis depélle nébulas,\ndirásque noctis ténebras.\nGaude! Gaude! Emmánuel\nnascétur pro te, Ísrael!",
+        "Veni, Clavis Davídica,\nregna reclúde caélica,\nfac iter tutum súperum,\net claude vias ínferum.\nGaude! Gaude! Emmánuel\nnascétur pro te, Ísrael!",
+        "Veni, veni, Adónai,\nqui pópulo in Sínai\nlegem dedísti vértice\nin maiestáte glóriae.\nGaude! Gaude! Emmánuel\nnascétur pro te, Ísrael!"
+      ]
+    },
+    "es-419": {
+      "titulo": "Ven, ven, Emmanuel",
+      "subtitulo": "Himno de Adviento (Antífonas de la O)",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Ven, ven, Emmanuel,\nlibera al cautivo Israel\nque gime en el destierro,\nprivado del Hijo de Dios.\n¡Alégrate, alégrate! Emmanuel\nnacerá para ti, Israel.",
+        "Ven, oh retoño de Jesé,\nlibera a los tuyos de la garra del enemigo,\nsaca a los tuyos de la cueva del abismo\ny de la profundidad de las tinieblas.\n¡Alégrate, alégrate! Emmanuel\nnacerá para ti, Israel.",
+        "Ven, ven, oh Sol naciente,\nconsuélanos con tu llegada,\ndisipa las nieblas de la noche\ny las terribles tinieblas nocturnas.\n¡Alégrate, alégrate! Emmanuel\nnacerá para ti, Israel.",
+        "Ven, Llave de David,\nabre los reinos del cielo,\nhaz seguro el camino hacia lo alto\ny cierra los caminos del abismo.\n¡Alégrate, alégrate! Emmanuel\nnacerá para ti, Israel.",
+        "Ven, ven, Adonai,\nque en la cumbre del Sinaí\ndiste la ley a tu pueblo\nen la majestad de tu gloria.\n¡Alégrate, alégrate! Emmanuel\nnacerá para ti, Israel."
+      ]
+    },
+    "en": {
+      "titulo": "O Come, O Come, Emmanuel",
+      "subtitulo": "Advent Hymn (O Antiphons)",
+      "fuente_traduccion": "Traducción inglesa de John Mason Neale (1851, dominio público)",
+      "texto": [
+        "O come, O come, Emmanuel,\nand ransom captive Israel,\nthat mourns in lonely exile here\nuntil the Son of God appear.\nRejoice! Rejoice! Emmanuel\nshall come to thee, O Israel.",
+        "O come, thou Rod of Jesse, free\nthine own from Satan's tyranny;\nfrom depths of hell thy people save,\nand give them victory o'er the grave.\nRejoice! Rejoice! Emmanuel\nshall come to thee, O Israel.",
+        "O come, thou Dayspring, come and cheer\nour spirits by thine advent here;\ndisperse the gloomy clouds of night,\nand death's dark shadows put to flight.\nRejoice! Rejoice! Emmanuel\nshall come to thee, O Israel.",
+        "O come, thou Key of David, come,\nand open wide our heavenly home;\nmake safe the way that leads on high,\nand close the path to misery.\nRejoice! Rejoice! Emmanuel\nshall come to thee, O Israel.",
+        "O come, O come, thou Lord of might,\nwho to thy tribes, on Sinai's height,\nin ancient times didst give the law\nin cloud, and majesty, and awe.\nRejoice! Rejoice! Emmanuel\nshall come to thee, O Israel."
+      ]
+    }
+  }
+}

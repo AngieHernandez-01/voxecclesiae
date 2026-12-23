@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "victimae-paschali-laudes",
+  "tipo": "cantico",
+  "categorias": ["pascua", "liturgica", "himno-tradicional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["pascua"],
+    "fecha_fiesta": "movil",
+    "momento_misa": ["general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Sequentia de Pascua (Wipo de Borgoña, s. XI) — Missale Romanum anterior a 1962 / Liber Usualis",
+    "notas": "Secuencia latina oficial del Domingo de Resurrección (dominio público) con traducciones literales propias en CC0."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=996"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Victimae Paschali Laudes",
+      "subtitulo": "Secuencia de Pascua (siglo XI)",
+      "texto": [
+        "Víctimae pascháli laudes\nímmolent Christiáni.",
+        "Agnus redémit oves:\nChristus ínnocens Patri\nreconciliávit peccatóres.",
+        "Mors et vita duéllo\nconflixére mirándo:\ndux vitae mórtuus, regnat vivus.",
+        "Dic nobis María,\nquid vidísti in via?\nSepúlcrum Christi vivéntis,\net glóriam vidi resurgéntis:",
+        "Angélicos testes,\nsudárium, et vestes.\nSurréxit Christus spes mea:\npraecédet suos in Galilaéam.",
+        "Scimus Christum surrexísse\na mórtuis vere:\ntu nobis, victor Rex, miserére. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Ofrezcan los cristianos alabanzas (Secuencia de Pascua)",
+      "subtitulo": "Secuencia del Domingo de Resurrección",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Ofrezcan los cristianos\nalabanzas de sacrificio a la Víctima pascual.",
+        "El Cordero redimió a las ovejas:\nCristo inocente reconcilió\na los pecadores con el Padre.",
+        "La muerte y la vida combatieron\nen un duelo admirable:\nel Señor de la vida, muerto, reina vivo.",
+        "Dinos, María,\n¿qué has visto en el camino?\nVi el sepulcro de Cristo viviente\ny la gloria del que resucita:",
+        "los testigos angélicos,\nel sudario y las vestiduras.\nResucitó Cristo, mi esperanza;\nprecederá a los suyos en Galilea.",
+        "Sabemos que Cristo resucitó\nverdaderamente de entre los muertos:\ntú, Rey vencedor, ten piedad de nosotros. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "To the Paschal Victim (Easter Sequence)",
+      "subtitulo": "Sequence for Easter Sunday",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "To the Paschal Victim,\nlet Christians offer a sacrifice of praise.",
+        "The Lamb has redeemed the sheep:\ninnocent Christ has reconciled\nsinners to the Father.",
+        "Death and life contended\nin a stupendous duel:\nthe Prince of life, who died, now reigns alive.",
+        "Tell us, Mary,\nwhat did you see along the way?\nI saw the tomb of the living Christ,\nand the glory of his rising:",
+        "angelic witnesses,\nthe shroud and burial cloths.\nChrist, my hope, has risen;\nhe will go before his own into Galilee.",
+        "We know that Christ has truly risen\nfrom the dead:\nhave mercy on us, O victorious King. Amen."
+      ]
+    }
+  }
+}

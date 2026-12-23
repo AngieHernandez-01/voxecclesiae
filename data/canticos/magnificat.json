@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "magnificat",
+  "tipo": "cantico",
+  "categorias": ["mariana", "accion-de-gracias", "liturgica", "basicas"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "santo_o_advocacion": "Santísima Virgen María",
+    "momento_misa": ["general"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Cántico de la Virgen María (Lc 1, 46-55), Biblia Sacra Vulgata — Liturgia de las Horas (Vísperas)",
+    "notas": "Texto latino de la Vulgata (dominio público) con traducciones literales propias en CC0."
+  },
+  "recursos": {
+    "partitura_url": "https://gregobase.selapa.net/chant.php?id=1093"
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Magnificat",
+      "subtitulo": "Canticum Beatae Mariae Virginis (Lc 1, 46-55)",
+      "texto": [
+        "Magníficat ánima mea Dóminum,\net exsultávit spíritus meus in Deo salutári meo.",
+        "Quia respéxit humilitátem ancíllae suae:\necce enim ex hoc beátam me dicent omnes generatiónes.",
+        "Quia fecit mihi magna qui potens est,\net sanctum nomen eius.\nEt misericórdia eius a progénie in progénies timéntibus eum.",
+        "Fecit poténtiam in bráchio suo,\ndispérsit supérbos mente cordis sui.\nDepósuit poténtes de sede et exaltávit húmiles.",
+        "Esuriéntes implévit bonis\net dívites dimísit inánes.\nSuscépit Ísrael púerum suum, recordátus misericórdiae suae,",
+        "sicut locútus est ad patres nostros,\nÁbraham et sémini eius in saécula."
+      ]
+    },
+    "es-419": {
+      "titulo": "Proclama mi alma la grandeza del Señor (Magnificat)",
+      "subtitulo": "Cántico de la Santísima Virgen María (Lc 1, 46-55)",
+      "fuente_traduccion": "Traducción literal de la Vulgata hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Engrandece mi alma al Señor,\ny se alegra mi espíritu en Dios, mi Salvador.",
+        "Porque ha mirado la humildad de su esclava:\ndesde ahora me llamarán dichosa todas las generaciones.",
+        "Porque el Poderoso ha hecho obras grandes por mí,\ny su nombre es santo.\nSu misericordia llega de generación en generación a quienes le temen.",
+        "Desplegó la fuerza de su brazo,\ndispersó a los soberbios de corazón.\nDerribó del trono a los poderosos y enalteció a los humildes.",
+        "A los hambrientos los colmó de bienes\ny a los ricos los despidió vacíos.\nAuxilió a Israel, su siervo, acordándose de su misericordia,",
+        "como lo había prometido a nuestros padres,\na Abraham y a su descendencia para siempre."
+      ]
+    },
+    "en": {
+      "titulo": "My Soul Magnifies the Lord (Magnificat)",
+      "subtitulo": "Canticle of the Blessed Virgin Mary (Lk 1:46-55)",
+      "fuente_traduccion": "Literal English translation from the Vulgate for Vox Ecclesiae (CC0)",
+      "texto": [
+        "My soul magnifies the Lord,\nand my spirit rejoices in God my Savior.",
+        "For he has looked upon the lowliness of his handmaid:\nbehold, from now on all generations will call me blessed.",
+        "For he who is mighty has done great things for me,\nand holy is his name.\nAnd his mercy is from generation to generation to those who fear him.",
+        "He has shown strength with his arm,\nhe has scattered the proud in the thoughts of their hearts.\nHe has cast down the mighty from their thrones and lifted up the humble.",
+        "He has filled the hungry with good things\nand sent the rich away empty.\nHe has helped his servant Israel, remembering his mercy,",
+        "just as he spoke to our fathers,\nto Abraham and to his descendants forever."
+      ]
+    }
+  }
+}
