@@ -15,6 +15,7 @@ const VALID_LICENSES = new Set<LicenseType>([
   "cc-by",
   "cc-by-sa",
   "uso-pastoral-no-comercial",
+  "derechos-reservados",
 ]);
 const VALID_VERIFICATIONS = new Set<VerificationLevel>([
   "oficial-liturgico",
@@ -77,6 +78,11 @@ export function validateEntry(
     errors.push(`El campo 'tipo' ('${obj.tipo}') no coincide con la carpeta ('${expectedType}').`);
   }
 
+  const contentMode = obj.modo_contenido === undefined ? "completo" : obj.modo_contenido;
+  if (contentMode !== "completo" && contentMode !== "referencia") {
+    errors.push("El campo 'modo_contenido' debe ser 'completo' o 'referencia'.");
+  }
+
   if (!isStringArray(obj.categorias, 1)) {
     errors.push("El campo 'categorias' debe ser un arreglo con al menos una categoría.");
   }
@@ -88,6 +94,10 @@ export function validateEntry(
     const d = obj.derechos as Record<string, unknown>;
     if (typeof d.licencia !== "string" || !VALID_LICENSES.has(d.licencia as LicenseType)) {
       errors.push("El campo 'derechos.licencia' no es válido.");
+    } else if (d.licencia === "derechos-reservados" && contentMode !== "referencia") {
+      errors.push(
+        "La licencia 'derechos-reservados' solo se permite en fichas de repertorio ('modo_contenido': 'referencia') sin texto protegido.",
+      );
     }
     if (
       typeof d.nivel_verificacion !== "string" ||
@@ -131,9 +141,51 @@ export function validateEntry(
     }
   }
 
+  // Ficha de referencia (obligatoria en modo referencia)
+  if (contentMode === "referencia") {
+    if (typeof obj.ficha_referencia !== "object" || obj.ficha_referencia === null) {
+      errors.push("El objeto 'ficha_referencia' es obligatorio cuando 'modo_contenido' es 'referencia'.");
+    } else {
+      const ref = obj.ficha_referencia as Record<string, unknown>;
+      if (!isNonEmptyString(ref.autor)) {
+        errors.push("Falta 'ficha_referencia.autor'.");
+      }
+      if (!isNonEmptyString(ref.resumen)) {
+        errors.push("Falta 'ficha_referencia.resumen'.");
+      }
+      if (ref.ano !== undefined && (typeof ref.ano !== "number" || !Number.isInteger(ref.ano))) {
+        errors.push("'ficha_referencia.ano' debe ser un año entero.");
+      }
+    }
+  }
+
   // Traducciones
   if (typeof obj.traducciones !== "object" || obj.traducciones === null || Array.isArray(obj.traducciones)) {
     errors.push("El objeto 'traducciones' es obligatorio.");
+  } else if (contentMode === "referencia") {
+    const trads = obj.traducciones as Record<string, unknown>;
+    const langKeys = Object.keys(trads);
+    if (langKeys.length === 0) {
+      errors.push("Una ficha de referencia debe incluir al menos un título en 'traducciones'.");
+    }
+    for (const lang of langKeys) {
+      if (!LANG_RE.test(lang)) {
+        errors.push(`Código de idioma BCP 47 inválido: '${lang}'.`);
+      }
+      const t = trads[lang] as Record<string, unknown> | null;
+      if (typeof t !== "object" || t === null) {
+        errors.push(`La entrada 'traducciones.${lang}' debe ser un objeto.`);
+        continue;
+      }
+      if (!isNonEmptyString(t.titulo)) {
+        errors.push(`Falta 'traducciones.${lang}.titulo'.`);
+      }
+      if ("texto" in t || "dias" in t || "oracion_inicial" in t || "oracion_final" in t) {
+        errors.push(
+          `Una ficha de referencia ('traducciones.${lang}') no debe incluir texto completo ni días para respetar los derechos de autor.`,
+        );
+      }
+    }
   } else {
     const trads = obj.traducciones as Record<string, unknown>;
     const langKeys = Object.keys(trads);

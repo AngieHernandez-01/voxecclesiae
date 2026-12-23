@@ -1,5 +1,7 @@
 export type EntryType = "oracion" | "cantico" | "novena";
 
+export type ContentMode = "completo" | "referencia";
+
 export type LiturgicalSeason =
   | "adviento"
   | "navidad"
@@ -22,7 +24,8 @@ export type LicenseType =
   | "cc0"
   | "cc-by"
   | "cc-by-sa"
-  | "uso-pastoral-no-comercial";
+  | "uso-pastoral-no-comercial"
+  | "derechos-reservados";
 
 export type VerificationLevel =
   | "oficial-liturgico"
@@ -73,31 +76,55 @@ export interface NovenaTranslation {
   fuente_traduccion?: string;
 }
 
+export interface ReferenceInfo {
+  autor: string;
+  ano?: number;
+  editorial?: string;
+  resumen: string;
+  enlace_oficial_url?: string;
+}
+
+export interface ReferenceTranslation {
+  titulo: string;
+  subtitulo?: string;
+}
+
 export interface BaseEntry {
   $schema?: string;
   id: string;
   tipo: EntryType;
+  modo_contenido?: ContentMode;
   categorias: string[];
   metadatos_liturgicos?: LiturgicalMetadata;
   derechos: RightsInfo;
   recursos?: ExternalResources;
+  ficha_referencia?: ReferenceInfo;
 }
 
 export interface TextEntry extends BaseEntry {
   tipo: "oracion" | "cantico";
+  modo_contenido?: "completo";
   traducciones: Record<string, TextTranslation>;
 }
 
 export interface NovenaEntry extends BaseEntry {
   tipo: "novena";
+  modo_contenido?: "completo";
   traducciones: Record<string, NovenaTranslation>;
 }
 
-export type VoxEntry = TextEntry | NovenaEntry;
+export interface ReferenceEntry extends BaseEntry {
+  modo_contenido: "referencia";
+  ficha_referencia: ReferenceInfo;
+  traducciones: Record<string, ReferenceTranslation>;
+}
+
+export type VoxEntry = TextEntry | NovenaEntry | ReferenceEntry;
 
 export interface CatalogItem {
   id: string;
   tipo: EntryType;
+  modo_contenido: ContentMode;
   categorias: string[];
   idiomas: string[];
   titulos: Record<string, string>;
@@ -106,5 +133,6 @@ export interface CatalogItem {
   nivel_verificacion: VerificationLevel;
   fuente: string;
   metadatos_liturgicos?: LiturgicalMetadata;
+  ficha_referencia?: ReferenceInfo;
   endpoint: string;
 }

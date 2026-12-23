@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "dios-es-fiel-taule",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["cuaresma", "repertorio-parroquial"],
+  "metadatos_liturgicos": {
+    "tiempos": ["cuaresma"],
+    "momento_misa": ["entrada", "comunion"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Pbro. Alberto Taulé (1982), Producciones El Señor es mi luz — Repertorio litúrgico de Cuaresma",
+    "notas": "Obra moderna protegida por derechos de autor. Vox Ecclesiae conserva únicamente su ficha bibliográfica y uso litúrgico, sin reproducir letra ni partitura."
+  },
+  "ficha_referencia": {
+    "autor": "Pbro. Alberto Taulé",
+    "ano": 1982,
+    "editorial": "Producciones El Señor es mi luz / OCP / PAX",
+    "resumen": "Canto litúrgico cuaresmal inspirado en la Alianza del Éxodo, la llamada de los profetas, el camino por el desierto y la entrega redentora de Cristo en el Calvario."
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Dios es fiel",
+      "subtitulo": "Canto de Cuaresma — Pbro. Alberto Taulé (1982)"
+    }
+  }
+}
