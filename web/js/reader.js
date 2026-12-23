@@ -148,7 +148,7 @@ function renderReferenceBody(entry, container) {
     link.href = ref.enlace_oficial_url;
     link.target = "_blank";
     link.rel = "noopener";
-    link.textContent = "Abrir fuente / editorial oficial";
+    link.textContent = "Ver ficha y partitura en editorial oficial ↗";
     box.appendChild(link);
   }
 
