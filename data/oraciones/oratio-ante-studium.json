@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "oratio-ante-studium",
+  "tipo": "oracion",
+  "categorias": ["santos", "doctores-iglesia", "estudio", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "fecha_fiesta": "01-28",
+    "santo_o_advocacion": "Santo Tomás de Aquino"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Oratio ante studium — Santo Tomás de Aquino (siglo XIII, dominio público)",
+    "notas": "Texto latino tradicional atribuido a Santo Tomás de Aquino (dominio público) con traducciones literales en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Oratio ante studium",
+      "subtitulo": "Santo Tomás de Aquino",
+      "texto": [
+        "Creátor ineffábilis, qui de thesáuris sapiéntiae tuae tres Angelórum hierarchías designásti et eas super caelum empýreum miro órdine collocásti atque univérsi partes elegantíssime distribuísti:",
+        "Tu, inquam, qui verus fons lúminis et sapiéntiae díceris ac superéminens princípium, infúndere dignéris super intelléctus mei ténebras tuae rádium claritátis, dúplices, in quibus natus sum, a me rémovens ténebras, peccátum scílicet et ignorántiam.",
+        "Tu, qui linguas infántium facis disértas, linguam meam erúdias atque in lábiis meis grátiam tuae benedictiónis infúndas.",
+        "Da mihi intelligéndi acúmen, retinéndi capacitátem, addiscéndi modum et facilitátem, interpretándi subtilitátem, loquéndi grátiam copiósam.",
+        "Ingréssum ínstruas, progréssum dírigas, egréssum cómpleas. Tu, qui es verus Deus et homo, qui vivis et regnas in saécula saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Oración antes del estudio",
+      "subtitulo": "Santo Tomás de Aquino",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Creador inefable, que de los tesoros de tu sabiduría dispusiste tres jerarquías de ángeles y las colocaste con orden admirable sobre el cielo empíreo, y distribuiste con suma armonía todas las partes del universo:",
+        "Tú, verdadera fuente de luz y sabiduría y principio soberano, dígnate infundir sobre las tinieblas de mi entendimiento un rayo de tu claridad, apartando de mí la doble oscuridad en que nací: el pecado y la ignorancia.",
+        "Tú, que haces elocuente la lengua de los niños, instruye mi lengua y derrama en mis labios la gracia de tu bendición.",
+        "Dame agudeza para entender, capacidad para retener, método y facilidad para aprender, sutileza para interpretar y abundante gracia para expresarme.",
+        "Dispón el comienzo, dirige el progreso y corona el final. Tú, que eres verdadero Dios y hombre, y vives y reinas por los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Prayer Before Study",
+      "subtitulo": "Saint Thomas Aquinas",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Ineffable Creator, who from the treasures of your wisdom established three hierarchies of angels and placed them in marvelous order above the empyrean heaven, and most beautifully arranged all parts of the universe:",
+        "You, who are called the true fountain of light and wisdom and the supreme origin of all things, deign to shed upon the darkness of my intellect a ray of your radiance, removing from me the twofold darkness in which I was born: sin and ignorance.",
+        "You, who make eloquent the tongues of children, instruct my tongue and pour upon my lips the grace of your blessing.",
+        "Grant me keenness in understanding, capacity for retaining, method and ease in learning, subtlety in interpreting, and abundant grace in speaking.",
+        "Order the beginning, direct the progress, and bring to completion the ending. You, who are true God and man, who live and reign forever and ever. Amen."
+      ]
+    }
+  }
+}

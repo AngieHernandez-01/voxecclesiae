@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "actus-spei",
+  "tipo": "oracion",
+  "categorias": ["basicas", "virtudes", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Enchiridion Indulgentiarum — Fórmula tradicional del Acto de Esperanza",
+    "notas": "Fórmula clásica en latín (dominio público) con traducciones literales libres en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Actus Spei",
+      "texto": [
+        "Dómine Deus, spero per grátiam tuam remissiónem ómnium peccatórum,",
+        "et post hanc vitam aetérnam felicitátem me esse consecutúrum: quia tu promisísti, qui es infiníte potens, fidélis, benígnus, et miséricors.",
+        "In hac spe vívere et mori státuo. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Acto de Esperanza",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Señor Dios, espero por tu gracia el perdón de todos mis pecados,",
+        "y alcanzar después de esta vida la felicidad eterna, porque tú lo has prometido, tú que eres infinitamente poderoso, fiel, bondadoso y misericordioso.",
+        "En esta esperanza decido vivir y morir. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Act of Hope",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Lord God, I hope by your grace for the pardon of all my sins,",
+        "and after this life to attain eternal happiness, because you have promised it, who are infinitely powerful, faithful, kind, and merciful.",
+        "In this hope I resolve to live and die. Amen."
+      ]
+    }
+  }
+}
