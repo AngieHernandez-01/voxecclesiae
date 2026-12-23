@@ -1,0 +1,252 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-medalla-milagrosa",
+  "tipo": "novena",
+  "categorias": ["mariana", "novena-fija", "medalla-milagrosa"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "11-27",
+    "santo_o_advocacion": "Nuestra Señora de la Medalla Milagrosa"
+  },
+  "derechos": {
+    "licencia": "cc0",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional de Nuestra Señora de la Medalla Milagrosa (27 de noviembre, apariciones a Santa Catalina Labouré en 1830)",
+    "notas": "Incluye la jaculatoria oficial revelada en 1830 ('Oh María, sin pecado concebida...'). Los 9 días siguen el recorrido clásico de las apariciones y simbolismo de la Medalla, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Beatam Mariam Virginem a Numismate Mirabili",
+      "subtitulo": "Praeparatio ad festum diei 27 Novembris",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "O María, sine labe concépta, ora pro nobis qui confúgimus ad te."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Prima Apparitio",
+          "oracion": [
+            "Virgo Immaculáta, quae Sanctae Catharínae Labouré benigníssime apparuísti, áperi corda nostra ad vocem Dei audiéndam."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Gratiae non Petitae",
+          "oracion": [
+            "Mater misericórdiae, doce nos cum fidúcia filiáli grátias petere quas Dóminus per manus tuas elargíri vult."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Signum Numismatis",
+          "oracion": [
+            "Virgo potens, fac ut Numísma tuum sit nobis signum fidei, protectiónis et fidelitátis erga Christum."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Radii Gratiae",
+          "oracion": [
+            "Mater grátiae divínae, illúmina tenébras nostras rádiis lucis quae de mánibus tuis effúnduntur."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Victoria super Serpentem",
+          "oracion": [
+            "Regina caeli, quae caput serpéntis cónteris, défende nos a peccáto et ab ómnibus insídiis malígni."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Crux et Littera M",
+          "oracion": [
+            "Mater dolorósa, quae sub cruce Iesu stetísti, fortífica nos ut crucem nostram quotidiánam cum amóre ferámus."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Corda Iesu et Mariae",
+          "oracion": [
+            "O Cor Immaculátum Maríae, uni corda nostra Sacratíssimo Cordi Iesu in caritáte et reparatióne."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Duodecim Stellae",
+          "oracion": [
+            "Mater Ecclésiae, corona duódecim stellárum ornáta, intercéde pro unitáte et sanctitáte totíus Ecclésiae."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Consecratio et Fiducia",
+          "oracion": [
+            "O María a Numísmate Mirábili, tibi nos totos consecrámus; impetra nobis perseverántiam usque in finem."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "O María, sine labe concépta, ora pro nobis qui confúgimus ad te. (Ter)",
+        "Orémus. Dómine Iesu Christe, qui Beatíssimam Vírginem Maríam Matrem tuam ab orígine immaculátam innúmeris miráculis claréscere voluísti: concéde, ut, eiúsdem patrocínium semper implorántes, gáudia consequámur aetérna. Qui vivis et regnas in saécula saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a la Virgen de la Medalla Milagrosa",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparación para la fiesta del 27 de noviembre",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — La Primera Aparición",
+          "oracion": [
+            "Virgen Inmaculada, que te apareciste con ternura a Santa Catalina Labouré, abre nuestro corazón para escuchar la voz de Dios."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Las Gracias que Nadie Pide",
+          "oracion": [
+            "Madre de misericordia, enséñanos a pedir con confianza filial las gracias que el Señor desea derramar por tus manos."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — El Signo de la Medalla",
+          "oracion": [
+            "Virgen poderosa, haz que tu Medalla sea para nosotros signo de fe, protección y fidelidad constante a Cristo."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Los Rayos de Gracia",
+          "oracion": [
+            "Madre de la divina gracia, ilumina nuestras tinieblas interiores con los rayos de luz que brotan de tus manos abiertas."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Victoria sobre la Serpiente",
+          "oracion": [
+            "Reina del cielo, que aplastas la cabeza de la serpiente, defiéndenos del pecado y de todas las asechanzas del maligno."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — La Cruz y la Letra M",
+          "oracion": [
+            "Madre dolorosa, que permaneciste al pie de la cruz de Jesús, fortalécenos para cargar nuestra cruz diaria con amor."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Los Corazones de Jesús y María",
+          "oracion": [
+            "Oh Corazón Inmaculado de María, une nuestros corazones al Sagrado Corazón de Jesús en amor y reparación."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Las Doce Estrellas",
+          "oracion": [
+            "Madre de la Iglesia, coronada de doce estrellas, intercede por la unidad y la santidad de toda la Iglesia."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Consagración y Confianza",
+          "oracion": [
+            "Oh Virgen de la Medalla Milagrosa, nos consagramos enteramente a ti; alcánzanos la perseverancia final."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oh María, sin pecado concebida, ruega por nosotros que recurrimos a ti. (Tres veces)",
+        "Oremos. Señor Jesucristo, que quisiste que la bienaventurada Virgen María, tu Madre, inmaculada desde su origen, resplandeciera por innumerables milagros, concédenos que, implorando siempre su protección, alcancemos los gozos eternos. Tú que vives y reinas por los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Our Lady of the Miraculous Medal",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción inglesa tradicional (dominio público)",
+      "subtitulo": "Preparation for the Feast of November 27",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "O Mary, conceived without sin, pray for us who have recourse to thee."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — The First Apparition",
+          "oracion": [
+            "Immaculate Virgin, who lovingly appeared to Saint Catherine Labouré, open our hearts to listen to the voice of God."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — The Graces Unasked",
+          "oracion": [
+            "Mother of mercy, teach us to ask with filial trust for the graces the Lord desires to pour forth through your hands."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — The Sign of the Medal",
+          "oracion": [
+            "Virgin most powerful, let your Medal be for us a sign of faith, protection, and steadfast fidelity to Christ."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — The Rays of Grace",
+          "oracion": [
+            "Mother of divine grace, enlighten our inner darkness with the rays of light streaming from your open hands."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Victory over the Serpent",
+          "oracion": [
+            "Queen of heaven, who crushes the serpent's head, defend us from sin and from every snare of the evil one."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — The Cross and the Letter M",
+          "oracion": [
+            "Sorrowful Mother, who stood beneath the cross of Jesus, strengthen us to carry our daily cross with love."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — The Hearts of Jesus and Mary",
+          "oracion": [
+            "O Immaculate Heart of Mary, unite our hearts to the Most Sacred Heart of Jesus in love and reparation."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — The Twelve Stars",
+          "oracion": [
+            "Mother of the Church, crowned with twelve stars, intercede for the unity and holiness of the entire Church."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Consecration and Trust",
+          "oracion": [
+            "O Mary of the Miraculous Medal, we consecrate ourselves wholly to you; obtain for us the grace of final perseverance."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "O Mary, conceived without sin, pray for us who have recourse to thee. (Three times)",
+        "Let us pray. O Lord Jesus Christ, who hast vouchsafed to glorify by numberless miracles the Blessed Virgin Mary, thy Mother, immaculate from the first moment of her conception, grant that all who devoutly implore her protection on earth may eternally enjoy thy presence in heaven. Who livest and reignest world without end. Amen."
+      ]
+    }
+  }
+}

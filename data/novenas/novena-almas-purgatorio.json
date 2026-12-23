@@ -1,0 +1,252 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-almas-purgatorio",
+  "tipo": "novena",
+  "categorias": ["difuntos", "purgatorio", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "11-02",
+    "santo_o_advocacion": "Benditas Almas del Purgatorio (Fieles Difuntos)"
+  },
+  "derechos": {
+    "licencia": "cc0",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición católica de sufragio por los fieles difuntos (2 de noviembre) — Invocación 'Requiem aeternam' y colecta litúrgica",
+    "notas": "Incluye las invocaciones oficiales 'Requiem aeternam' y la colecta por los fieles difuntos. Los 9 días recorren las intenciones clásicas de sufragio, marcados como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena pro Animabus in Purgatorio",
+      "subtitulo": "Suffragia pro fidelibus defunctis (2 Novembris)",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "De profúndis clamávi ad te, Dómine; Dómine, exáudi vocem meam."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Pro Parentibus et Familiaribus Defunctis",
+          "oracion": [
+            "Dómine miséricors, réspice ánimas paréntum et familiárium nostrórum defúnctorum, et eis lucem perpétuam dona."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Pro Sacerdotibus et Religiosis Defunctis",
+          "oracion": [
+            "Dómine Iesu, Pastor bone, admitte in gáudium tuum sacerdótes et religiósos qui tibi in Ecclésia ministravérunt."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Pro Animabus Maxime Derelictis",
+          "oracion": [
+            "Dómine clemens, miserére animárum quae in purgatório a nullo in terra commemorántur, et eas cito líbera."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Pro Benefactoribus et Amicis",
+          "oracion": [
+            "Dómine benígne, retribue vitam aetérnam ómnibus benefactóribus et amícis nostris qui in pace Christi obierunt."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Pro Eis qui Subito Mortui Sunt",
+          "oracion": [
+            "Dómine, fons misericórdiae, suscípe in sinu tuo ánimas eórum qui morte subitánea de hoc saéculo migravérunt."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Pro Defunctis qui Fidem Custodierunt",
+          "oracion": [
+            "Dómine, qui es resurrectio et vita, purífica eos qui cum signo fidei dormiunt in somno pacis."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Pro Eis qui Nobis Nocuerunt",
+          "oracion": [
+            "Dómine pacis, ignósce ómnibus qui in vita nobis nocuérunt, eosque in regnum misericórdiae tuae recípe."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Pro Animabus Proximis Liberationi",
+          "oracion": [
+            "Dómine Iesu, per intercessiónem Beátae Maríae Vírginis, pérduc hodie ad caelum ánimas quae liberationi sunt próximae."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Pro Omnibus Fidelibus Defunctis",
+          "oracion": [
+            "Dómine Deus, ómnium fidélium defunctórum réquies, da eis locum refrigérii, lucis et pacis. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. Réquiem aetérnam dona eis, Dómine.\nR. Et lux perpétua lúceat eis. Requiéscant in pace. Amen.",
+        "Orémus. Fidélium, Deus, ómnium Cónditor et Redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum, ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur. Qui vivis et regnas in saécula saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena por las Benditas Almas del Purgatorio",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Sufragio por los fieles difuntos (2 de noviembre)",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Desde lo hondo a ti grito, Señor; Señor, escucha mi voz."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Por Nuestros Padres y Familiares Difuntos",
+          "oracion": [
+            "Señor misericordioso, mira con compasión a las almas de nuestros padres y familiares difuntos, y concédeles la luz perpetua."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Por los Sacerdotes y Religiosos Difuntos",
+          "oracion": [
+            "Señor Jesús, Buen Pastor, recibe en tu alegría a los sacerdotes y religiosos que te sirvieron en la Iglesia."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Por las Almas Más Abandonadas",
+          "oracion": [
+            "Señor clemente, ten piedad de las almas del purgatorio por las que nadie ora en la tierra, y libéralas pronto."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Por Nuestros Bienhechores y Amigos",
+          "oracion": [
+            "Señor bondadoso, premia con la vida eterna a todos nuestros bienhechores y amigos que partieron en la paz de Cristo."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Por Quienes Murieron Repentinamente",
+          "oracion": [
+            "Señor, fuente de misericordia, acoge en tu seno a las almas de quienes partieron de este mundo con muerte repentina."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Por Quienes Guardaron la Fe",
+          "oracion": [
+            "Señor, que eres la resurrección y la vida, purifica a cuantos duermen el sueño de la paz marcados con el signo de la fe."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Por Quienes Nos Ofendieron",
+          "oracion": [
+            "Señor de la paz, perdona a todos los que nos ofendieron en vida y recíbelos en el reino de tu misericordia."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Por las Almas Más Próximas a Salir",
+          "oracion": [
+            "Señor Jesús, por intercesión de la Santísima Virgen María, lleva hoy al cielo a las almas más cercanas a su liberación."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Por Todos los Fieles Difuntos",
+          "oracion": [
+            "Señor Dios, descanso de todos los fieles difuntos, concédeles el lugar del consuelo, de la luz y de la paz. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. Dales, Señor, el descanso eterno.\nR. Y brille para ellos la luz perpetua. Descansen en paz. Amén.",
+        "Oremos. Oh Dios, Creador y Redentor de todos los fieles, concede a las almas de tus siervos y siervas el perdón de todos sus pecados, para que, por medio de piadosas súplicas, obtengan la indulgencia que siempre desearon. Tú que vives y reinas por los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena for the Holy Souls in Purgatory",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Prayers for the Faithful Departed (November 2)",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Out of the depths I cry to you, O Lord; Lord, hear my voice."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — For Deceased Parents and Family Members",
+          "oracion": [
+            "Merciful Lord, look with compassion upon the souls of our deceased parents and relatives, and grant them perpetual light."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — For Deceased Priests and Religious",
+          "oracion": [
+            "Lord Jesus, Good Shepherd, welcome into your joy the priests and religious who served you in the Church."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — For the Most Forgotten Souls",
+          "oracion": [
+            "Gracious Lord, have mercy on the souls in purgatory whom no one on earth remembers, and swiftly deliver them."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — For Benefactors and Friends",
+          "oracion": [
+            "Bountiful Lord, reward with eternal life all our benefactors and friends who have departed in the peace of Christ."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — For Those Who Died Suddenly",
+          "oracion": [
+            "Lord, fountain of mercy, receive into your embrace the souls of those who passed from this world by sudden death."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — For Those Who Kept the Faith",
+          "oracion": [
+            "Lord, who are the resurrection and the life, purify all who rest in the sleep of peace marked with the sign of faith."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — For Those Who Wronged Us",
+          "oracion": [
+            "Lord of peace, forgive all who offended us in life and welcome them into the kingdom of your mercy."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — For Souls Nearest to Release",
+          "oracion": [
+            "Lord Jesus, through the intercession of the Blessed Virgin Mary, bring today into heaven the souls closest to their release."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — For All the Faithful Departed",
+          "oracion": [
+            "Lord God, rest of all the faithful departed, grant them a place of refreshment, light, and peace. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. Eternal rest grant unto them, O Lord.\nR. And let perpetual light shine upon them. May they rest in peace. Amen.",
+        "Let us pray. O God, the Creator and Redeemer of all the faithful, grant to the souls of thy servants departed the remission of all their sins, that through pious supplications they may obtain the pardon which they have always desired. Who livest and reignest world without end. Amen."
+      ]
+    }
+  }
+}

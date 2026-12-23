@@ -25,6 +25,7 @@
     },
     "es-419": {
       "titulo": "Padrenuestro",
+      "fuente_traduccion": "Versión tradicional en español de uso común en la Iglesia (dominio público)",
       "texto": [
         "Padre nuestro, que estás en el cielo, santificado sea tu Nombre;",
         "venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo.",
@@ -35,6 +36,7 @@
     },
     "en": {
       "titulo": "Our Father",
+      "fuente_traduccion": "Traducción inglesa tradicional (dominio público)",
       "texto": [
         "Our Father, who art in heaven, hallowed be thy name;",
         "thy kingdom come, thy will be done on earth as it is in heaven.",

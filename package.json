@@ -8,9 +8,12 @@
     "node": ">=22.13.0"
   },
   "scripts": {
+    "setup:hooks": "git config core.hooksPath .githooks && chmod +x .githooks/pre-commit .githooks/pre-push",
+    "lint:syntax": "node --check web/sw.js web/js/constants.js web/js/storage.js web/js/catalog.js web/js/reader.js web/js/main.js",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
     "validate": "node --experimental-strip-types scripts/validate.ts",
     "build": "node --experimental-strip-types scripts/build.ts",
-    "check": "npm run validate && npm run build",
+    "check": "npm run lint:syntax && npm run validate && npm run build",
     "preview": "node --experimental-strip-types scripts/serve.ts"
   },
   "keywords": [

@@ -1,0 +1,249 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-santa-rita-casia",
+  "tipo": "novena",
+  "categorias": ["santos", "reconciliacion", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["pascua", "ordinario", "todo-el-ano"],
+    "fecha_fiesta": "05-22",
+    "santo_o_advocacion": "Santa Rita de Casia"
+  },
+  "derechos": {
+    "licencia": "cc0",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional agustiniana a Santa Rita de Casia (22 de mayo) y colecta litúrgica",
+    "notas": "Incluye la colecta tradicional de la memoria de Santa Rita de Casia (22 de mayo). Los 9 días siguen el recorrido clásico de su vida y virtudes, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Sanctam Ritam de Cascia",
+      "subtitulo": "Praeparatio ad memoriam diei 22 Maii",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Sancta Rita de Cáscia, advocáta causárum desperatárum et pacis exémplar, intercéde pro nobis apud Iesum Crucifíxum."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Oboedientia in Familia",
+          "oracion": [
+            "Sancta Rita, fília oboédiens, impetra nobis pacem et concordiam in famíliis nostris."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Patientia in Matrimonio",
+          "oracion": [
+            "Sancta Rita, sponsa pátiens, doce nos mansuetúdine et oratióne vincere durítiam cordis."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Venia et Reconciliatio",
+          "oracion": [
+            "Sancta Rita, quae inimícis ex corde ignovísti, sana vulnera nostra et dona nobis grátiam remissiónis."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Fiducia in Viduitate",
+          "oracion": [
+            "Sancta Rita, in solitúdine fidélis, susténta viduas, afflíctos et omnes qui luctum pátiuntur."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Perseverantia in Vocatione",
+          "oracion": [
+            "Sancta Rita, quae claustrum mirabíliter intrásti, firma nos in fidelitáte erga vocatiónem nostram."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Amor Passionis Christi",
+          "oracion": [
+            "Sancta Rita, spina corónae Dómini insigníta, doce nos dolóres nostros Passióni Christi uníre."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Spiritus Poenitentiae",
+          "oracion": [
+            "Sancta Rita, exémplar mortificatiónis, impetra nobis sinceram conversiónem et victóriam super peccátum."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Rosa in Hieme",
+          "oracion": [
+            "Sancta Rita, cui rosa in hieme flóruit, suscita in nobis spem vivam quando ómnia impossibília vidéntur."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Pax Aeterna",
+          "oracion": [
+            "Sancta Rita de Cáscia, ora pro nobis ut in fide, spe et caritáte ad regnum caelórum perveniámus. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Deus, qui sanctae Ritae tantam grátiam conférre dignátus es, ut inimícos dilígeret, et in corde ac fronte caritátis et passiónis tuae signa portáret: da nobis, quaésumus, eius intercessióne et méritis, inimícis nostris sic párcere, et passiónis tuae dolóres contemplári, ut promíssa mítibus ac lugéntibus praémia consequámur. Qui vivis et regnas in saécula saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a Santa Rita de Casia",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparación para la fiesta del 22 de mayo",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Santa Rita de Casia, abogada de las causas imposibles y modelo de paz, intercede por nosotros ante Jesús Crucificado."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Obediencia en la Familia",
+          "oracion": [
+            "Santa Rita, hija obediente, alcánzanos la paz y la concordia en el seno de nuestras familias."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Paciencia en el Matrimonio",
+          "oracion": [
+            "Santa Rita, esposa paciente, enséñanos a vencer con mansedumbre y oración la dureza del corazón."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Perdón y Reconciliación",
+          "oracion": [
+            "Santa Rita, que perdonaste de corazón a tus enemigos, sana nuestras heridas y alcánzanos la gracia de perdonar."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Confianza en el Dolor",
+          "oracion": [
+            "Santa Rita, fiel en la soledad, sostén a las viudas, a los afligidos y a cuantos sufren la pérdida de seres queridos."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Perseverancia en la Vocación",
+          "oracion": [
+            "Santa Rita, que entraste milagrosamente al monasterio, confírmanos en la fidelidad a nuestra vocación."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Amor a la Pasión de Cristo",
+          "oracion": [
+            "Santa Rita, marcada con la espina de la corona del Señor, enséñanos a unir nuestros sufrimientos a la Pasión de Cristo."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Espíritu de Penitencia",
+          "oracion": [
+            "Santa Rita, ejemplo de sacrificio, alcánzanos una sincera conversión y victoria sobre el pecado."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — La Rosa en Invierno",
+          "oracion": [
+            "Santa Rita, para quien floreció una rosa en invierno, aviva en nosotros una esperanza firme cuando todo parece imposible."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Paz Eterna",
+          "oracion": [
+            "Santa Rita de Casia, ruega por nosotros para que en la fe, la esperanza y la caridad lleguemos al reino de los cielos. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Oh Dios, que te dignaste conceder a santa Rita tanta gracia que amó a sus enemigos y llevó en su corazón y en su frente las señales de tu caridad y de tu Pasión, concédenos, por su intercesión y sus méritos, perdonar de tal modo a nuestros enemigos y contemplar los dolores de tu Pasión, que alcancemos los premios prometidos a los mansos y a los que lloran. Tú que vives y reinas por los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Saint Rita of Cascia",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparation for the Feast of May 22",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Saint Rita of Cascia, advocate of impossible causes and model of peace, intercede for us before Jesus Crucified."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Obedience in the Family",
+          "oracion": [
+            "Saint Rita, obedient daughter, obtain for us peace and harmony within our families."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Patience in Marriage",
+          "oracion": [
+            "Saint Rita, patient wife, teach us to overcome hardness of heart through gentleness and prayer."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Forgiveness and Reconciliation",
+          "oracion": [
+            "Saint Rita, who forgave your enemies from the heart, heal our wounds and obtain for us the grace to forgive."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Trust in Sorrow",
+          "oracion": [
+            "Saint Rita, faithful in solitude, sustain widows, the afflicted, and all who endure the grief of loss."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Perseverance in Vocation",
+          "oracion": [
+            "Saint Rita, who miraculously entered the monastery, strengthen us in fidelity to our calling."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Love for the Passion of Christ",
+          "oracion": [
+            "Saint Rita, marked with a thorn from the Lord's crown, teach us to unite our sufferings to the Passion of Christ."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Spirit of Penance",
+          "oracion": [
+            "Saint Rita, model of self-denial, obtain for us sincere conversion and victory over sin."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — The Rose in Winter",
+          "oracion": [
+            "Saint Rita, for whom a rose bloomed in winter, awaken in us steadfast hope when everything seems impossible."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Eternal Peace",
+          "oracion": [
+            "Saint Rita of Cascia, pray for us that in faith, hope, and charity we may reach the kingdom of heaven. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. O God, who didst vouchsafe to bestow such grace upon Saint Rita that she loved her enemies and bore in her heart and on her brow the marks of thy charity and Passion, grant us, we beseech thee, through her intercession and merits, so to spare our enemies and to contemplate the sorrows of thy Passion, that we may obtain the rewards promised to the meek and to those who mourn. Who livest and reignest world without end. Amen."
+      ]
+    }
+  }
+}

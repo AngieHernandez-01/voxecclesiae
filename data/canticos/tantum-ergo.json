@@ -11,7 +11,7 @@
     "licencia": "dominio-publico",
     "nivel_verificacion": "traduccion-tradicional",
     "fuente": "Pange Lingua Gloriosi (Santo Tomás de Aquino, s. XIII) — Liber Usualis",
-    "notas": "Latín oficial de la Iglesia. Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción tradicional católica al español."
+    "notas": "Latín oficial de la Iglesia. Traducción inglesa clásica del P. Edward Caswall (1849, dominio público) y traducción literal al español hecha para Vox Ecclesiae (CC0)."
   },
   "recursos": {
     "partitura_url": "https://gregobase.selapa.net/chant.php?id=1261"
@@ -27,18 +27,20 @@
     },
     "es-419": {
       "titulo": "Tantum Ergo (A tan grande Sacramento)",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Himno Eucarístico (Santo Tomás de Aquino)",
       "texto": [
-        "Veneremos, pues, inclinados\ntan grande Sacramento;\ny la antigua figura\nceda el paso al nuevo rito;\nla fe supla la incapacidad\nde los sentidos.",
-        "Al Padre y al Hijo\nsean dados alabanza y júbilo,\nsalud, honor, poder\ny bendición;\nuna gloria igual sea dada\nal que de uno y otro procede. Amén."
+        "Veneremos, pues, postrados\ntan grande Sacramento,\ny la antigua figura\nceda el paso al nuevo rito;\nque la fe supla\nla debilidad de los sentidos.",
+        "Al Padre y al Hijo\nalabanza y júbilo,\nsalud, honor y poder\ny también bendición;\ny al que de ambos procede\nsea igual alabanza. Amén."
       ]
     },
     "en": {
       "titulo": "Tantum Ergo (Down in Adoration Falling)",
+      "fuente_traduccion": "Traducción de Edward Caswall (Lyra Catholica, 1849), dominio público",
       "subtitulo": "Eucharistic Hymn (St. Thomas Aquinas)",
       "texto": [
         "Down in adoration falling,\nLo! the sacred Host we hail,\nLo! o'er ancient forms departing\nnewer rites of grace prevail;\nfaith for all defects supplying,\nwhere the feeble senses fail.",
-        "To the everlasting Father,\nand the Son who reigns on high,\nwith the Holy Spirit proceeding\nforth from each eternally,\nbe salvation, honor, blessing,\nmight, and endless majesty. Amen."
+        "To the everlasting Father,\nand the Son who reigns on high,\nwith the Holy Ghost proceeding\nforth from each eternally,\nbe salvation, honor, blessing,\nmight, and endless majesty. Amen."
       ]
     }
   }

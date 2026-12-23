@@ -26,7 +26,8 @@
       ]
     },
     "es-419": {
-      "titulo": "Bajo tu amparo",
+      "titulo": "Bajo tu protección",
+      "fuente_traduccion": "Versión tradicional en español de uso común en la Iglesia (dominio público)",
       "texto": [
         "Bajo tu amparo nos acogemos, Santa Madre de Dios;",
         "no deseches las súplicas que te dirigimos en nuestras necesidades,",
@@ -35,6 +36,7 @@
     },
     "en": {
       "titulo": "We Fly to Thy Patronage",
+      "fuente_traduccion": "Traducción inglesa tradicional (dominio público)",
       "texto": [
         "We fly to thy patronage, O holy Mother of God;",
         "despise not our petitions in our necessities,",

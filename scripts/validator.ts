@@ -15,6 +15,7 @@ const VALID_LICENSES = new Set<LicenseType>([
   "cc-by",
   "cc-by-sa",
   "uso-pastoral-no-comercial",
+  "derechos-reservados",
 ]);
 const VALID_VERIFICATIONS = new Set<VerificationLevel>([
   "oficial-liturgico",
@@ -77,6 +78,11 @@ export function validateEntry(
     errors.push(`El campo 'tipo' ('${obj.tipo}') no coincide con la carpeta ('${expectedType}').`);
   }
 
+  const contentMode = obj.modo_contenido === undefined ? "completo" : obj.modo_contenido;
+  if (contentMode !== "completo" && contentMode !== "referencia") {
+    errors.push("El campo 'modo_contenido' debe ser 'completo' o 'referencia'.");
+  }
+
   if (!isStringArray(obj.categorias, 1)) {
     errors.push("El campo 'categorias' debe ser un arreglo con al menos una categoría.");
   }
@@ -88,6 +94,10 @@ export function validateEntry(
     const d = obj.derechos as Record<string, unknown>;
     if (typeof d.licencia !== "string" || !VALID_LICENSES.has(d.licencia as LicenseType)) {
       errors.push("El campo 'derechos.licencia' no es válido.");
+    } else if (d.licencia === "derechos-reservados" && contentMode !== "referencia") {
+      errors.push(
+        "La licencia 'derechos-reservados' solo se permite en fichas de repertorio ('modo_contenido': 'referencia') sin texto protegido.",
+      );
     }
     if (
       typeof d.nivel_verificacion !== "string" ||
@@ -95,6 +105,13 @@ export function validateEntry(
     ) {
       errors.push(
         "El campo 'derechos.nivel_verificacion' es obligatorio ('oficial-liturgico', 'aprobado-imprimatur', 'traduccion-tradicional' o 'borrador-por-revisar').",
+      );
+    } else if (
+      d.nivel_verificacion === "aprobado-imprimatur" &&
+      (!isNonEmptyString(d.imprimatur) || d.imprimatur.trim().length < 3)
+    ) {
+      errors.push(
+        "Cuando 'derechos.nivel_verificacion' es 'aprobado-imprimatur', el campo 'derechos.imprimatur' es obligatorio.",
       );
     }
     if (!isNonEmptyString(d.fuente) || d.fuente.trim().length < 3) {
@@ -124,9 +141,51 @@ export function validateEntry(
     }
   }
 
+  // Ficha de referencia (obligatoria en modo referencia)
+  if (contentMode === "referencia") {
+    if (typeof obj.ficha_referencia !== "object" || obj.ficha_referencia === null) {
+      errors.push("El objeto 'ficha_referencia' es obligatorio cuando 'modo_contenido' es 'referencia'.");
+    } else {
+      const ref = obj.ficha_referencia as Record<string, unknown>;
+      if (!isNonEmptyString(ref.autor)) {
+        errors.push("Falta 'ficha_referencia.autor'.");
+      }
+      if (!isNonEmptyString(ref.resumen)) {
+        errors.push("Falta 'ficha_referencia.resumen'.");
+      }
+      if (ref.ano !== undefined && (typeof ref.ano !== "number" || !Number.isInteger(ref.ano))) {
+        errors.push("'ficha_referencia.ano' debe ser un año entero.");
+      }
+    }
+  }
+
   // Traducciones
   if (typeof obj.traducciones !== "object" || obj.traducciones === null || Array.isArray(obj.traducciones)) {
     errors.push("El objeto 'traducciones' es obligatorio.");
+  } else if (contentMode === "referencia") {
+    const trads = obj.traducciones as Record<string, unknown>;
+    const langKeys = Object.keys(trads);
+    if (langKeys.length === 0) {
+      errors.push("Una ficha de referencia debe incluir al menos un título en 'traducciones'.");
+    }
+    for (const lang of langKeys) {
+      if (!LANG_RE.test(lang)) {
+        errors.push(`Código de idioma BCP 47 inválido: '${lang}'.`);
+      }
+      const t = trads[lang] as Record<string, unknown> | null;
+      if (typeof t !== "object" || t === null) {
+        errors.push(`La entrada 'traducciones.${lang}' debe ser un objeto.`);
+        continue;
+      }
+      if (!isNonEmptyString(t.titulo)) {
+        errors.push(`Falta 'traducciones.${lang}.titulo'.`);
+      }
+      if ("texto" in t || "dias" in t || "oracion_inicial" in t || "oracion_final" in t) {
+        errors.push(
+          `Una ficha de referencia ('traducciones.${lang}') no debe incluir texto completo ni días para respetar los derechos de autor.`,
+        );
+      }
+    }
   } else {
     const trads = obj.traducciones as Record<string, unknown>;
     const langKeys = Object.keys(trads);
@@ -140,6 +199,17 @@ export function validateEntry(
     for (const lang of langKeys) {
       if (!LANG_RE.test(lang)) {
         errors.push(`Código de idioma BCP 47 inválido: '${lang}'.`);
+      }
+    }
+
+    // Toda traducción (no el latín original) debe declarar su origen, para garantizar que es libre de derechos
+    for (const lang of langKeys) {
+      const t = trads[lang] as Record<string, unknown> | null;
+      if (lang === "la" || typeof t !== "object" || t === null) continue;
+      if (!isNonEmptyString(t.fuente_traduccion)) {
+        errors.push(
+          `Falta 'traducciones.${lang}.fuente_traduccion': indica el origen de la traducción y su situación de derechos (p. ej. "Traducción inglesa tradicional (dominio público)").`,
+        );
       }
     }
 
@@ -170,6 +240,10 @@ export function validateEntry(
         errors.push(`Los párrafos/estrofas deben estar alineados entre todos los idiomas (${detail}).`);
       }
     } else if (expectedType === "novena") {
+      const initLengths: Record<string, number> = {};
+      const finalLengths: Record<string, number> = {};
+      const dayLengths: Array<Record<string, number>> = Array.from({ length: 9 }, () => ({}));
+
       for (const lang of langKeys) {
         const t = trads[lang] as Record<string, unknown>;
         if (typeof t !== "object" || t === null) {
@@ -181,9 +255,13 @@ export function validateEntry(
         }
         if (!isStringArray(t.oracion_inicial, 1)) {
           errors.push(`Falta 'traducciones.${lang}.oracion_inicial'.`);
+        } else {
+          initLengths[lang] = t.oracion_inicial.length;
         }
         if (!isStringArray(t.oracion_final, 1)) {
           errors.push(`Falta 'traducciones.${lang}.oracion_final'.`);
+        } else {
+          finalLengths[lang] = t.oracion_final.length;
         }
         if (!Array.isArray(t.dias) || t.dias.length !== 9) {
           errors.push(`'traducciones.${lang}.dias' debe contener exactamente 9 días.`);
@@ -202,10 +280,25 @@ export function validateEntry(
             }
             if (!isStringArray(day.oracion, 1)) {
               errors.push(`Falta la oración del día ${idx + 1} en '${lang}'.`);
+            } else {
+              dayLengths[idx][lang] = day.oracion.length;
             }
           });
         }
       }
+
+      const checkAligned = (label: string, counts: Record<string, number>) => {
+        if (new Set(Object.values(counts)).size > 1) {
+          const detail = Object.entries(counts)
+            .map(([k, v]) => `${k}=${v}`)
+            .join(", ");
+          errors.push(`Los párrafos de '${label}' deben estar alineados entre todos los idiomas (${detail}).`);
+        }
+      };
+
+      checkAligned("oracion_inicial", initLengths);
+      checkAligned("oracion_final", finalLengths);
+      dayLengths.forEach((counts, idx) => checkAligned(`dias[${idx}].oracion`, counts));
     }
   }
 

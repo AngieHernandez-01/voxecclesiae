@@ -1,0 +1,252 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-virgen-guadalupe",
+  "tipo": "novena",
+  "categorias": ["mariana", "guadalupe", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["adviento", "todo-el-ano"],
+    "fecha_fiesta": "12-12",
+    "santo_o_advocacion": "Nuestra Señora de Guadalupe"
+  },
+  "derechos": {
+    "licencia": "cc0",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional de Nuestra Señora de Guadalupe (12 de diciembre, Patrona de América)",
+    "notas": "Estructura de 9 días inspirada en el relato tradicional del Tepeyac (1531) y las palabras de la Virgen a San Juan Diego. Marcada como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Beatam Mariam Virginem de Guadalupe",
+      "subtitulo": "Praeparatio ad festum diei 12 Decembris",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Sancta María de Guadalupe, Mater veri Dei per quem vívimus, réspice nos cum misericórdia et sub pallio tuo nos custódi."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Vocatio in Monte Tepeyac",
+          "oracion": [
+            "Virgo de Guadalupe, quae Sanctum Ioánnem Dídacum dulcíssime vocásti, doce nos vocem Dei in siléntio cordis audíre."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Mater Veri Dei",
+          "oracion": [
+            "Mater veri Dei, fortífica fidem nostram ut Christum solum Dominum et Salvatórem nostrum confiteámur."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Humilitas et Simplicitas",
+          "oracion": [
+            "Domina de Guadalupe, quae parvos et húmiles eligis, dona nobis cor simplex et obédiens sicut Sancto Ioánni Dídaco."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Auxilium in Tribulatione",
+          "oracion": [
+            "Mater piíssima, quae dixísti: Nonne ego hic sum quae sum Mater tua? Consoláre nos in ómnibus angústiis nostris."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Sanatio Infirmorum",
+          "oracion": [
+            "Salus infirmórum, intercéde pro aegrótis et afflíctis, ut sanitátem córporis et pacem ánimae recipiant."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Signum Rosarum",
+          "oracion": [
+            "Virgo mirábilis, quae flores in hieme dedísti, fac ut in vitae nostrae desérto flóreant caritas et spes."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Imago in Tilma",
+          "oracion": [
+            "Mater amábilis, imprime imáginem Fílii tui Iesu in córdibus nostris, sicut vultum tuum in tilma impressísti."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Patrona Americae",
+          "oracion": [
+            "Imperátrix Americae, bénedic pópulos nostros, famílias et Ecclésiam, ut in unitáte et pace ambulemus."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Consecratio Filialis",
+          "oracion": [
+            "Sancta María de Guadalupe, tibi nos totos comméndamus; duc nos semper ad Fílium tuum Iesum Christum. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. Non fecit táliter omni natióni.\nR. Et iudícia sua non manifestávit eis.",
+        "Orémus. Deus, qui sub beatíssimae Vírginis Maríae singulári patrocínio constitútos perpétuis benefíciis nos cumulári voluísti: praesta supplícibus tuis, ut, cuius hódie commemoratióne laetámur in terris, eius conspéctu perfruámur in caelis. Per Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a la Virgen de Guadalupe",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparación para la fiesta del 12 de diciembre",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Santa María de Guadalupe, Madre del verdadero Dios por quien se vive, míranos con misericordia y guárdanos bajo tu manto."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — El Llamado en el Tepeyac",
+          "oracion": [
+            "Virgen de Guadalupe, que llamaste con ternura a San Juan Diego, enséñanos a escuchar la voz de Dios en el silencio del corazón."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Madre del Verdadero Dios",
+          "oracion": [
+            "Madre del verdadero Dios, fortalece nuestra fe para confesar siempre a Cristo como único Señor y Salvador."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Humildad y Sencillez",
+          "oracion": [
+            "Señora de Guadalupe, que eliges a los pequeños y humildes, danos un corazón sencillo y obediente como el de San Juan Diego."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Consuelo en la Tribulación",
+          "oracion": [
+            "Madre piadosísima, que dijiste: ¿No estoy yo aquí que soy tu Madre? Consuélanos en todas nuestras angustias."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Salud de los Enfermos",
+          "oracion": [
+            "Salud de los enfermos, intercede por los enfermos y afligidos para que reciban alivio en el cuerpo y paz en el alma."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — El Signo de las Rosas",
+          "oracion": [
+            "Virgen admirable, que hiciste brotar flores en invierno, haz que en el desierto de nuestra vida florezcan la caridad y la esperanza."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — La Imagen en la Tilma",
+          "oracion": [
+            "Madre amable, imprime la imagen de tu Hijo Jesús en nuestro corazón, así como dejaste tu rostro en la tilma."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Patrona de América",
+          "oracion": [
+            "Emperatriz de América, bendice a nuestros pueblos, familias y a la Iglesia, para que caminemos en unidad y paz."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Consagración Filial",
+          "oracion": [
+            "Santa María de Guadalupe, nos encomendamos enteramente a ti; llévanos siempre a tu Hijo Jesucristo. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. No hizo cosa igual con ninguna otra nación.\nR. Ni les dio a conocer sus juicios.",
+        "Oremos. Oh Dios, que quisiste colmarnos de continuos beneficios al ponernos bajo el singular patrocinio de la santísima Virgen María, concede a tus siervos que, alegrándonos hoy en la tierra con su memoria, gocemos de su presencia en el cielo. Por Cristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Our Lady of Guadalupe",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparation for the Feast of December 12",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Holy Mary of Guadalupe, Mother of the true God by whom we live, look upon us with mercy and shelter us beneath your mantle."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — The Call on Tepeyac Hill",
+          "oracion": [
+            "Virgin of Guadalupe, who gently called Saint Juan Diego, teach us to hear the voice of God in the silence of our hearts."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Mother of the True God",
+          "oracion": [
+            "Mother of the true God, strengthen our faith that we may always confess Christ as our only Lord and Savior."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Humility and Simplicity",
+          "oracion": [
+            "Our Lady of Guadalupe, who chooses the little and the humble, grant us a simple and obedient heart like Saint Juan Diego."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Comfort in Trial",
+          "oracion": [
+            "Most tender Mother, who said: Am I not here, who am your Mother? Console us in all our anxieties and trials."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Health of the Sick",
+          "oracion": [
+            "Health of the sick, intercede for the ill and suffering that they may receive healing of body and peace of soul."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — The Sign of the Roses",
+          "oracion": [
+            "Wondrous Virgin, who caused roses to bloom in winter, make charity and hope blossom in the desert of our lives."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — The Image on the Tilma",
+          "oracion": [
+            "Loving Mother, imprint the image of your Son Jesus upon our hearts, just as you left your likeness upon the tilma."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Patroness of the Americas",
+          "oracion": [
+            "Empress of the Americas, bless our nations, our families, and the Church, that we may walk together in unity and peace."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Filial Consecration",
+          "oracion": [
+            "Holy Mary of Guadalupe, we entrust ourselves wholly to you; lead us always to your Son Jesus Christ. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "V. He has not dealt thus with any other nation.\nR. Nor has he made known to them his ordinances.",
+        "Let us pray. O God, who hast willed that we, placed under the singular patronage of the most blessed Virgin Mary, should be enriched with perpetual benefits, grant to thy suppliants that we who rejoice today in her commemoration on earth may enjoy the sight of her in heaven. Through Christ our Lord. Amen."
+      ]
+    }
+  }
+}

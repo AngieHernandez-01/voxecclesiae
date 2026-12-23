@@ -27,6 +27,7 @@
     },
     "es-419": {
       "titulo": "Reina del Cielo (Regina Caeli)",
+      "fuente_traduccion": "Versión tradicional en español de uso común en la Iglesia (dominio público)",
       "texto": [
         "Reina del cielo, alégrate, aleluya.\nPorque el Señor, a quien has merecido llevar, aleluya.\nHa resucitado, según su palabra, aleluya.\nRuega al Señor por nosotros, aleluya.",
         "V. Goza y alégrate, Virgen María, aleluya.\nR. Porque en verdad ha resucitado el Señor, aleluya.",
@@ -35,10 +36,11 @@
     },
     "en": {
       "titulo": "Queen of Heaven (Regina Caeli)",
+      "fuente_traduccion": "Traducción inglesa tradicional (dominio público)",
       "texto": [
-        "Queen of heaven, rejoice, alleluia.\nFor he whom you did merit to bear, alleluia.\nHas risen, as he said, alleluia.\nPray for us to God, alleluia.",
+        "Queen of heaven, rejoice, alleluia.\nFor he whom thou didst merit to bear, alleluia.\nHas risen, as he said, alleluia.\nPray for us to God, alleluia.",
         "V. Rejoice and be glad, O Virgin Mary, alleluia.\nR. For the Lord has truly risen, alleluia.",
-        "Let us pray. O God, who gave joy to the world through the resurrection of your Son, our Lord Jesus Christ, grant we beseech you, that through the intercession of the Virgin Mary, his Mother, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen."
+        "Let us pray. O God, who didst vouchsafe to give joy to the world through the resurrection of thy Son, our Lord Jesus Christ, grant, we beseech thee, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen."
       ]
     }
   }

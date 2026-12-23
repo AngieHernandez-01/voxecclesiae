@@ -1,0 +1,249 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-santa-teresita",
+  "tipo": "novena",
+  "categorias": ["santos", "doctores-iglesia", "misiones", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "10-01",
+    "santo_o_advocacion": "Santa Teresita del Niño Jesús, Virgen y Doctora de la Iglesia"
+  },
+  "derechos": {
+    "licencia": "cc0",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional carmelitana a Santa Teresita del Niño Jesús (1 de octubre) y colecta litúrgica",
+    "notas": "Incluye la colecta tradicional de la memoria del 1 de octubre. Los 9 días recorren el 'caminito' de infancia espiritual de Santa Teresita, marcados como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Sanctam Teresiam a Iesu Infante",
+      "subtitulo": "Praeparatio ad memoriam diei 1 Octobris",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Sancta Terésia a Iesu Infánte, quae rosárum imbrem de caelo promisísti, intercéde pro nobis apud Dóminum."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Via Infantiae Spiritualis",
+          "oracion": [
+            "Sancta Terésia, magístra viae párvulae, doce nos ut párvuli in bráchiis Patris caeléstis confidámus."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Fiducia Sine Limite",
+          "oracion": [
+            "Sancta Terésia, quae docuísti fidúciam solam nos ad amórem dúcere, auge spem nostram in misericórdia Dei."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Amor in Parvis Rebus",
+          "oracion": [
+            "Sancta Terésia, fac ut ómnia ópera nostra quotidiána, etsi mínima, ex puro amóre erga Iesum peragámus."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Vocatio Amoris in Ecclesia",
+          "oracion": [
+            "Sancta Terésia, quae in corde Ecclésiae amor esse voluísti, accénde in nobis caritátem quae ómnia suffert."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Oratio Simplex Cordis",
+          "oracion": [
+            "Sancta Terésia, doce nos oráre simplicitáte cordis, quasi aspéctu amóris verso ad caelum."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Zelus pro Missionibus",
+          "oracion": [
+            "Sancta Terésia, Patróna Missiónum, susténta missionários et omnes qui Evangélium usque ad términos terrae ferunt."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Fides in Nocte",
+          "oracion": [
+            "Sancta Terésia, in tentatiónibus contra fidem invícta, custódi nos in fidelitáte quando tenébrae nos circúmdant."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Oblatio Amori Misericordi",
+          "oracion": [
+            "Sancta Terésia, doce nos vitam nostram amóri misericórdi Dei in simplicitáte et gáudio offérre."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Imber Rosarum",
+          "oracion": [
+            "Sancta Terésia a Iesu Infánte, impetra nobis grátiam quam pétiimus, si ad glóriam Dei et salútem nostram condúcit. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Dómine, qui dixísti: Nisi efficiámini sicut párvuli, non intrábitis in regnum caelórum: da nobis, quaésumus, ita sanctae Terésiae Vírginis in humilitáte et simplicitáte cordis vestígia sectári, ut praémia consequámur aetérna. Qui vivis et regnas in saécula saeculórum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a Santa Teresita del Niño Jesús",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparación para la fiesta del 1 de octubre",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Santa Teresita del Niño Jesús, que prometiste dejar caer una lluvia de rosas desde el cielo, intercede por nosotros ante el Señor."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — El Caminito de la Infancia Espiritual",
+          "oracion": [
+            "Santa Teresita, maestra del caminito espiritual, enséñanos a abandonarnos como niños pequeños en los brazos del Padre."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Confianza Sin Límites",
+          "oracion": [
+            "Santa Teresita, que enseñaste que solo la confianza conduce al amor, aumenta nuestra esperanza en la misericordia de Dios."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Amor en las Cosas Pequeñas",
+          "oracion": [
+            "Santa Teresita, ayúdanos a realizar cada tarea diaria, por pequeña que parezca, con inmenso amor por Jesús."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Ser el Amor en el Corazón de la Iglesia",
+          "oracion": [
+            "Santa Teresita, que descubriste tu vocación de ser el amor en la Iglesia, enciende en nosotros la caridad que todo lo soporta."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — La Oración Sencilla del Corazón",
+          "oracion": [
+            "Santa Teresita, enséñanos a orar con sencillez, como una mirada de amor dirigida hacia el cielo."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Celo por las Misiones",
+          "oracion": [
+            "Santa Teresita, Patrona de las Misiones, sostén a los misioneros y a cuantos llevan el Evangelio hasta los confines de la tierra."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Fidelidad en la Noche de la Fe",
+          "oracion": [
+            "Santa Teresita, firme en las pruebas contra la fe, guárdanos fieles cuando nos rodeen las dudas o la oscuridad."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Ofrenda al Amor Misericordioso",
+          "oracion": [
+            "Santa Teresita, enséñanos a ofrecer nuestra vida al amor misericordioso de Dios con sencillez y alegría."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Lluvia de Rosas",
+          "oracion": [
+            "Santa Teresita del Niño Jesús, alcánzanos la gracia que pedimos en esta novena, si es para gloria de Dios y bien de nuestra alma. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Señor, que dijiste: Si no se hacen como niños, no entrarán en el reino de los cielos, concédenos seguir de tal modo las huellas de santa Teresa, virgen, en la humildad y sencillez de corazón, que alcancemos los premios eternos. Tú que vives y reinas por los siglos de los siglos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Saint Thérèse of the Child Jesus",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparation for the Feast of October 1",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Saint Thérèse of the Child Jesus, who promised to let fall a shower of roses from heaven, intercede for us before the Lord."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — The Little Way of Spiritual Childhood",
+          "oracion": [
+            "Saint Thérèse, teacher of the little way, teach us to trust like little children in the arms of our heavenly Father."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Boundless Trust",
+          "oracion": [
+            "Saint Thérèse, who taught that trust alone leads us to love, increase our hope in the mercy of God."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Love in Little Things",
+          "oracion": [
+            "Saint Thérèse, help us perform every daily task, however small, with pure love for Jesus."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Love in the Heart of the Church",
+          "oracion": [
+            "Saint Thérèse, who chose to be love in the heart of the Church, kindle in us the charity that bears all things."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Simple Prayer of the Heart",
+          "oracion": [
+            "Saint Thérèse, teach us to pray with simplicity of heart, as a loving glance lifted toward heaven."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Zeal for the Missions",
+          "oracion": [
+            "Saint Thérèse, Patroness of the Missions, sustain missionaries and all who bring the Gospel to the ends of the earth."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Faithfulness in the Night of Faith",
+          "oracion": [
+            "Saint Thérèse, steadfast in trials against faith, keep us faithful whenever darkness or doubt surrounds us."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Offering to Merciful Love",
+          "oracion": [
+            "Saint Thérèse, teach us to offer our lives to God's merciful love with simplicity and joy."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Shower of Roses",
+          "oracion": [
+            "Saint Thérèse of the Child Jesus, obtain for us the grace we ask in this novena, if it be for God's glory and our salvation. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. O Lord, who hast said: Unless you become as little children, you shall not enter into the kingdom of heaven, grant us, we beseech thee, so to follow the footsteps of the holy virgin Teresa in humility and simplicity of heart, that we may obtain everlasting rewards. Who livest and reignest world without end. Amen."
+      ]
+    }
+  }
+}

@@ -1,13 +1,23 @@
 name: Validate & Build Vox Ecclesiae
 
 on:
-  push:
-    branches: [main]
   pull_request:
     branches: [main]
+    paths:
+      - "data/**"
+      - "schema/**"
+      - "scripts/**"
+      - "web/**"
+      - "tests/**"
+      - "package.json"
+      - ".github/workflows/validate-and-build.yml"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  validate-and-build:
+  validate-and-test:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -18,5 +28,5 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Validate dataset & build static API + SQLite
-        run: npm run check
+      - name: Lint, validate dataset, build API/SQLite, and run tests
+        run: npm run check && npm test

@@ -1,0 +1,252 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-divina-misericordia",
+  "tipo": "novena",
+  "categorias": ["divina-misericordia", "pascua", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["semana-santa", "pascua", "todo-el-ano"],
+    "fecha_fiesta": "movil",
+    "santo_o_advocacion": "Jesús de la Divina Misericordia"
+  },
+  "derechos": {
+    "licencia": "cc0",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional de la Divina Misericordia (9 intenciones del Viernes Santo al Domingo de la Misericordia)",
+    "notas": "Sigue las 9 intenciones clásicas de la Novena a la Divina Misericordia (toda la humanidad, sacerdotes y religiosos, almas devotas, no creyentes, hermanos separados, almas mansas y niños, devotos de la Misericordia, almas del purgatorio y almas tibias). Marcada como borrador hasta cotejarse palabra por palabra con edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Divinam Misericordiam",
+      "subtitulo": "A Feria VI in Passione Domini usque ad Dominicam in Albis",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Iesu, in te confído. Pater aetérne, óffero tibi Corpus et Sánguinem, Ánimam et Divinitátem dilectíssimi Fílii tui, Dómini nostri Iesu Christi, in propitiatióne pro peccátis nostris et totíus mundi."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Pro Toto Genere Humano",
+          "oracion": [
+            "Misericórdissime Iesu, réspice totum genus humánum et praesértim peccatóres, eosque in sinu misericórdiae tuae recípe."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Pro Sacerdotibus et Religiosis",
+          "oracion": [
+            "Misericórdissime Iesu, benedic sacerdótibus et religiósis, eosque lumine et fortitúdine tua reple ut fidelíter tibi sérviant."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Pro Animabus Devotis et Fidelibus",
+          "oracion": [
+            "Misericórdissime Iesu, conserva in grátia tua omnes ánimas fidéles et devótas, et perseverántiam eis largíre."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Pro Eis qui Nondum Credunt",
+          "oracion": [
+            "Misericórdissime Iesu, illúmina corda eórum qui te nondum cognóscunt, ut lucem Evangélii tui agnóscant."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Pro Fratribus Separatis",
+          "oracion": [
+            "Misericórdissime Iesu, congrega in unitáte Ecclésiae tuae omnes christiános, ut sit unum ovíle et unus Pastor."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Pro Animabus Mitibus et Parvulis",
+          "oracion": [
+            "Misericórdissime Iesu, custódi ánimas mites, húmiles et párvulos in innocéntia et gáudio amóris tui."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Pro Cultoribus Misericordiae",
+          "oracion": [
+            "Misericórdissime Iesu, fortífica eos qui misericórdiam tuam venerántur et in mundo testes eius sunt."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Pro Animabus in Purgatorio",
+          "oracion": [
+            "Misericórdissime Iesu, refrigéra et líbera ánimas in purgatório deténtas, easque ad lucem perpétuam admítte."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Pro Animabus Tepidis",
+          "oracion": [
+            "Misericórdissime Iesu, igne puríssimi amóris tui accénde ánimas tépidas, ut fervóre novo tibi adhaéreant. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Per dolorósam eius Passiónem, miserére nobis et totíus mundi.",
+        "Sanctus Deus, Sanctus Fortis, Sanctus Immortális, miserére nobis et totíus mundi. (Ter) Iesu, in te confído. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a la Divina Misericordia",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); las fórmulas de la Coronilla siguen el Diario de santa Faustina Kowalska (†1938)",
+      "subtitulo": "Del Viernes Santo al Domingo de la Divina Misericordia",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "Jesús, en ti confío. Padre eterno, te ofrezco el Cuerpo y la Sangre, el Alma y la Divinidad de tu amadísimo Hijo, nuestro Señor Jesucristo, como propiciación de nuestros pecados y los del mundo entero."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Por Toda la Humanidad",
+          "oracion": [
+            "Misericordiosísimo Jesús, mira con compasión a toda la humanidad y especialmente a los pecadores, y recíbelos en el seno de tu misericordia."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Por los Sacerdotes y Religiosos",
+          "oracion": [
+            "Misericordiosísimo Jesús, bendice a los sacerdotes y religiosos, y llénalos de luz y fortaleza para que te sirvan fielmente."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Por las Almas Devotas y Fieles",
+          "oracion": [
+            "Misericordiosísimo Jesús, conserva en tu gracia a todas las almas fieles y devotas, y concédeles el don de la perseverancia."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Por Quienes Aún No Creen",
+          "oracion": [
+            "Misericordiosísimo Jesús, ilumina el corazón de quienes todavía no te conocen para que descubran la luz de tu Evangelio."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Por los Hermanos Separados",
+          "oracion": [
+            "Misericordiosísimo Jesús, reúne en la unidad de tu Iglesia a todos los cristianos, para que haya un solo rebaño y un solo Pastor."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Por las Almas Mansas y los Niños",
+          "oracion": [
+            "Misericordiosísimo Jesús, guarda a las almas mansas, humildes y a los niños en la inocencia y la alegría de tu amor."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Por los Devotos de la Misericordia",
+          "oracion": [
+            "Misericordiosísimo Jesús, fortalece a quienes veneran tu misericordia y son testigos de ella en el mundo."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Por las Almas del Purgatorio",
+          "oracion": [
+            "Misericordiosísimo Jesús, alivia y libera a las almas retenidas en el purgatorio y admítelas en la luz perpetua."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Por las Almas Tibias",
+          "oracion": [
+            "Misericordiosísimo Jesús, enciende con el fuego de tu amor purísimo a las almas tibias para que vuelvan a ti con nuevo fervor. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Por su dolorosa Pasión, ten misericordia de nosotros y del mundo entero.",
+        "Santo Dios, Santo Fuerte, Santo Inmortal, ten piedad de nosotros y del mundo entero. (Tres veces) Jesús, en ti confío. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to the Divine Mercy",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); las fórmulas de la Coronilla siguen el Diario de santa Faustina Kowalska (†1938)",
+      "subtitulo": "From Good Friday to Divine Mercy Sunday",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Jesus, I trust in you. Eternal Father, I offer you the Body and Blood, Soul and Divinity of your dearly beloved Son, our Lord Jesus Christ, in atonement for our sins and those of the whole world."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — For All Mankind",
+          "oracion": [
+            "Most merciful Jesus, look with compassion upon all mankind, and especially upon sinners, and receive them into your compassionate heart."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — For Priests and Religious",
+          "oracion": [
+            "Most merciful Jesus, bless priests and religious, and fill them with your light and strength that they may serve you faithfully."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — For All Devout and Faithful Souls",
+          "oracion": [
+            "Most merciful Jesus, keep all faithful and devout souls in your grace and grant them the gift of perseverance."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — For Those Who Do Not Yet Believe",
+          "oracion": [
+            "Most merciful Jesus, enlighten the hearts of those who do not yet know you, that they may recognize the light of your Gospel."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — For Separated Brethren",
+          "oracion": [
+            "Most merciful Jesus, gather all Christians into the unity of your Church, that there may be one flock and one Shepherd."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — For the Meek, Humble, and Children",
+          "oracion": [
+            "Most merciful Jesus, guard meek and humble souls and little children in the innocence and joy of your love."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — For Those Who Venerate Mercy",
+          "oracion": [
+            "Most merciful Jesus, strengthen all who honor your mercy and bear witness to it in the world."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — For the Souls in Purgatory",
+          "oracion": [
+            "Most merciful Jesus, refresh and deliver the souls detained in purgatory and admit them into eternal light."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — For Lukewarm Souls",
+          "oracion": [
+            "Most merciful Jesus, kindle lukewarm souls with the fire of your purest love so that they may cling to you with renewed fervor. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "For the sake of his sorrowful Passion, have mercy on us and on the whole world.",
+        "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us and on the whole world. (Three times) Jesus, I trust in you. Amen."
+      ]
+    }
+  }
+}

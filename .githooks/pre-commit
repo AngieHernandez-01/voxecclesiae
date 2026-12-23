@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# 1. Bloquear commits directos a main
+branch="$(git symbolic-ref --short HEAD 2>/dev/null || true)"
+if [ "$branch" = "main" ]; then
+  echo "ERROR: No se permiten commits directos en 'main'. Trabaja en 'test' o en una rama y abre un PR." >&2
+  exit 1
+fi
+
+# 2. Revisar marcadores de conflicto y espacios colgantes
+git diff --cached --check
+
+staged_files="$(git diff --cached --name-only --diff-filter=ACMR)"
+[ -z "$staged_files" ] && exit 0
+
+# 3. Bloquear archivos .env y claves privadas
+if echo "$staged_files" | grep -Eq '(^|/)\.env($|\.)|\.(pem|key|p12)$'; then
+  echo "ERROR: No se pueden commitear archivos .env ni claves privadas." >&2
+  exit 1
+fi
+
+# 4. Bloquear patrones obvios de claves privadas en contenido en staging
+while IFS= read -r file; do
+  [ -f "$file" ] || continue
+  [ "$file" = "tests/architecture.test.ts" ] && continue
+  if grep -Eq 'BEGIN (RSA |EC |OPENSSH |DSA )?PRIVATE KEY' "$file"; then
+    echo "ERROR: Posible clave privada detectada en '$file'." >&2
+    exit 1
+  fi
+done <<< "$staged_files"
+
+# 5. Validar sintaxis solo sobre archivos JS/JSON modificados
+touched_data=0
+while IFS= read -r file; do
+  [ -f "$file" ] || continue
+  case "$file" in
+    web/*.js|web/*/*.js)
+      node --check "$file"
+      ;;
+    data/*.json|data/*/*.json)
+      node -e "JSON.parse(require('node:fs').readFileSync(process.argv[1], 'utf8'))" "$file"
+      touched_data=1
+      ;;
+  esac
+done <<< "$staged_files"
+
+if [ "$touched_data" -eq 1 ]; then
+  npm run --silent validate
+fi

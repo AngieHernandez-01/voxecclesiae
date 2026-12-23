@@ -26,7 +26,14 @@ export function loadAndValidateAll(dataDir: string): LoadResult {
       files = readdirSync(folderPath)
         .filter((f) => f.endsWith(".json"))
         .sort();
-    } catch {
+    } catch (err) {
+      if ((err as NodeJS.ErrnoException).code === "ENOENT") {
+        continue;
+      }
+      errors.push({
+        file: dir,
+        messages: [`Error al leer carpeta '${dir}': ${(err as Error).message}`],
+      });
       continue;
     }
 

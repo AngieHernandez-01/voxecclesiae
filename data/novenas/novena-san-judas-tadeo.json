@@ -1,0 +1,249 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "novena-san-judas-tadeo",
+  "tipo": "novena",
+  "categorias": ["santos", "apostoles", "novena-fija"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "fecha_fiesta": "10-28",
+    "santo_o_advocacion": "San Judas Tadeo, Apóstol"
+  },
+  "derechos": {
+    "licencia": "cc0",
+    "nivel_verificacion": "borrador-por-revisar",
+    "fuente": "Tradición devocional a San Judas Tadeo Apóstol (28 de octubre, fiesta de los Santos Simón y Judas)",
+    "notas": "Novena devocional en honor a San Judas Tadeo, patrono de las causas difíciles. Marcada como borrador hasta cotejarse palabra por palabra con una edición impresa con Imprimatur."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Novena ad Sanctum Iudam Thaddaeum Apostolum",
+      "subtitulo": "Praeparatio ad festum diei 28 Octobris",
+      "oracion_inicial": [
+        "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+        "Sancte Iuda Thaddaée, Apóstole glorióse et fidei testis, ora pro nobis in necessitátibus nostris et impetra nobis auxílium Dei."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Dies I — Vocatio ad Apostolatum",
+          "oracion": [
+            "Sancte Iuda Thaddaée, qui vocem Christi secútus es, impetra nobis fidelitátem in vocatióne nostra christiána."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Dies II — Amor erga Iesum",
+          "oracion": [
+            "Sancte Iuda, consanguínee Dómini, accénde in córdibus nostris amórem ardéntem erga Iesum Christum."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Dies III — Spes in Rebus Difficilibus",
+          "oracion": [
+            "Sancte Iuda, patróne causárum difficílium, confirma spem nostram quando viae humánae clausae vidéntur."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Dies IV — Fortitudo in Fide",
+          "oracion": [
+            "Sancte Iuda, defensor fidei tradítae sanctis, custódi nos in veritáte Ecclésiae Cathólicae."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Dies V — Caritatis Operatio",
+          "oracion": [
+            "Sancte Iuda, misericórdiae praeco, doce nos fratribus afflíctis et paupéribus corde generóso subveníre."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Dies VI — Patientia in Adversis",
+          "oracion": [
+            "Sancte Iuda, in tribulatióne constans, impetra nobis patiéntiam et pacem cordis in ómnibus angústiis."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Dies VII — Spiritus Orationis",
+          "oracion": [
+            "Sancte Iuda, qui in Spíritu Sancto oráre docuísti, suscita in nobis desiderium oratiónis assíduae."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Dies VIII — Zelus Evangelizationis",
+          "oracion": [
+            "Sancte Iuda, praedicátor Evangélii, da nobis audáciam ut Christum verbo et exémplo annuntiémus."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Dies IX — Corona Martyrii et Perseverantia",
+          "oracion": [
+            "Sancte Iuda Thaddaée, martyr glorióse, ora pro nobis ut in fide et caritáte usque ad finem perseverémus. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Orémus. Deus, qui nos per beátos Apóstolos tuos Simónem et Iudam ad agnitiónem tui nóminis veníre tribuísti, da nobis eórum glóriam sempitérnam et proficiéndo celebráre, et celebrándo profícere. Per Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Novena a San Judas Tadeo",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparación para la fiesta del 28 de octubre",
+      "oracion_inicial": [
+        "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+        "San Judas Tadeo, Apóstol glorioso y testigo fiel de la fe, ruega por nosotros en nuestras necesidades y alcánzanos el auxilio de Dios."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Día 1 — Llamado al Apostolado",
+          "oracion": [
+            "San Judas Tadeo, que seguiste con prontitud la voz de Cristo, alcánzanos fidelidad en nuestra vocación cristiana."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Día 2 — Amor a Jesucristo",
+          "oracion": [
+            "San Judas, pariente cercano del Señor, enciende en nuestro corazón un amor ardiente por Jesucristo."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Día 3 — Esperanza en las Causas Difíciles",
+          "oracion": [
+            "San Judas, patrono de las causas difíciles, fortalece nuestra esperanza cuando los caminos humanos parecen cerrarse."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Día 4 — Firmeza en la Fe",
+          "oracion": [
+            "San Judas, defensor de la fe transmitida a los santos, guárdanos siempre en la verdad de la Iglesia Católica."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Día 5 — Caridad Activa",
+          "oracion": [
+            "San Judas, apóstol de la misericordia, enséñanos a socorrer con corazón generoso a los hermanos afligidos y necesitados."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Día 6 — Paciencia en la Adversidad",
+          "oracion": [
+            "San Judas, constante en la tribulación, alcánzanos paciencia y paz interior en medio de todas las angustias."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Día 7 — Espíritu de Oración",
+          "oracion": [
+            "San Judas, que nos exhortaste a orar en el Espíritu Santo, despierta en nosotros el deseo de una oración perseverante."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Día 8 — Celo por el Evangelio",
+          "oracion": [
+            "San Judas, predicador incansable del Evangelio, danos valentía para anunciar a Cristo con palabras y obras."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Día 9 — Corona del Martirio y Perseverancia",
+          "oracion": [
+            "San Judas Tadeo, mártir glorioso, ruega por nosotros para que perseveremos en la fe y la caridad hasta el final. Amén."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Oremos. Oh Dios, que por tus bienaventurados apóstoles Simón y Judas nos concediste llegar al conocimiento de tu nombre, concédenos celebrar su gloria eterna progresando en la virtud, y progresar en la virtud celebrándola. Por Cristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Novena to Saint Jude Thaddeus",
+      "fuente_traduccion": "Texto devocional compuesto para Vox Ecclesiae (CC0); oración final: traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "subtitulo": "Preparation for the Feast of October 28",
+      "oracion_inicial": [
+        "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+        "Saint Jude Thaddeus, glorious Apostle and faithful witness, pray for us in our needs and obtain for us the help of God."
+      ],
+      "dias": [
+        {
+          "dia": 1,
+          "titulo": "Day 1 — Call to Apostleship",
+          "oracion": [
+            "Saint Jude Thaddeus, who promptly followed the voice of Christ, obtain for us fidelity to our Christian calling."
+          ]
+        },
+        {
+          "dia": 2,
+          "titulo": "Day 2 — Love for Jesus Christ",
+          "oracion": [
+            "Saint Jude, kinsman of the Lord, kindle in our hearts an ardent love for Jesus Christ."
+          ]
+        },
+        {
+          "dia": 3,
+          "titulo": "Day 3 — Hope in Difficult Cases",
+          "oracion": [
+            "Saint Jude, patron of difficult causes, strengthen our hope whenever human ways seem closed."
+          ]
+        },
+        {
+          "dia": 4,
+          "titulo": "Day 4 — Steadfastness in Faith",
+          "oracion": [
+            "Saint Jude, defender of the faith handed down to the saints, keep us always in the truth of the Catholic Church."
+          ]
+        },
+        {
+          "dia": 5,
+          "titulo": "Day 5 — Active Charity",
+          "oracion": [
+            "Saint Jude, herald of mercy, teach us to assist our suffering and needy brothers and sisters with a generous heart."
+          ]
+        },
+        {
+          "dia": 6,
+          "titulo": "Day 6 — Patience in Adversity",
+          "oracion": [
+            "Saint Jude, steadfast in tribulation, obtain for us patience and inner peace amidst all anxieties."
+          ]
+        },
+        {
+          "dia": 7,
+          "titulo": "Day 7 — Spirit of Prayer",
+          "oracion": [
+            "Saint Jude, who urged us to pray in the Holy Spirit, awaken in us a desire for steadfast prayer."
+          ]
+        },
+        {
+          "dia": 8,
+          "titulo": "Day 8 — Zeal for the Gospel",
+          "oracion": [
+            "Saint Jude, tireless preacher of the Gospel, give us courage to proclaim Christ in word and deed."
+          ]
+        },
+        {
+          "dia": 9,
+          "titulo": "Day 9 — Crown of Martyrdom and Perseverance",
+          "oracion": [
+            "Saint Jude Thaddeus, glorious martyr, pray for us that we may persevere in faith and charity until the end. Amen."
+          ]
+        }
+      ],
+      "oracion_final": [
+        "Let us pray. O God, who by thy blessed Apostles Simon and Jude hast granted us to come to the knowledge of thy name, grant us to celebrate their everlasting glory by advancing in virtue, and to advance in virtue by celebrating it. Through Christ our Lord. Amen."
+      ]
+    }
+  }
+}

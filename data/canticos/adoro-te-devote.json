@@ -11,7 +11,7 @@
     "licencia": "dominio-publico",
     "nivel_verificacion": "traduccion-tradicional",
     "fuente": "Himno de Santo Tomás de Aquino (s. XIII) — Liber Usualis / Enchiridion Indulgentiarum",
-    "notas": "Latín oficial de la Iglesia. Traducción poética inglesa del P. Gerard Manley Hopkins, S.J. (dominio público) y traducción tradicional católica al español."
+    "notas": "Latín oficial de la Iglesia. Traducción poética inglesa del P. Gerard Manley Hopkins, S.J. (dominio público) y traducción literal al español hecha para Vox Ecclesiae (CC0)."
   },
   "recursos": {
     "partitura_url": "https://gregobase.selapa.net/chant.php?id=2274"
@@ -32,19 +32,21 @@
     },
     "es-419": {
       "titulo": "Te adoro con devoción",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
       "subtitulo": "Himno Eucarístico (Santo Tomás de Aquino)",
       "texto": [
-        "Te adoro con devoción, Dios escondido,\noculto verdaderamente bajo estas apariencias.\nA ti se somete mi corazón por completo,\ny se rinde totalmente al contemplarte.",
-        "Al juzgar de ti, se equivocan la vista, el tacto, el gusto;\npero basta el oído para creer con firmeza;\ncreo todo lo que ha dicho el Hijo de Dios:\nnada es más verdadero que esta palabra de verdad.",
-        "En la cruz se escondía solo la divinidad,\npero aquí se esconde también la humanidad;\nsin embargo, creo y confieso ambas cosas,\ny pido lo que pidió aquel ladrón arrepentido.",
-        "No veo las llagas como las vio Tomás,\npero confieso que eres mi Dios:\nhaz que yo crea más y más en ti,\nque en ti espere y que te ame.",
-        "¡Oh memorial de la muerte del Señor!\nPan vivo que das vida al hombre:\nconcede a mi alma que de ti viva\ny que siempre saboree tu dulzura.",
-        "Señor Jesús, bondadoso pelícano,\nlímpiame a mí, inmundo, con tu sangre,\nde la que una sola gota puede liberar\nde todos los crímenes al mundo entero.",
-        "Jesús, a quien ahora veo oculto,\nte ruego que se cumpla lo que tanto ansío:\nque al mirar tu rostro cara a cara,\nsea feliz viendo tu gloria. Amén."
+        "Te adoro con devoción, Divinidad oculta,\nque bajo estas figuras verdaderamente te escondes:\na ti se somete todo mi corazón,\nporque, al contemplarte, todo él desfallece.",
+        "La vista, el tacto y el gusto se engañan contigo,\npero basta el oído para creer con seguridad:\ncreo todo lo que dijo el Hijo de Dios;\nnada más verdadero que esta palabra de la Verdad.",
+        "En la cruz se ocultaba solo la Divinidad,\npero aquí se oculta también la humanidad;\ncreyendo y confesando ambas,\npido lo que pidió el ladrón arrepentido.",
+        "No veo las llagas, como Tomás,\npero confieso que tú eres mi Dios:\nhaz que yo crea cada vez más en ti,\nque en ti espere y que te ame.",
+        "¡Oh memorial de la muerte del Señor,\npan vivo que das la vida al hombre!:\nconcede a mi alma vivir de ti\ny saborearte siempre con dulzura.",
+        "Piadoso pelícano, Señor Jesús,\nlímpiame a mí, impuro, con tu sangre,\nde la cual una sola gota puede salvar\nal mundo entero de todo pecado.",
+        "Jesús, a quien ahora veo velado,\nte ruego que se cumpla lo que tanto deseo:\nque, contemplándote con el rostro descubierto,\nsea yo dichoso viendo tu gloria. Amén."
       ]
     },
     "en": {
       "titulo": "Devoutly I Adore Thee",
+      "fuente_traduccion": "Traducción de Gerard Manley Hopkins, S.J. (†1889), dominio público",
       "subtitulo": "Eucharistic Hymn (St. Thomas Aquinas)",
       "texto": [
         "Godhead here in hiding, whom I do adore,\nmasked by these bare shadows, shape and nothing more,\nsee, Lord, at thy service low lies here a heart\nlost, all lost in wonder at the God thou art.",
@@ -52,8 +54,8 @@
         "On the cross thy godhead made no sign to men;\nhere thy very manhood steals from human ken:\nboth are my confession, both are my belief,\nand I pray the prayer of the dying thief.",
         "I am not like Thomas, wounds I cannot see,\nbut can plainly call thee Lord and God as he:\nthis faith each day deeper be my holding of,\ndaily make me harder hope and dearer love.",
         "O thou our reminder of Christ crucified,\nliving Bread, the life of us for whom he died,\nlend this life to me then: feed and feast my mind,\nthere be thou the sweetness man was meant to find.",
-        "Like what tender tales tell of the Pelican,\nbathe me, Jesus Lord, in what thy bosom ran:\nblood whereof a single drop has power to win\nall the world forgiveness of its world of sin.",
-        "Jesus, whom I look at shrouded here below,\nI beseech thee send me what I thirst for so,\nsome day to gaze on thee face to face in light\nand be blest forever with thy glory's sight. Amen."
+        "Like what tender tales tell of the Pelican,\nbathe me, Jesu Lord, in what thy bosom ran:\nblood whereof a single drop has power to win\nall the world forgiveness of its world of sin.",
+        "Jesu, whom I look at shrouded here below,\nI beseech thee send me what I thirst for so,\nsome day to gaze on thee face to face in light\nand be blest forever with thy glory's sight. Amen."
       ]
     }
   }

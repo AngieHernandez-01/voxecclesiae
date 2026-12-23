@@ -1,71 +1,69 @@
-# Vox Ecclesiae
+# ✠ Vox Ecclesiae
 
-**Base de datos abierta, estructurada y trilingüe (Latín, Español e Inglés) de oraciones, cánticos tradicionales y novenas fijas de la Iglesia Católica.**
+**Base de datos abierta, estructurada y trilingüe (Latín, Español e Inglés) de oraciones, cánticos tradicionales y novenas de la Iglesia Católica.**
+
+![Licencia: MIT](https://img.shields.io/badge/licencia_c%C3%B3digo-MIT-6b1d2f)
+![Datos: Dominio Público / CC0](https://img.shields.io/badge/textos-Dominio_P%C3%BAblico_%2F_CC0-9a6f2a)
+![Idiomas: LA · ES · EN](https://img.shields.io/badge/idiomas-Lat%C3%ADn_%C2%B7_Espa%C3%B1ol_%C2%B7_English-2c4c7c)
+![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B_(0_dependencias)-1f7a4c)
+
+* **Web y comparador en vivo (GitHub Pages):** https://angiehernandez-01.github.io/voxecclesiae/
+* **Repositorio:** https://github.com/AngieHernandez-01/voxecclesiae
 
 ---
 
 ## Misión
 
-**Vox Ecclesiae** (*"Voz de la Iglesia"*) es una iniciativa laica católica, **sin fines de lucro** y de código abierto, creada con el deseo de reunir en un solo lugar ordenado las oraciones, cánticos tradicionales y novenas de la Iglesia Católica, facilitando la oración, el aprendizaje y el desarrollo de herramientas digitales fieles al Magisterio.
+**Vox Ecclesiae** (*«Voz de la Iglesia»*) es una iniciativa laica católica, **sin fines de lucro** y de código abierto, nacida para reunir en un solo lugar ordenado y gratuito oraciones, cánticos tradicionales y novenas de la Iglesia Católica, facilitando la oración, el aprendizaje y el desarrollo de herramientas digitales fieles al Magisterio.
 
-> Este proyecto no busca fines comerciales. Si eres sacerdote, religioso o fiel laico y detectas algún error en un texto, traducción o fuente, cualquier corrección es siempre bienvenida.
-
----
-
-## Características principales
-
-* **Trilingüe desde el origen:** Cada registro incluye **Latín (`la`)**, **Español de Latinoamérica (`es-419`)** e **Inglés (`en`)**, con soporte en el esquema para variantes regionales oficiales (como `es-ES`, `en-GB`, etc.).
-* **Alineación paralela:** Los párrafos y estrofas están alineados entre idiomas para permitir lectores y comparadores en paralelo (1, 2 o 3 columnas).
-* **Verificación, derechos y fuentes transparentes:** Cada entrada declara explícitamente su `nivel_verificacion` (`oficial-liturgico`, `aprobado-imprimatur`, `traduccion-tradicional`, `borrador-por-revisar`), su fuente oficial y su licencia (priorizando dominio público y licencias abiertas).
-* **Buscador y Comparador Web (PWA):** Biblioteca de solo lectura con búsqueda tolerante a tildes, filtros desplegables (tema, verificación, tiempo litúrgico, orden), favoritos locales, progreso guardado en novenas, modo claro/oscuro, vista limpia para imprimir/PDF y funcionamiento sin conexión.
-* **100 % portable y sin amarre (*zero lock-in*):** Los datos viven en archivos JSON validados mediante JSON Schema. Con un solo comando se genera la web estática, una **API estática REST (`/api/v1/`)** y una base de datos **SQLite (`vox-ecclesiae.db`)**.
-* **Cero dependencias externas en el núcleo:** Solo requiere Node.js 22+.
+> Este proyecto no persigue fines comerciales. Si eres sacerdote, religioso o fiel laico y detectas algún error en un texto, traducción o fuente, abre un *Issue* o un *Pull Request*: cualquier corrección es siempre bienvenida.
 
 ---
 
-## Estructura del proyecto
+## Qué incluye este proyecto
+
+Vox Ecclesiae separa limpiamente los **datos** de las **aplicaciones** para garantizar portabilidad total (*zero lock-in*):
+
+1. **Base de datos canónica (`data/`):** Archivos JSON estructurados y validados mediante [JSON Schema](./schema/entry.schema.json), con textos alineados párrafo por párrafo en **Latín (`la`)**, **Español de Latinoamérica (`es-419`)** e **Inglés (`en`)** (con soporte para variantes regionales BCP 47).
+2. **API REST estática y SQLite (`dist/`):** Generados automáticamente con un solo comando:
+   * `/api/v1/catalogo.json` — Índice ligero con títulos, categorías, verificación y extractos.
+   * `/api/v1/search-index.json` — Índice normalizado de búsqueda de texto completo en los 3 idiomas.
+   * `/api/v1/oraciones.json`, `/api/v1/canticos.json`, `/api/v1/novenas.json` y `/api/v1/<tipo>/<id>.json`.
+   * `/api/v1/all.json` y `vox-ecclesiae.db` (base relacional **SQLite** lista para apps móviles u offline).
+3. **Buscador y Comparador Web (`web/`):** Biblioteca de solo lectura (PWA instalable con funcionamiento sin conexión), búsqueda de texto completo tolerante a tildes, comparador de 1, 2 o 3 columnas, favoritos locales, seguimiento de novenas de 9 días, modo claro/oscuro y vista limpia para imprimir/PDF.
+
+---
+
+## Estructura del repositorio
 
 ```text
 vox-ecclesiae/
-├── data/
-│   ├── oraciones/          # Oraciones canónicas (JSON)
-│   ├── canticos/           # Himnos y cantos de dominio público (JSON)
-│   └── novenas/            # Novenas fijas de 9 días (JSON)
-├── schema/
-│   └── entry.schema.json   # JSON Schema oficial (Draft 2020-12)
-├── scripts/
-│   ├── types.ts            # Tipos TypeScript
-│   ├── validator.ts        # Validador de esquema y alineación trilingüe
-│   ├── validate.ts         # CLI: npm run validate
-│   └── build.ts            # CLI: npm run build (API estática + SQLite)
-└── dist/                   # Salida generada automáticamente
-    ├── api/v1/
-    │   ├── catalogo.json
-    │   ├── all.json
-    │   ├── oraciones.json
-    │   ├── canticos.json
-    │   ├── novenas.json
-    │   └── <tipo>/<id>.json
-    └── vox-ecclesiae.db
+├── data/                   # Fuente de verdad: oraciones, cánticos y novenas (JSON)
+├── schema/                 # JSON Schema oficial (Draft 2020-12)
+├── scripts/                # Validador puro, loader, build (API + SQLite + web) y preview
+├── tests/                  # Suite nativa (node:test): validador, arquitectura y contrato
+├── web/                    # Buscador y comparador trilingüe (ES Modules + PWA)
+├── .githooks/              # Hooks versionados (pre-commit y pre-push)
+└── .github/workflows/      # CI en PRs hacia main y despliegue a GitHub Pages
 ```
 
 ---
 
-## Uso rápido
+## Uso local (desarrollo)
 
-Requiere **Node.js 22+**:
+Requiere **Node.js 22+** (no necesita `npm install`, el núcleo tiene **0 dependencias externas**):
 
 ```bash
-# Validar todos los archivos JSON y su alineación entre idiomas
-npm run validate
+# 1. Activar los Git hooks del repositorio (una sola vez tras clonar)
+npm run setup:hooks
 
-# Generar la API estática (dist/api/v1/), SQLite (dist/vox-ecclesiae.db) y la web (dist/index.html)
-npm run build
-
-# Ejecutar validación + compilación
+# 2. Validar sintaxis JS, datos, alineación y generar dist/ (API + SQLite + web)
 npm run check
 
-# Abrir la web localmente en http://localhost:4321
+# 3. Ejecutar la suite de tests (validador, arquitectura, anti-secretos y contrato)
+npm test
+
+# 4. Abrir la web localmente en http://localhost:4321
 npm run preview
 ```
 
@@ -73,5 +71,28 @@ npm run preview
 
 ## Licencias y derechos de autor
 
-* **Código, esquemas y scripts:** Licencia [MIT](./LICENSE).
-* **Textos y contenidos:** Cada archivo en `data/` indica individualmente su campo `derechos.licencia` y `derechos.fuente`. La colección base prioriza textos tradicionales en **dominio público** y referencias a recursos abiertos (como GregoBase / CC0 para partituras gregorianas). No se incluyen letras ni partituras de cantos modernos con derechos reservados sin autorización expresa.
+* **Código, esquemas, scripts y web:** Licencia [MIT](./LICENSE).
+* **Contenidos en `data/`:** La licencia MIT aplica al código fuente del proyecto; **cada archivo de `data/` declara individualmente su propia licencia y fuente** en `derechos`, y cada traducción no latina declara su origen en `fuente_traduccion`:
+  * **Dominio público:** textos latinos tradicionales (oraciones comunes, himnos clásicos, colectas del Misal Romano anterior a 1962) y traducciones antiguas libres (p. ej. Edward Caswall, Gerard Manley Hopkins, Catecismo de Baltimore).
+  * **CC0:** textos y traducciones elaborados para el proyecto.
+  * **Fichas de referencia (`modo_contenido: "referencia"`):** para obras modernas protegidas por derechos de autor útiles en repertorio parroquial, se almacena únicamente la ficha bibliográfica (autor, año, editorial, uso litúrgico y enlace oficial), **sin reproducir letra ni partitura**.
+* **No se incluyen** traducciones litúrgicas modernas con copyright (Misal de ICEL en inglés, misales actuales de conferencias episcopales) ni letras o partituras de editoriales modernas sin autorización expresa. Las partituras enlazadas remiten a recursos abiertos como GregoBase.
+
+---
+
+## Niveles de aprobación eclesiástica
+
+Que un texto sea libre de derechos no implica aprobación eclesiástica; el campo `derechos.nivel_verificacion` distingue ambos planos de forma transparente:
+
+| Nivel | Significado |
+| :--- | :--- |
+| `oficial-liturgico` | Texto de libros oficiales de la Iglesia (Misal, Liturgia de las Horas, Compendio del Catecismo, *Enchiridion Indulgentiarum*). |
+| `traduccion-tradicional` | Texto oficial en latín acompañado de traducciones católicas tradicionales libres de derechos. |
+| `aprobado-imprimatur` | Texto publicado con *imprimatur* (citado obligatoriamente en `derechos.imprimatur`). |
+| `borrador-por-revisar` | Texto devocional sin aprobación eclesiástica formal todavía (cf. c. 826 §3 del Código de Derecho Canónico). |
+
+---
+
+## Cómo contribuir
+
+Consulta [CONTRIBUTING.md](./CONTRIBUTING.md) para conocer los criterios doctrinales, fuentes recomendadas y el flujo de trabajo por *Pull Request*.

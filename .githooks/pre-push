@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "[pre-push] Ejecutando verificaciones rápidas de Vox Ecclesiae..."
+npm run --silent lint:syntax
+npm run --silent validate
+npm test --silent
