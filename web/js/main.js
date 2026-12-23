@@ -11,6 +11,8 @@ import {
   saveViewMode,
 } from "./storage.js";
 
+const isCompactViewport = window.innerWidth < 700;
+
 const state = {
   catalog: [],
   searchIndex: {},
@@ -23,8 +25,8 @@ const state = {
   viewMode: loadViewMode(),
   search: "",
   currentEntry: null,
-  colMode: 3,
-  selectedLangs: ["la", "es-419", "en"],
+  colMode: isCompactViewport ? 1 : 3,
+  selectedLangs: isCompactViewport ? ["es-419"] : ["la", "es-419", "en"],
   activeDay: 1,
   fontScale: 1.08,
   favorites: loadFavorites(),
@@ -377,6 +379,9 @@ async function loadData() {
 function init() {
   applyTheme(loadTheme());
   applyViewMode(state.viewMode);
+  document.querySelectorAll(".seg-btn").forEach((b) => {
+    b.classList.toggle("active", Number(b.dataset.mode) === state.colMode);
+  });
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
   }

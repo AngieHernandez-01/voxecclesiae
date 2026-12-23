@@ -93,10 +93,19 @@ function renderParallelBlock(langs, paragraphsByLang, showHeader = false, titles
     const row = document.createElement("div");
     row.className = `parallel-row ${colsClass}`;
     for (const lang of langs) {
+      const cell = document.createElement("div");
+      cell.className = "verse-cell";
+      if (langs.length > 1) {
+        const tag = document.createElement("span");
+        tag.className = "mobile-lang-tag";
+        tag.textContent = LANG_LABELS[lang] || lang;
+        cell.appendChild(tag);
+      }
       const p = document.createElement("p");
       p.className = `verse ${lang === "la" ? "latin" : ""}`;
       p.textContent = (paragraphsByLang[lang] || [])[i] || "";
-      row.appendChild(p);
+      cell.appendChild(p);
+      row.appendChild(cell);
     }
     wrap.appendChild(row);
     frag.appendChild(wrap);
