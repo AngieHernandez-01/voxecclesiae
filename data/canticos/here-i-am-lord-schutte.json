@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "here-i-am-lord-schutte",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["repertorio-parroquial", "vocacional"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "momento_misa": ["ofertorio", "comunion", "salida"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Dan Schutte (1981) — Oregon Catholic Press (OCP)",
+    "notas": "Obra moderna protegida por derechos de autor. Vox Ecclesiae conserva únicamente su ficha bibliográfica y uso litúrgico, sin reproducir letra ni partitura."
+  },
+  "ficha_referencia": {
+    "autor": "Dan Schutte",
+    "ano": 1981,
+    "editorial": "Oregon Catholic Press (OCP)",
+    "resumen": "Canto litúrgico inspirado en la vocación de Isaías (Is 6, 8) y el llamado de Samuel (1 Sam 3), ampliamente usado en celebraciones en inglés y comunidades bilingües.",
+    "enlace_oficial_url": "https://www.ocp.org/"
+  },
+  "traducciones": {
+    "en": {
+      "titulo": "Here I Am, Lord",
+      "subtitulo": "Liturgical hymn — Dan Schutte (1981)"
+    },
+    "es-419": {
+      "titulo": "Aquí Estoy, Señor (Here I Am, Lord)",
+      "subtitulo": "Canto vocacional — Dan Schutte (1981)"
+    }
+  }
+}

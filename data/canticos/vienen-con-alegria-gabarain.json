@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "vienen-con-alegria-gabarain",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["repertorio-parroquial", "liturgica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "pascua", "todo-el-ano"],
+    "momento_misa": ["entrada", "salida"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Pbro. Cesáreo Gabaráin (1979) — Repertorio litúrgico parroquial (OCP)",
+    "notas": "Obra moderna protegida por derechos de autor. Vox Ecclesiae conserva únicamente su ficha bibliográfica y uso litúrgico, sin reproducir letra ni partitura."
+  },
+  "ficha_referencia": {
+    "autor": "Pbro. Cesáreo Gabaráin",
+    "ano": 1979,
+    "editorial": "Oregon Catholic Press (OCP) / Ediciones Paulinas",
+    "resumen": "Canto festivo de entrada y envío que celebra la alegría de la comunidad cristiana que camina en paz, esperanza y fraternidad.",
+    "enlace_oficial_url": "https://www.ocp.org/"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Vienen con Alegría",
+      "subtitulo": "Canto de entrada — Pbro. Cesáreo Gabaráin (1979)"
+    }
+  }
+}

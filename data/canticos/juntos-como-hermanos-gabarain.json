@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "juntos-como-hermanos-gabarain",
+  "tipo": "cantico",
+  "modo_contenido": "referencia",
+  "categorias": ["repertorio-parroquial", "liturgica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["ordinario", "todo-el-ano"],
+    "momento_misa": ["entrada"]
+  },
+  "derechos": {
+    "licencia": "derechos-reservados",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Pbro. Cesáreo Gabaráin (1979) — Repertorio litúrgico parroquial (OCP)",
+    "notas": "Obra moderna protegida por derechos de autor. Vox Ecclesiae conserva únicamente su ficha bibliográfica y uso litúrgico, sin reproducir letra ni partitura."
+  },
+  "ficha_referencia": {
+    "autor": "Pbro. Cesáreo Gabaráin",
+    "ano": 1979,
+    "editorial": "Oregon Catholic Press (OCP) / Ediciones Paulinas",
+    "resumen": "Canto procesional de entrada que expresa la unidad de la asamblea cristiana reunida como pueblo de Dios en camino hacia la Eucaristía.",
+    "enlace_oficial_url": "https://www.ocp.org/"
+  },
+  "traducciones": {
+    "es-419": {
+      "titulo": "Juntos como Hermanos",
+      "subtitulo": "Canto de entrada — Pbro. Cesáreo Gabaráin (1979)"
+    }
+  }
+}
