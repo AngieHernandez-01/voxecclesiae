@@ -9,7 +9,7 @@
   },
   "scripts": {
     "setup:hooks": "git config core.hooksPath .githooks && chmod +x .githooks/pre-commit .githooks/pre-push",
-    "lint:syntax": "node --check web/app.js web/sw.js",
+    "lint:syntax": "node --check web/sw.js web/js/constants.js web/js/storage.js web/js/catalog.js web/js/reader.js web/js/main.js",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
     "validate": "node --experimental-strip-types scripts/validate.ts",
     "build": "node --experimental-strip-types scripts/build.ts",
