@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "memorare",
+  "tipo": "oracion",
+  "categorias": ["mariana", "clasica", "basicas"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "santo_o_advocacion": "Santísima Virgen María"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Enchiridion Indulgentiarum — Oración mariana clásica (siglo XV, popularizada por el P. Claude Bernard)",
+    "notas": "Texto latino tradicional de dominio público con traducciones literales libres en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Memorare",
+      "texto": [
+        "Memoráre, o piíssima Virgo María, non esse audítum a saéculo, quemquam ad tua curréntem praesídia, tua implorántem auxília, tua peténtem suffrágia, esse derelíctum.",
+        "Ego tali animátus confidéntia, ad te, Virgo vírginum, Mater, curro, ad te vénio, coram te gemens peccátor assísto.",
+        "Noli, Mater Verbi, verba mea despícere; sed audi propítia et exáudi. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Acordaos (Memorare)",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Acuérdate, oh piadosísima Virgen María, que jamás se ha oído decir que ninguno de los que han acudido a tu protección, implorando tu auxilio y pidiendo tu intercesión, haya sido abandonado.",
+        "Animado con esta confianza, a ti acudo, oh Virgen de las vírgenes y Madre mía; a ti vengo y ante ti me presento gimiendo como pecador.",
+        "No deseches, oh Madre del Verbo, mis palabras; antes bien, escúchalas propicia y acógelas con bondad. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Remember, O Most Gracious Virgin Mary (Memorare)",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Remember, O most merciful Virgin Mary, that never has it been heard from ages past that anyone who fled to your protection, implored your help, or sought your intercession was left forsaken.",
+        "Inspired by this confidence, I fly to you, O Virgin of virgins, my Mother; to you I come, and before you I stand, sinful and sorrowful.",
+        "O Mother of the Word Incarnate, despise not my petitions, but in your mercy hear and answer me. Amen."
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "veni-sancte-spiritus",
+  "tipo": "oracion",
+  "categorias": ["espiritu-santo", "pentecostes", "basicas", "liturgica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["pascua", "todo-el-ano"],
+    "fecha_fiesta": "movil"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Enchiridion Indulgentiarum / Missale Romanum anterior a 1962 (Antífona y Colecta de Pentecostés)",
+    "notas": "Texto latino litúrgico de dominio público con traducciones literales libres en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Veni, Sancte Spiritus (Invocatio)",
+      "texto": [
+        "Veni, Sancte Spíritus, reple tuórum corda fidélium, et tui amóris in eis ignem accénde.",
+        "V. Emítte Spíritum tuum et creabúntur.\nR. Et renovábis fáciem terrae.",
+        "Orémus. Deus, qui corda fidélium Sancti Spíritus illustratióne docuísti, da nobis in eódem Spíritu recta sápere, et de eius semper consolatióne gaudére. Per Christum Dóminum nostrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Ven, Espíritu Santo (Invocación)",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor.",
+        "V. Envía tu Espíritu y serán creados.\nR. Y renovarás la faz de la tierra.",
+        "Oremos. Oh Dios, que instruiste los corazones de tus fieles con la iluminación del Espíritu Santo, concédenos que, en ese mismo Espíritu, sepamos obrar rectamente y gocemos siempre de su consuelo. Por Jesucristo nuestro Señor. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Come, Holy Spirit (Invocation)",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Come, Holy Spirit, fill the hearts of your faithful and kindle in them the fire of your love.",
+        "V. Send forth your Spirit and they shall be created.\nR. And you shall renew the face of the earth.",
+        "Let us pray. O God, who instructed the hearts of the faithful by the light of the Holy Spirit, grant us in the same Spirit to be truly wise and ever to rejoice in his consolation. Through Christ our Lord. Amen."
+      ]
+    }
+  }
+}

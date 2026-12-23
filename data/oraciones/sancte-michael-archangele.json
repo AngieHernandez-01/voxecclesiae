@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "sancte-michael-archangele",
+  "tipo": "oracion",
+  "categorias": ["angelical", "proteccion", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "fecha_fiesta": "09-29",
+    "santo_o_advocacion": "San Miguel Arcángel"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Oración compuesta por el Papa León XIII (1886) — Preces Leoninae (dominio público)",
+    "notas": "Texto latino original de 1886 (dominio público) con traducciones literales libres en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Sancte Michael Archangele",
+      "texto": [
+        "Sancte Míchael Archángele, defénde nos in proélio;",
+        "contra nequítiam et insídias diáboli esto praesídium.",
+        "Ímperet illi Deus, súpplices deprecámur: tuque, Prínceps milítiae caeléstis,",
+        "Sátanam aliósque spíritus malígnos, qui ad perditiónem animárum pervagántur in mundo, divína virtúte, in inférnum detrúde. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Oración a San Miguel Arcángel",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "San Miguel Arcángel, defiéndenos en la lucha;",
+        "sé nuestro amparo contra la maldad y las acechanzas del demonio.",
+        "Que Dios ejerza su imperio sobre él, te suplicamos humildemente; y tú, Príncipe de la milicia celestial,",
+        "arroja al infierno, con el poder divino, a Satanás y a los demás espíritus malignos que andan dispersos por el mundo para la perdición de las almas. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Prayer to Saint Michael the Archangel",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Saint Michael the Archangel, defend us in battle;",
+        "be our safeguard against the wickedness and snares of the devil.",
+        "May God rebuke him, we humbly pray; and do you, O Prince of the heavenly host,",
+        "by the power of God, thrust into hell Satan and all the evil spirits who prowl about the world seeking the ruin of souls. Amen."
+      ]
+    }
+  }
+}

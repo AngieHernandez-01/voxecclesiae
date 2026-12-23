@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "actus-contritionis",
+  "tipo": "oracion",
+  "categorias": ["basicas", "reconciliacion", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["cuaresma", "todo-el-ano"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Fórmula tradicional del Acto de Contrición (Enchiridion Indulgentiarum / Catecismo tradicional)",
+    "notas": "Fórmula clásica en latín (dominio público) con traducciones literales libres en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Actus Contritionis",
+      "texto": [
+        "Deus meus, ex toto corde paénitet me ómnium meórum peccatórum,",
+        "eáque detéstor, quia peccándo, non solum poenas a te iuste statútas proméritus sum, sed praesértim quia offéndi te, summum bonum, ac dignum qui super ómnia diligáris.",
+        "Ídeo fírmiter propóno, adiuvánte grátia tua, de cétero me non peccatúrum peccandíque occasiónes próximas fugitúrum. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Acto de Contrición",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Dios mío, me arrepiento de todo corazón de todos mis pecados,",
+        "y los aborrezco, porque al pecar no solo he merecido las penas justamente establecidas por ti, sino sobre todo porque te he ofendido a ti, sumo bien y digno de ser amado sobre todas las cosas.",
+        "Por eso propongo firmemente, con la ayuda de tu gracia, no volver a pecar en adelante y huir de las ocasiones próximas de pecado. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Act of Contrition",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "O my God, I am heartily sorry for having offended you,",
+        "and I detest all my sins because of your just punishments, but most of all because they offend you, my God, who are all good and deserving of all my love.",
+        "I firmly resolve, with the help of your grace, to sin no more and to avoid the near occasions of sin. Amen."
+      ]
+    }
+  }
+}
