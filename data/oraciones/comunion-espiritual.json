@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "comunion-espiritual",
+  "tipo": "oracion",
+  "categorias": ["eucaristica", "adoracion", "hora-santa", "santos"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "fecha_fiesta": "08-01",
+    "santo_o_advocacion": "San Alfonso María de Ligorio"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "San Alfonso María de Ligorio, Visitas al Santísimo Sacramento (siglo XVIII, dominio público)",
+    "notas": "Fórmula clásica de Comunión Espiritual de San Alfonso María de Ligorio (s. XVIII, dominio público) con traducciones literales en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Communio Spiritualis",
+      "subtitulo": "Sanctus Alphonsus Maria de Ligorio",
+      "texto": [
+        "Iesu mi, credo te esse vere praeséntem in Sanctíssimo Sacraménto.",
+        "Te super ómnia díligo, et te in ánima mea recípere desídero.",
+        "Cum vero nunc sacramentáliter te recípere non possim, veni saltem spirituáliter in cor meum.",
+        "Quasi iam advéneris, te ampléctor totúmque me tibi únio; ne permíttas me umquam a te separári. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Comunión Espiritual",
+      "subtitulo": "San Alfonso María de Ligorio",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Jesús mío, creo que estás realmente presente en el Santísimo Sacramento.",
+        "Te amo sobre todas las cosas y deseo recibirte en mi alma.",
+        "Pero como ahora no puedo recibirte sacramentalmente, ven al menos espiritualmente a mi corazón.",
+        "Como si ya hubieras venido, te abrazo y me uno enteramente a ti; no permitas que jamás me aparte de ti. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Act of Spiritual Communion",
+      "subtitulo": "Saint Alphonsus Liguori",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "My Jesus, I believe that you are truly present in the Most Holy Sacrament.",
+        "I love you above all things, and I desire to receive you into my soul.",
+        "Since I cannot at this moment receive you sacramentally, come at least spiritually into my heart.",
+        "I embrace you as if you were already there and unite myself wholly to you; never permit me to be separated from you. Amen."
+      ]
+    }
+  }
+}

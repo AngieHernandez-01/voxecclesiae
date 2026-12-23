@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "laudes-divinae",
+  "tipo": "oracion",
+  "categorias": ["eucaristica", "adoracion", "hora-santa", "liturgica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "momento_misa": ["adoracion"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Laudes Divinae (P. Luigi Felici, S.J., 1797; ampliadas por Pío VII, Pío IX, Pío X y Pío XII) — Enchiridion Indulgentiarum",
+    "notas": "Fórmula oficial rezada tradicionalmente al concluir la Hora Santa y la Bendición con el Santísimo Sacramento (dominio público) con traducciones literales en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Laudes Divinae",
+      "subtitulo": "Alabanzas de desagravio en la Bendición con el Santísimo",
+      "texto": [
+        "Benedíctus Deus.\nBenedíctum Nomen Sanctum eius.\nBenedíctus Iesus Christus, verus Deus et verus homo.\nBenedíctum Nomen Iesu.",
+        "Benedíctum Cor eius sacratíssimum.\nBenedíctus Sanguis eius pretiosíssimus.\nBenedíctus Iesus in sanctíssimo altáris Sacraménto.\nBenedíctus Sanctus Spíritus Paráclitus.",
+        "Benedícta excélsa Mater Dei, María sanctíssima.\nBenedícta sancta eius et immaculáta Concéptio.\nBenedícta gloriósa eius Assúmptio.\nBenedíctum nomen Maríae, Vírginis et Matris.",
+        "Benedíctus sanctus Ioseph, eius castíssimus Sponsus.\nBenedíctus Deus in Ángelis suis, et in Sanctis suis. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Alabanzas Divinas (Bendito sea Dios)",
+      "subtitulo": "Oración de cierre en la Hora Santa y Bendición con el Santísimo",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Bendito sea Dios.\nBendito sea su santo Nombre.\nBendito sea Jesucristo, verdadero Dios y verdadero hombre.\nBendito sea el Nombre de Jesús.",
+        "Bendito sea su Sacratísimo Corazón.\nBendita sea su Preciosísima Sangre.\nBendito sea Jesús en el Santísimo Sacramento del altar.\nBendito sea el Espíritu Santo Consolador.",
+        "Bendita sea la excelsa Madre de Dios, María Santísima.\nBendita sea su santa e Inmaculada Concepción.\nBendita sea su gloriosa Asunción.\nBendito sea el nombre de María, Virgen y Madre.",
+        "Bendito sea san José, su castísimo Esposo.\nBendito sea Dios en sus Ángeles y en sus Santos. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "The Divine Praises (Blessed Be God)",
+      "subtitulo": "Closing prayer for Holy Hour and Benediction of the Blessed Sacrament",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Blessed be God.\nBlessed be his holy Name.\nBlessed be Jesus Christ, true God and true Man.\nBlessed be the Name of Jesus.",
+        "Blessed be his most Sacred Heart.\nBlessed be his most Precious Blood.\nBlessed be Jesus in the most Holy Sacrament of the Altar.\nBlessed be the Holy Spirit, the Paraclete.",
+        "Blessed be the great Mother of God, Mary most holy.\nBlessed be her holy and Immaculate Conception.\nBlessed be her glorious Assumption.\nBlessed be the name of Mary, Virgin and Mother.",
+        "Blessed be Saint Joseph, her most chaste Spouse.\nBlessed be God in his Angels and in his Saints. Amen."
+      ]
+    }
+  }
+}

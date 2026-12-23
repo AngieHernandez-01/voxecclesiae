@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "oracion-por-la-paz",
+  "tipo": "oracion",
+  "categorias": ["basicas", "paz", "clasica"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"],
+    "fecha_fiesta": "10-04",
+    "santo_o_advocacion": "Tradicionalmente atribuida a San Francisco de Asís"
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Publicada anónimamente en La Clochette (París, 1912, dominio público); difundida mundialmente como Oración de San Francisco por la paz",
+    "notas": "Oración clásica de dominio público (1912) con traducciones literales propias en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Oratio pro Pace",
+      "subtitulo": "Tradicionalmente atribuida a San Francisco de Asís",
+      "texto": [
+        "Dómine, fac me instruméntum pacis tuae.\nUbi est ódium, feram amórem;\nubi est offénsio, véniam;\nubi est discórdia, uniónem;\nubi est dúbium, fidem;",
+        "ubi est error, veritátem;\nubi est desperátio, spem;\nubi sunt ténebrae, lucem;\nubi est tristítia, gáudium.",
+        "O Magíster divíne, fac ut non tam quaeram\nconsolári quam consolári álios;\nintélligi quam intellígere;\ndíligi quam dilígere.",
+        "Nam dando accípimus;\nignoscéndo nobis ignóscitur;\net moriéndo ad vitam aetérnam náscimur. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Oración por la Paz (Hazme instrumento de tu paz)",
+      "subtitulo": "Tradicionalmente atribuida a San Francisco de Asís",
+      "fuente_traduccion": "Traducción literal del texto de 1912 hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Señor, hazme un instrumento de tu paz.\nDonde haya odio, ponga yo amor;\ndonde haya ofensa, perdón;\ndonde haya discordia, unión;\ndonde haya duda, fe;",
+        "donde haya error, verdad;\ndonde haya desesperación, esperanza;\ndonde haya tinieblas, luz;\ndonde haya tristeza, alegría.",
+        "Oh divino Maestro, concédeme que no busque tanto\nser consolado como consolar;\nser comprendido como comprender;\nser amado como amar.",
+        "Porque dando se recibe;\nperdonando se es perdonado;\ny muriendo se nace a la vida eterna. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Prayer for Peace (Make Me an Instrument of Your Peace)",
+      "subtitulo": "Traditionally attributed to Saint Francis of Assisi",
+      "fuente_traduccion": "Literal English translation from the 1912 text for Vox Ecclesiae (CC0)",
+      "texto": [
+        "Lord, make me an instrument of your peace.\nWhere there is hatred, let me bring love;\nwhere there is offense, pardon;\nwhere there is discord, union;\nwhere there is doubt, faith;",
+        "where there is error, truth;\nwhere there is despair, hope;\nwhere there is darkness, light;\nwhere there is sadness, joy.",
+        "O divine Master, grant that I may not so much seek\nto be consoled as to console;\nto be understood as to understand;\nto be loved as to love.",
+        "For it is in giving that we receive;\nit is in pardoning that we are pardoned;\nand it is in dying that we are born to eternal life. Amen."
+      ]
+    }
+  }
+}

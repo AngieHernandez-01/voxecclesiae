@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schema/entry.schema.json",
+  "id": "ofrecimiento-del-dia",
+  "tipo": "oracion",
+  "categorias": ["basicas", "devocion-diaria", "ofrenda"],
+  "metadatos_liturgicos": {
+    "tiempos": ["todo-el-ano"]
+  },
+  "derechos": {
+    "licencia": "dominio-publico",
+    "nivel_verificacion": "traduccion-tradicional",
+    "fuente": "Oración tradicional del Ofrecimiento de Obras (Apostolado de la Oración, s. XIX, dominio público)",
+    "notas": "Fórmula tradicional de ofrecimiento matutino en latín (dominio público) con traducciones literales en CC0."
+  },
+  "traducciones": {
+    "la": {
+      "titulo": "Oblatio Diei",
+      "subtitulo": "Oración de la Mañana",
+      "texto": [
+        "O Iesu, per Cor Immaculátum Maríae, tibi óffero oratiónes, ópera, gáudia et passiónes huius diéi,",
+        "in unióne cum Sancto Sacrifício Missae per totum mundum celebrátae,",
+        "in reparatiónem peccatórum nostrórum, pro intentiónibus Sacratíssimi Cordis tui et pro ómnibus intentiónibus Summi Pontíficis. Amen."
+      ]
+    },
+    "es-419": {
+      "titulo": "Ofrecimiento del Día",
+      "subtitulo": "Oración de la Mañana",
+      "fuente_traduccion": "Traducción literal del latín hecha para Vox Ecclesiae (CC0)",
+      "texto": [
+        "Oh Jesús, por medio del Corazón Inmaculado de María, te ofrezco mis oraciones, obras, alegrías y sufrimientos de este día,",
+        "en unión con el Santo Sacrificio de la Misa que se celebra en todo el mundo,",
+        "en reparación por nuestros pecados, por las intenciones de tu Sacratísimo Corazón y por todas las intenciones del Papa. Amén."
+      ]
+    },
+    "en": {
+      "titulo": "Morning Offering",
+      "subtitulo": "Daily Morning Prayer",
+      "fuente_traduccion": "Literal English translation from Latin for Vox Ecclesiae (CC0)",
+      "texto": [
+        "O Jesus, through the Immaculate Heart of Mary, I offer you my prayers, works, joys, and sufferings of this day,",
+        "in union with the Holy Sacrifice of the Mass offered throughout the world,",
+        "in reparation for our sins, for the intentions of your Most Sacred Heart, and for all the intentions of the Holy Father. Amen."
+      ]
+    }
+  }
+}
